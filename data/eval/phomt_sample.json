@@ -1,0 +1,171 @@
+{
+  "dataset": "ura-hcmut/PhoMT",
+  "split": "test",
+  "num_rows_in_sample": 40,
+  "num_rows_total_in_split": 19151,
+  "source_url": "https://huggingface.co/datasets/ura-hcmut/PhoMT",
+  "original_paper": "Doan et al. 2021, EMNLP 2021, https://github.com/VinAIResearch/PhoMT",
+  "license": "cc-by-nc-nd-4.0",
+  "items": [
+    {
+      "en": "Brother Albert Barnett and his wife, Sister Susan Barnett, from the West Congregation in Tuscaloosa, Alabama",
+      "vi": "Anh Albert Barnett và chị Susan Barnett, thuộc hội thánh West ở Tuscaloosa, Alabama"
+    },
+    {
+      "en": "Severe storms ripped through parts of the southern and midwestern United States on January 11 and 12, 2020.",
+      "vi": "Ngày 11 và 12-1-2020, những cơn bão lớn đã quét qua và phá huỷ nhiều vùng ở miền nam và miền trung Hoa Kỳ."
+    },
+    {
+      "en": "Two days of heavy rain, high winds, and numerous tornadoes caused major damage across multiple states.",
+      "vi": "Những trận mưa to và gió lớn trong suốt hai ngày cùng với nhiều cơn lốc xoáy đã gây thiệt hại nặng nề cho nhiều bang."
+    },
+    {
+      "en": "Sadly, Brother Albert Barnett and his wife, Sister Susan Barnett, 85 and 75 years old respectively, were killed when a tornado struck their mobile home.",
+      "vi": "Đáng buồn là anh Albert Barnett 85 tuổi, và vợ anh là chị Susan Barnett 75 tuổi đã thiệt mạng do một cơn lốc xoáy quét qua nhà họ."
+    },
+    {
+      "en": "The United States branch also reports that at least four of our brothers' homes sustained minor damage, along with two Kingdom Halls.",
+      "vi": "Chi nhánh Hoa Kỳ cũng cho biết có ít nhất bốn căn nhà của anh em chúng tôi và hai Phòng Nước Trời bị hư hại nhẹ."
+    },
+    {
+      "en": "Additionally, the storms caused major damage to a brother's business property.",
+      "vi": "Ngoài ra, những cơn bão cũng gây hư hại lớn cho cơ sở kinh doanh của một anh em."
+    },
+    {
+      "en": "Local elders and the circuit overseer are offering practical and spiritual support to those affected by this disaster.",
+      "vi": "Các trưởng lão địa phương và giám thị xung quanh đang giúp đỡ và cung cấp về vật chất và tinh thần cho các anh chị bị ảnh hưởng trong thảm hoạ này."
+    },
+    {
+      "en": "We know that our heavenly Father, Jehovah, is providing comfort to our brothers and sisters who are grieving because of this tragedy.",
+      "vi": "Chúng ta tin chắc rằng Cha trên trời, Đức Giê-hô-va, đang an ủi những anh chị em của chúng ta trong cảnh đau buồn."
+    },
+    {
+      "en": "International government agencies and officials have responded to Russia's Supreme Court decision that criminalizes the worship of Jehovah's Witnesses in Russia.",
+      "vi": "Các cơ quan và viên chức chính phủ quốc tế đã lên tiếng trước phán quyết của Toà Tối Cao Nga về việc cấm sự thờ phượng của Nhân Chứng Giê-hô-va ở Nga."
+    },
+    {
+      "en": "These statements have criticized Russia's unjust and harsh judicial action against a minority religious group known for peaceful religious activity.",
+      "vi": "Các lời nhận xét chỉ trích nước Nga có hành động tư pháp khắc nghiệt và bất công nhắm vào một nhóm tôn giáo nhỏ được biết đến là hoạt động một cách ôn hoà."
+    },
+    {
+      "en": "On July 17, 2017, a three - judge panel of the Appellate Chamber of Russia's Supreme Court upheld the Court's April 20 decision \"to liquidate the religious organization 'Administrative Center of Jehovah's Witnesses in Russia' and the local religious organizations that are part of its structure to turn over to the Russian Federation all property of the liquidated religious organization.\"",
+      "vi": "Ngày 17-7-2017, bồi thẩm đoàn gồm ba thẩm phán thuộc Viện Phúc thẩm của Toà Tối Cao Nga giữ nguyên phán quyết đưa ra ngày 20 tháng 4 là \"đóng cửa tổ chức tôn giáo gọi là 'Trung tâm Hành chính của Nhân Chứng Giê-hô-va tại Nga' và các tổ chức tôn giáo địa phương trực thuộc, đồng thời tịch thu toàn bộ tài sản của tổ chức tôn giáo này.\""
+    },
+    {
+      "en": "With this decision, the Court effectively banned the worship of Jehovah's Witnesses throughout Russia.",
+      "vi": "Với phán quyết ấy, Toà Tối Cao đã cấm đoán sự thờ phượng của Nhân Chứng Giê-hô-va trên khắp nước Nga."
+    },
+    {
+      "en": "The following are excerpts of statements made after the July 17, 2017, decision by the Appellate Chamber of Russia's Supreme Court to uphold the April 20 ruling:",
+      "vi": "Viện Phúc thẩm thuộc Toà Tối Cao Nga giữ nguyên phán quyết đưa ra ngày 20 tháng 4, sau đây là phần trích các lời nhận xét được đưa ra sau ngày 17 - 7 - 2017:"
+    },
+    {
+      "en": "We are deeply concerned by the decision of Russia's Supreme Court to reject the appeal of the Jehovah's Witnesses against their labelling as' extremists. '",
+      "vi": "Chúng tôi rất lo ngại trước phán quyết của Toà Tối Cao Nga là bác bỏ việc kháng án của Nhân Chứng Giê-hô-va về việc cáo buộc họ là 'cực đoan'."
+    },
+    {
+      "en": "This ruling confirms the criminalisation of the peaceful worship of 175.000 Russian citizens and contravenes the right to religious freedom that is enshrined in the Russian Constitution.",
+      "vi": "Phán quyết này xác nhận việc thờ phượng trong sự bình an của 175.000 công dân Nga là trái phép, và như thế là họ đi ngược lại quyền tự do tôn giáo được ghi trong Hiến pháp Nga."
+    },
+    {
+      "en": "- Lord Ahmad of Wimbledon, Minister for Human Rights, Foreign and Commonwealth Office, Great Britain.",
+      "vi": "- Nhà quý tộc thuộc Wimbledon, Bộ trưởng về Nhân quyền, thuộc Văn phòng Đối ngoại, Anh Quốc."
+    },
+    {
+      "en": "The Russian Supreme Court's decision this week against the Jehovah's Witnesses is the latest in a disturbing trend of persecution of religious minorities in Russia.",
+      "vi": "Phán quyết bất lợi của Toà Tối Cao Nga trong tuần này đối với Nhân Chứng Giê-hô-va là điều mới nhất trong xu hướng đáng lo ngại về việc bắt bớ các nhóm tôn giáo nhỏ ở Nga."
+    },
+    {
+      "en": "We urge the Russian authorities to lift the ban on Jehovah's Witnesses' activities in Russia, to reverse the closing of the Jehovah's Witnesses Administrative Center, and to release any members of religious minorities that continue to be unjustly detained for so - called 'extremist' activities.",
+      "vi": "Chúng tôi kêu gọi các viên chức Nga bãi bỏ việc cấm đoán hoạt động của Nhân Chứng Giê-hô-va ở Nga, thu hồi lệnh cấm đóng cửa Trung tâm Hành chính của Nhân Chứng Giê-hô-va và thả bất kỳ thành viên nào đang bị giam giữ vô cớ vì bị xem là tham gia hoạt động 'cực đoan'."
+    },
+    {
+      "en": "- Heather Nauert, Department Spokesperson for the U.S.Department of State.",
+      "vi": "- Bà Heather Nauert, phát ngôn viên cho Bộ Ngoại giao Hoa Kỳ."
+    },
+    {
+      "en": "\"Jehovah's Witnesses, like all other religious groups, must be able to peacefully enjoy freedom of assembly without interference, as guaranteed by the Constitution of the Russian Federation, as well as by Russia's international commitments and international human rights standards.\"",
+      "vi": "'Như mọi nhóm tôn giáo khác, Nhân Chứng Giê-hô-va phải được tự do hội họp trong bình an, không bị cản trở, như được quy định trong Hiến pháp Liên Bang Nga cũng như các cam kết quốc tế của Nga và tiêu chuẩn nhân quyền quốc tế'."
+    },
+    {
+      "en": "- Spokesperson for the European Union External Action Services.",
+      "vi": "- Phát ngôn viên cho Cơ quan Hành động Đối ngoại Châu Âu."
+    },
+    {
+      "en": "The Supreme Court's decision sadly reflects the government's continued equating of peaceful religious freedom practice to extremism.",
+      "vi": "Đáng buồn là phán quyết của Toà Tối Cao cho thấy chính phủ Nga tiếp tục liên kết việc thực hành quyền tự do tôn giáo trong sự bình an với hoạt động cực đoan."
+    },
+    {
+      "en": "The Witnesses are not an extremist group, and should be able to practice their faith openly and freely and without government repression.",
+      "vi": "Các Nhân Chứng không phải là nhóm cực đoan, và cần được thực hành đức tin một cách công khai, tự do mà không bị chính phủ đàn áp."
+    },
+    {
+      "en": "- Daniel Mark, Chairman of the United States Commission on International Religious Freedom.",
+      "vi": "- Ông Daniel Mark, chủ toạ thuộc Uỷ ban Hoa Kỳ về Tự do Tôn giáo Quốc tế."
+    },
+    {
+      "en": "I am very concerned by the fact that the court ban on Jehovah's Witnesses in Russia has been upheld.",
+      "vi": "Tôi rất lo ngại về việc toà án giữ nguyên phán quyết cấm đoán Nhân Chứng Giê-hô-va tại Nga."
+    },
+    {
+      "en": "Despite our appeals on a number of levels, this move makes the peaceful enjoyment of the right to freedom of religion and thought a criminal offence.",
+      "vi": "Dù chúng tôi kiến nghị lên các cấp khác nhau, nhưng hành động cấm đoán khiến việc vui hưởng quyền tự do tôn giáo và tự do suy nghĩ trong sự bình an trở thành một tội."
+    },
+    {
+      "en": "- Gernot Erler, Coordinator for Intersocietal Cooperation With Russia, Central Asia, and the Eastern Partnership Countries, Foreign Ministry of Germany.",
+      "vi": "- Ông Gernot Erler, điều phối viên cho hiệp hội hợp tác về xã hội giữa Nga, Trung Á với các nước quan hệ đối tác Đông Âu, và Bộ Ngoại giao Đức."
+    },
+    {
+      "en": "Russia's recent outrageous decision to ban the Jehovah's Witnesses from existing as a recognized faith community in Russia is a complete violation of the protections for freedom of religion and belief in Article 18 of the Universal Declaration of Human Rights.",
+      "vi": "Phán quyết vô nhân đạo gần đây của Nga là cấm đoán Nhân Chứng Giê-hô-va, không công nhận họ là một tổ chức tôn giáo ở Nga, là hoàn toàn vi phạm việc bảo vệ quyền tự do tôn giáo và tín ngưỡng được ghi trong Điều 18 của Bản tuyên ngôn Quốc tế Nhân quyền."
+    },
+    {
+      "en": "People of goodwill from all faith communities as well as all those who cherish freedom of conscience rights must stand in solidarity with the Jehovah's Witnesses of Russia.",
+      "vi": "Những người có thiện chí từ mọi tổ chức tôn giáo và mọi người quý trọng quyền tự do lương tâm phải đoàn kết với Nhân Chứng Giê-hô-va ở Nga."
+    },
+    {
+      "en": "- Dr.Katrina Lantos Swett, president, Lantos Foundation.",
+      "vi": "- Tiến sĩ Katrina Lantos Swett, chủ tịch của tổ chức Lantos."
+    },
+    {
+      "en": "Prior to the Appellate Chamber's decision, numerous government agencies and officials condemned the Russian Supreme Court's April 20 ruling:",
+      "vi": "Trước khi Viện Phúc thẩm đưa ra phán quyết, nhiều cơ quan và viên chức chính phủ đã lên án phán quyết của Toà Tối Cao Nga đưa ra ngày 20 tháng 4:"
+    },
+    {
+      "en": "\"I asked President Vladimir Putin to use his influence to guarantee minority rights here as well as with Jehovah's witnesses.\"",
+      "vi": "\"Tôi đã xin tổng thống Vladimir Putin dùng ảnh hưởng của ông để bảo vệ quyền cho các nhóm thiểu số trên đất nước này cũng như cho Nhân Chứng Giê-hô-va\"."
+    },
+    {
+      "en": "- Chancellor Angela Merkel, during a news conference with President Putin.",
+      "vi": "- Bà Angela Merkel, thủ tướng Đức, trong một cuộc họp báo với tổng thống Putin."
+    },
+    {
+      "en": "\"The recent decision of the Supreme Court to declare the Jehovah's Witnesses Administrative Center in the Russian Federation an extremist organisation, and to close it down, together with the 395 Local Religious Organisations used by Witnesses, raises serious concerns regarding freedom of religion in Russia and is another example of the legislation against extremism being abused to curtail freedom of expression and assembly.\"",
+      "vi": "\"Phán quyết gần đây của Toà Tối Cao đã tuyên bố Trung tâm Hành chính của Nhân Chứng Giê-hô-va ở Liên Bang Nga là tổ chức cực đoan, và đóng cửa trung tâm này cùng với 395 tổ chức tôn giáo địa phương thuộc Nhân Chứng Giê-hô-va. Phán quyết này gây nhiều lo lắng về quyền tự do tôn giáo ở Nga, và là một ví dụ khác về việc lạm dụng luật chống cực đoan để tước đi quyền tự do ngôn luận và hội họp\"."
+    },
+    {
+      "en": "- Theodora Bakoyannis and Liliane Maury Pasquier, co-rapporteurs of the PACE Monitoring Committee for the Russian Federation.",
+      "vi": "- Bà Theodora Bakoyannis và bà Liliane Maury Pasquier, hai báo cáo viên của Uỷ ban Giám sát thuộc Hội đồng Nghị viện của Uỷ hội Châu Âu cho Liên Bang Nga."
+    },
+    {
+      "en": "Russia's failure to respect religious freedom is yet another inexcusable violation of Moscow's OSCE commitments.",
+      "vi": "Nga không tôn trọng quyền tự do tôn giáo là hành động không thể bào chữa cho việc nước này vi phạm cam kết của OSCE thuộc Mát-xcơ-va."
+    },
+    {
+      "en": "People who practice their faith peacefully should never be in danger of being harassed, fined, or jailed.",
+      "vi": "Những người thực hành đức tin một cách ôn hoà không nên bị ngược đãi, phạt tiền hay bỏ tù."
+    },
+    {
+      "en": "The court order to seize organization property owned by Jehovah's Witnesses adds insult to injury.",
+      "vi": "Việc toà án ra lệnh tịch thu tài sản của Nhân Chứng Giê-hô-va chỉ gây thêm tổn thương cho các Nhân Chứng."
+    },
+    {
+      "en": "I am hopeful that this case will be appealed to the European Court of Human Rights.",
+      "vi": "Tôi mong rằng vụ việc này sẽ được khiếu nại lên Toà án Nhân quyền Châu Âu."
+    },
+    {
+      "en": "- Senator Roger Wicker, Chairman of the Commission on Security and Cooperation in Europe.",
+      "vi": "- Thượng nghị sĩ Roger Wicker, chủ toạ của Uỷ ban vì an ninh và hợp tác trong châu Âu."
+    }
+  ]
+}

@@ -1,0 +1,525 @@
+{
+ "mo_ta": "Mẫu đối chiếu chấm dịch (15/11/2026): phat_lai50 (tập phát triển, KHÔNG dùng giữ riêng), 2 câu hỏi/lĩnh vực (10 câu hỏi = 20%), 5 câu ngẫu nhiên + tóm tắt mỗi câu hỏi, cộng các câu lệch số thật đã biết (nguon_mau=lech_so_da_biet, để có phương sai; báo cáo tách riêng). seed 20261115.",
+ "items": [
+  {
+   "cau_hoi": "XH-04",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kết nối băng thông rộng là công cụ thiết yếu để tiếp cận giao tiếp, thông tin, dịch vụ công, làm việc từ xa, dịch vụ y tế trực tuyến và tài nguyên văn hóa.",
+   "en": "Broadband connectivity is an essential tool for accessing communication, information, public services, remote work, online health services and cultural resources.",
+   "ma": "D001"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo HSBC, giả sử được nâng hạng với vốn hóa hiện tại, chứng khoán Việt Nam sẽ chiếm khoảng 0,6% tỷ trọng trong FTSE Asia và 0,5% trong FTSE EM, và ở kịch bản này khoảng 1,5 tỷ USD vốn ngoại sẽ chảy vào thông qua các quỹ thụ động, chủ yếu từ các quỹ theo dõi FTSE EM và FTSE Global ex US; nếu tỷ trọng trong FTSE EM Asia đạt mức 1,3%, dòng vốn có thể tới 3 tỷ USD.",
+   "en": "According to HSBC, assuming an upgrade at current market capitalization, Vietnamese stocks would account for about 0.6% weighting in FTSE Asia and 0.5% in FTSE EM, and under this scenario about USD 1.5 billion in foreign capital would flow in through passive funds, mainly from funds tracking FTSE EM and FTSE Global ex US; if the weighting in FTSE EM Asia reached 1.3%, inflows could reach USD 3 billion.",
+   "ma": "D002"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Cụ thể, ở bảng xếp hạng fine-tuned models — tức các mô hình được tinh chỉnh từ LLM có sẵn và dữ liệu chuyên ngành — có 9 LLM do nhà phát triển trong nước huấn luyện lọt vào Top 10, trong đó ba vị trí dẫn đầu là VNPTAI-IO-Large-v2, v3 và CakebyVPBank-Large.",
+   "en": "Specifically, on the fine-tuned models leaderboard — models fine-tuned from existing LLMs using specialty data — 9 LLMs trained by domestic developers made it into the Top 10, with the top three positions being VNPTAI-IO-Large-v2, v3, and CakebyVPBank-Large.",
+   "ma": "D003"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Ngày 10-12-2025, Quốc hội đã thông qua Luật Giáo dục đại học và Luật Giáo dục nghề nghiệp, trong đó quy định kể từ ngày 1-1-2026, hội đồng đại học công lập và hội đồng trường của các cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập kết thúc hoạt động.",
+   "en": "On December 10, 2025, the National Assembly passed the Law on Higher Education and the Law on Vocational Education, which stipulate that from January 1, 2026, the university councils of public higher education and public vocational education institutions will cease operations.",
+   "ma": "D004"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Việc bỏ hình phạt tử hình ở 8 tội danh còn đáp ứng yêu cầu hội nhập quốc tế trong lĩnh vực tư pháp hình sự, theo đó xu hướng của các nước trên thế giới là tiếp tục thu hẹp và hạn chế áp dụng hình phạt tử hình, tiến tới không áp dụng hình phạt tử hình và chỉ áp dụng đối với các loại tội ác xâm phạm trực tiếp đến tính mạng con người.",
+   "en": "Abolishing the death penalty for 8 crimes also meets the requirement of international integration in criminal justice, as the global trend is to continue narrowing and limiting the application of the death penalty, moving toward non-application except for crimes that directly violate human life.",
+   "ma": "D005"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Thông tư 19/2026/TT-BGDĐT quy định Sở GDĐT phải thiết lập và công khai số điện thoại đường dây nóng trên Cổng thông tin điện tử của Sở Giáo dục và Đào tạo hoặc tại trụ sở cơ quan Sở để tiếp nhận, xử lý các kiến nghị, phản ánh về hoạt động dạy thêm, học thêm trên địa bàn quản lý, đồng thời xử lý theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền xử lý vi phạm.",
+   "en": "Circular 19/2026/TT-BGDDT requires the Department of Education and Training to establish and publicly post hotline telephone numbers on the Department's portal or at its headquarters to receive and handle petitions and feedback regarding extra teaching and extra study activities within the managed area, while handling violations within its competence or requesting competent agencies to handle violations.",
+   "ma": "D006"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kỳ thi tốt nghiệp THPT 2026 ghi nhận số điểm 10 môn Toán tăng mạnh so với các năm trước (các nguồn đưa ra số liệu toàn quốc không thống nhất, từ hơn 4.000 đến hơn 7.880 bài), trong khi điểm 10 môn Văn không có. Lào Cai có 43-60 điểm 10 Toán, Sở GD&ĐT cho rằng đây là kết quả học lực xuất sắc, bước đầu chưa phát hiện bất thường. Đáng chú ý nhất là điểm thi Trường THPT chuyên Tuyên Quang với 328 thí sinh nhưng có tới 146-147 em đạt điểm 10 Toán, phần lớn không thuộc lớp chuyên Toán, gây tranh cãi lớn trên mạng xã hội. Tuyên Quang đã báo cáo Thủ tướng, rút toàn bộ bài thi để rà soát, kiểm tra học bạ; Bộ GD&ĐT lập tổ công tác phối hợp Bộ Công an xác minh, bước đầu chưa thấy bất thường trong khâu in sao, vận chuyển, chấm thi nhưng nhận định kết quả thi Toán tại điểm thi này có dấu hiệu bất thường, đặc biệt ở khâu coi thi. Công an tỉnh Tuyên Quang đã khởi tố vụ án và khởi tố 4 bị can, trong đó có giáo viên kiêm thư ký hội đồng thi và một phó hiệu trưởng là trưởng điểm thi, với cáo buộc lợi dụng chức vụ quyền hạn. Lãnh đạo tỉnh và Sở GD&ĐT Tuyên Quang khẳng định xử lý khách quan, minh bạch, không có vùng cấm, đồng thời cho biết giám thị coi thi đều được điều động từ trường khác. Vụ việc được so sánh với các tiêu cực thi cử nâng điểm từng xảy ra tại Hà Giang, Sơn La, Hòa Bình năm 2018. Về phổ điểm chung, tỉ lệ bài thi dưới trung bình ở nhóm môn STEM khá cao (Toán 42,34%), điểm trung bình môn Toán toàn quốc được các nguồn nêu khác nhau (5,65 hoặc 5,8-6,2), số thí sinh dự thi môn Toán đạt mức kỷ lục. Một chuyên gia giáo dục cho rằng tỉ lệ điểm giỏi giảm và phổ điểm phân hóa mạnh hơn là dấu hiệu tích cực cho thấy đề thi phản ánh sát năng lực thí sinh, trong khi một số giáo viên trước đó dự đoán phổ điểm sẽ đẹp hơn hoặc tập trung ở mức khá. Nhà chức trách đang rà soát toàn diện quy trình tổ chức thi và đề xuất hoàn thiện quy chế, tăng cường giám sát nhằm ngăn ngừa tiêu cực tương tự.",
+   "en": "Vietnam's 2026 high school graduation exam recorded a sharp rise in perfect Math scores nationwide (sources disagree on exact figures, ranging from over 4,000 to over 7,880), while no perfect Literature score was given. Lao Cai reported 43-60 perfect Math scores, which its Education Department attributed to genuine student excellence, with no anomalies found so far. The most striking case is the Tuyen Quang Gifted High School exam site, where 146-147 out of 328 candidates scored a perfect 10 in Math, mostly students not majoring in Math, sparking major public controversy. Tuyen Quang authorities reported to the Prime Minister, withdrew all perfect-score Math papers for review, and checked student transcripts. The Ministry of Education and Training formed a task force with the Ministry of Public Security; initial findings showed no irregularities in printing, transport, or grading, but concluded the Math results at this site showed signs of anomalies, particularly in exam supervision. Tuyen Quang police opened a criminal case and prosecuted four suspects, including a teacher who served as exam council secretary and a vice principal who headed the exam site, on charges of abuse of power. Provincial leaders pledged a transparent, objective investigation with no exceptions, noting supervisors were rotated in from other schools. The case echoes past exam fraud scandals in Ha Giang, Son La, and Hoa Binh in 2018. Nationally, STEM subjects showed high below-average rates (Math 42.34%), with the national average Math score reported inconsistently (5.65 vs. 5.8-6.2), and record numbers of Math test-takers. One education expert argued the drop in high scores and sharper score distribution reflect improved exam discrimination and more accurate assessment of ability, while some teachers had earlier predicted a more favorable or mid-range score distribution. Authorities are conducting a comprehensive review of exam procedures and proposing regulatory improvements and stronger independent oversight to prevent similar issues.",
+   "ma": "D007"
+  },
+  {
+   "cau_hoi": "XH-04",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Nghị định 301/2026/NĐ-CP có hiệu lực từ ngày 1/9/2026, sửa đổi, bổ sung một số quy định về thực hiện thủ tục hành chính liên thông điện tử đối với trẻ em dưới 6 tuổi, cụ thể là sửa đổi, bổ sung một số điều của Nghị định số 63/2024/NĐ-CP ngày 10 tháng 6 năm 2024 về liên thông điện tử đăng ký khai sinh, đăng ký thường trú, cấp thẻ bảo hiểm y tế cho trẻ em dưới 6 tuổi.",
+   "en": "Decree 301/2026/ND-CP takes effect from September 1, 2026, amending and supplementing a number of regulations on the implementation of inter-connected electronic administrative procedures for children under 6 years old, specifically amending and supplementing a number of articles of Decree No. 63/2024/ND-CP dated June 10, 2024 on inter-connected electronic birth registration, permanent residence registration, and health insurance card issuance for children under 6.",
+   "ma": "D008"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Điều 5 Luật Thương mại điện tử 2025 quy định 06 nguyên tắc trong hoạt động thương mại điện tử, bao gồm tự do thỏa thuận, tuân thủ pháp luật liên quan, không giới hạn địa lý, vai trò bên thứ ba của chủ quản nền tảng, tuân thủ ngành nghề kinh doanh có điều kiện, và giải quyết tranh chấp.",
+   "en": "Article 5 of the E-Commerce Law 2025 stipulates 06 principles in e-commerce activities, including freedom of agreement, compliance with relevant law, no geographical limitation, the third-party role of the platform managing agency, compliance with conditional business professions, and dispute resolution.",
+   "ma": "D009"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo ADB, dù tín dụng mở rộng nhanh và tăng trưởng tổng thể mạnh, tiêu dùng tăng chậm hơn đầu tư, cho thấy tăng trưởng gần đây chủ yếu do đầu tư dẫn dắt.",
+   "en": "According to the bank, despite rapid credit expansion and strong headline growth, consumption has expanded less than investment, suggesting that recent growth has been more investment-led.",
+   "ma": "D010"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Đối với mạng xã hội có hoạt động thương mại điện tử, Luật đã xác định đây là một loại hình nền tảng riêng, độc lập, được thiết kế hệ thống nghĩa vụ phù hợp với tính chất hoạt động, không áp dụng máy móc các quy định như đối với nền tảng thương mại điện tử trung gian, nhưng vẫn bảo đảm không tạo ra khoảng trống trách nhiệm, đặc biệt trong quản lý nội dung kinh doanh, phối hợp xử lý vi phạm và bảo vệ quyền lợi người tiêu dùng.",
+   "en": "For social networks with e-commerce activities, the Law has identified this as a separate, independent type of platform, designed with a system of obligations appropriate to the nature of its operations, without mechanically applying the regulations for intermediary e-commerce platforms, while still ensuring no accountability gap, particularly in managing business content, coordinating violation handling, and protecting consumer rights.",
+   "ma": "D011"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Bảng xếp hạng VMLU leaderboard được tính điểm dựa trên điểm số ở các lĩnh vực khác nhau: kiến thức chung, STEM, khoa học xã hội và nhân văn.",
+   "en": "The ranking of VMLU leaderboard is based on scores in various fields: general knowledge, STEM, social sciences, and humanities.",
+   "ma": "D012"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Về lạm phát, ADB dự báo trong báo cáo tháng 4/2026 rằng lạm phát của Việt Nam sẽ tăng lên 4% trong năm 2026 trước khi giảm xuống 3,8% vào năm 2027, nhưng các báo cáo sau đó đã điều chỉnh tăng dự báo lạm phát năm 2026 lên 4,3%.",
+   "en": "Regarding inflation, ADB forecast in its April 2026 report that Vietnam's inflation would increase to 4% in 2026 before easing to 3.8% in 2027, but subsequent reports revised the 2026 inflation forecast upward to 4.3%.",
+   "ma": "D013"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo quy định của Bộ Giáo dục và Đào tạo, năm 2026, tất cả phương thức xét tuyển sẽ phải dựa vào bảng bách phân vị để quy đổi về thang điểm 30 thống nhất.",
+   "en": "According to the Ministry of Education and Training's regulation, in 2026, all admission methods must rely on the percentile table to convert scores to a unified 30-point scale.",
+   "ma": "D014"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Cuối năm ngoái, Bộ cũng từng cho biết sẽ sửa Thông tư 29, song chủ yếu để phù hợp với mô hình chính quyền hai cấp, cho phép Giám đốc Sở Giáo dục và Đào tạo tăng số tiết dạy thêm trong trường với trường hợp đặc biệt.",
+   "en": "At the end of last year, the Ministry had also stated that it would amend Circular 29, mainly to align with the two-tier government model, allowing Directors of Departments of Education and Training to increase the number of extra teaching periods in school for special cases.",
+   "ma": "D015"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo khảo sát của VnExpress, chi phí học thêm bên ngoài tăng 2-4 lần so với trong trường, với cùng thời lượng, sĩ số lớp.",
+   "en": "According to a VnExpress survey, the cost of extra tutoring outside school increased 2-4 times compared to tutoring within school, for the same duration and class size.",
+   "ma": "D016"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kể từ ngày 1/1/2026, các cơ sở giáo dục công lập không tổ chức hội đồng trường nên không còn các chức danh gắn với hội đồng trường.",
+   "en": "From January 1, 2026, public educational institutions will no longer organize university councils, so job titles associated with university councils will no longer exist.",
+   "ma": "D017"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Ngày 12-9-2025, Bộ Giáo dục và Đào tạo đã đề nghị các cơ sở giáo dục đại học và giáo dục nghề nghiệp tạm dừng công tác quy hoạch và xem xét bổ nhiệm mới lãnh đạo hội đồng trường, lãnh đạo nhà trường.",
+   "en": "On September 12, 2025, the Ministry of Education and Training requested that higher education and vocational education institutions temporarily suspend planning and consideration of new appointments for university council leadership and school leadership.",
+   "ma": "D018"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "HSBC ước tính dòng vốn từ các quỹ chủ động sau khi nâng hạng sẽ dao động từ 1,9 tỷ đến 7,4 tỷ USD, tùy thuộc vào tỷ trọng của Việt Nam trong chỉ số.",
+   "en": "HSBC estimates that capital flows from active funds following the upgrade would range from USD 1.9 billion to USD 7.4 billion, depending on Vietnam's weighting in the index.",
+   "ma": "D019"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "lech_so_da_biet",
+   "vi": "Khuôn khổ pháp lý hiện hành (tức Nghị định 52/2013/NĐ-CP) chỉ bao phủ hạn chế các mô hình kinh doanh mới như bán hàng livestream và tiếp thị liên kết, đồng thời chồng chéo với các luật quan trọng khác về bảo vệ người tiêu dùng, thuế và sở hữu trí tuệ, dẫn đến sự thiếu nhất quán trong thực thi.",
+   "en": "The existing framework provides only limited coverage of new business models such as livestream sales and affiliate marketing, and it also overlaps with other key laws on consumer protection, taxation, and intellectual property, leading to enforcement inconsistencies.",
+   "ma": "D020"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Đối với Tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh, thực tiễn xét xử cho thấy chủ yếu là giả nhãn mác, thuốc kém chất lượng, không có tác dụng chữa bệnh, rất khó xác định có gây chết người hay không để áp dụng hình phạt tử hình, do vậy trên thực tế chưa có trường hợp nào bị tuyên án tử hình về tội danh này; ngoài ra, xét về tính nguy hiểm cho xã hội của hành vi, hành vi này không nguy hiểm cho xã hội như hành vi giết người hay khủng bố.",
+   "en": "Regarding the crime of producing and trading counterfeit medicines and disease-prevention drugs, judicial practice shows that most cases involve fake labels and substandard, ineffective medicines, making it very difficult to determine whether death was caused in order to apply the death penalty; as a result, no one has ever actually been sentenced to death for this crime, and, in terms of social danger, this act is not as dangerous to society as murder or terrorism.",
+   "ma": "D021"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo quy định, các hội đồng có trách nhiệm bàn giao toàn bộ hồ sơ, tài liệu liên quan cho hiệu trưởng, và hiệu trưởng phải báo cáo kết quả tiếp nhận bàn giao với cơ quan quản lý trực tiếp hoặc báo cáo Bộ Giáo dục và Đào tạo đối với các cơ sở không có cơ quan quản lý trực tiếp trong thời hạn từ 3-6 tháng.",
+   "en": "Under the regulation, the councils are responsible for handing over all related files and documents to the principal, and the principal must report the handover results to the direct managing agency, or to the Ministry of Education and Training for institutions without a direct managing agency, within a time limit of 3-6 months.",
+   "ma": "D022"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Cùng với việc triển khai nền tảng AI, Bộ Khoa học và Công nghệ đã hoàn thành kết nối 7/7 cơ sở dữ liệu chuyên ngành với Trung tâm Dữ liệu quốc gia, đồng thời ban hành Từ điển dữ liệu dùng chung, đây là những nhiệm vụ được thực hiện trong khuôn khổ Kế hoạch hành động 100 ngày xử lý các điểm nghẽn về chuyển đổi số.",
+   "en": "Alongside the rollout of the AI platform, the Ministry of Science and Technology completed connecting 7/7 specialized databases to the National Data Center and issued a Common Data Dictionary, tasks carried out under the 100-Day Action Plan to resolve digital transformation bottlenecks.",
+   "ma": "D023"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Giáo sư Daniel E. Ho nhận định chính phủ Mỹ có một cơ hội đặc biệt để nắm bắt thời điểm đổi mới AI này nhằm hiện đại hóa các chương trình liên bang, làm cho các cơ quan hiệu quả hơn, xúc tác cho các tiến bộ khoa học, và bảo vệ các quyền dân sự cùng tự do vì lợi ích của tất cả người dân Mỹ.",
+   "en": "Professor Daniel E. Ho stated that the U.S. government has an exceptional opportunity to seize this moment of AI innovation to modernize federal programs, make agencies more effective, catalyze scientific advancements, and protect civil rights and liberties for the benefit of all Americans.",
+   "ma": "D024"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Việt Nam đã có Chiến lược quốc gia về AI đến năm 2030 với tầm nhìn vươn lên dẫn đầu khu vực Đông Nam Á.",
+   "en": "Vietnam already has a National AI Strategy to 2030 with a vision of rising to lead the Southeast Asian region.",
+   "ma": "D025"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Tính đến tháng 10/2026, Bộ Khoa học và Công nghệ Việt Nam đã triển khai thử nghiệm diện rộng nền tảng AI hỗ trợ công vụ tại toàn bộ 24 bộ, cơ quan ngang bộ và 34 địa phương, cấp hơn 539.000 tài khoản, cùng với ban hành Từ điển dữ liệu dùng chung và các công văn đôn đốc sử dụng. Nền tảng hỗ trợ cán bộ soạn thảo văn bản, kiểm tra lỗi, tóm tắt họp, phân tích dữ liệu và hỗ trợ ra quyết định, song các cơ quan khuyến nghị cán bộ không phụ thuộc hoàn toàn vào AI mà cần kiểm tra kỹ thông tin và kết hợp kinh nghiệm cá nhân. Về an toàn thông tin, Việt Nam có khung pháp lý gồm Luật An ninh mạng 2018, Nghị định 13/2023/NĐ-CP, Luật Bảo vệ dữ liệu cá nhân 2025 và Nghị định 356/2025/NĐ-CP, cùng các hướng dẫn cụ thể về quản lý tài khoản, phân quyền truy cập, không tiết lộ thông tin nhạy cảm khi dùng chatbot AI. Việc triển khai nằm trong Kế hoạch hành động 100 ngày xử lý điểm nghẽn chuyển đổi số, với các kết quả như kết nối 7/7 cơ sở dữ liệu chuyên ngành, rà soát 79 nền tảng số dùng chung và tái cấu trúc 56/56 thủ tục hành chính cấp bộ. Chuyên gia trong và ngoài nước (UNDP, IPS) đánh giá AI có tiềm năng lớn cho khu vực công nếu có chiến lược, đầu tư và đạo đức đúng đắn, nhưng cũng cảnh báo rủi ro về quyền riêng tư, dữ liệu phân mảnh, chi phí vận hành và thiếu nhân lực kỹ thuật — các thách thức này cũng được ghi nhận tương tự trong kinh nghiệm quốc tế như tại Mỹ, nơi AI được dùng để cải thiện dịch vụ công nhưng vẫn còn lo ngại về bảo vệ quyền riêng tư người dân.",
+   "en": "As of October 2026, Vietnam's Ministry of Science and Technology has piloted an AI platform supporting public administration across all 24 ministries/ministerial-level agencies and 34 localities, issuing over 539,000 accounts, alongside a shared data dictionary and directives urging usage. The platform assists officials with drafting documents, error-checking, meeting summaries, data analysis and decision support, though authorities advise officials not to rely entirely on AI and to verify information using personal expertise. On data security, Vietnam has a legal framework including the 2018 Cybersecurity Law, Decree 13/2023/NĐ-CP, the 2025 Personal Data Protection Law, and Decree 356/2025/NĐ-CP, plus specific guidance on account management, access control, and avoiding sharing sensitive information via AI chatbots. This rollout is part of a 100-day action plan to address digital transformation bottlenecks, with results including connecting 7/7 specialized databases, reviewing 79 shared national digital platforms, and restructuring 56/56 ministerial administrative procedures. Experts (UNDP, IPS) see significant potential for AI in the public sector given proper strategy, investment and ethics, but also warn of risks including privacy concerns, fragmented data, operational costs, and talent shortages—challenges similarly noted in international experience such as in the US, where AI improves public services but raises ongoing privacy concerns.",
+   "ma": "D026"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Bộ Công an cho biết việc bỏ 8 tội danh có hình phạt tử hình được đề xuất trên cơ sở căn cứ vào tính chất, mức độ của hành vi phạm tội và tầm quan trọng của khách thể được bảo vệ; kết quả tổng kết thi hành Bộ luật Hình sự cho thấy nhiều tội danh có quy định tử hình nhưng không áp dụng trên thực tế; kinh nghiệm quốc tế cho thấy xu hướng giảm hình phạt tử hình là phổ biến, trong 193 quốc gia thành viên Liên hợp quốc chỉ còn hơn 50 quốc gia quy định hình phạt tử hình; và trách nhiệm, nghĩa vụ của Việt Nam khi là thành viên các điều ước quốc tế, trong đó khoản 2 Điều 6 Công ước của Liên hợp quốc về quyền dân sự và chính trị xác định chỉ được áp dụng tử hình đối với những tội ác nghiêm trọng nhất.",
+   "en": "The Ministry of Public Security stated that the proposal to abolish the death penalty for 8 crimes was based on the nature and extent of the criminal act and the importance of the protected object; the review of Penal Code enforcement showing that many crimes still carrying the death penalty were not applied in practice; international experience showing a prevalent trend of reducing the death penalty, with only over 50 out of 193 UN member states still providing for the death penalty; and Vietnam’s responsibilities and obligations as a member of relevant international treaties, including Article 6(2) of the UN Covenant on Civil and Political Rights, which states that the death penalty may only be imposed for the most serious crimes.",
+   "ma": "D027"
+  },
+  {
+   "cau_hoi": "KT-04",
+   "loai": "cau",
+   "nguon_mau": "lech_so_da_biet",
+   "vi": "Để đạt mục tiêu khởi công tháng 12/2027, cần hoàn thành nhiều nhiệm vụ lớn bao gồm khảo sát, lập và phê duyệt báo cáo nghiên cứu khả thi, giải phóng mặt bằng, thiết kế, phân chia và lựa chọn gói thầu xây lắp, cùng việc đáp ứng các điều kiện khởi công.",
+   "en": "Meeting that target will require the completion of a number of major tasks, including surveys, preparation and approval of the feasibility study report, land clearance, design work, division and selection of construction packages, and fulfillment of the conditions required to begin construction.",
+   "ma": "D028"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo Tổng cục Thống kê, GDP Việt Nam 6 tháng đầu năm 2026 tăng 8,18%, quý II tăng 8,39%, với đóng góp tích cực từ công nghiệp - xây dựng, dịch vụ và nông nghiệp; GDP 9 tháng ước tăng 9,01%, tiến gần mục tiêu tăng trưởng hai con số mà Nghị quyết 01/NQ-CP (8/1/2026) đặt ra là phấn đấu từ 10% trở lên cho cả năm 2026, gắn với ổn định vĩ mô, kiểm soát lạm phát và 12 nhóm nhiệm vụ, giải pháp. Các tổ chức quốc tế (ADB, World Bank, IMF) đưa ra dự báo không thống nhất và có nhiều phiên bản khác nhau theo thời gian công bố: ADB từng dự báo 6,4% rồi điều chỉnh lên 7,2%, sau đó nâng lên 7,8% cho năm 2026; World Bank dao động từ 6,1% đến 6,8%; IMF dự báo từ 5,6% đến 8,4% tùy báo cáo; UOB cũng có hai mức dự báo khác nhau (7% và 7,5%). Các tổ chức nhận định kinh tế Việt Nam có độ mở lớn, nhạy cảm với biến động toàn cầu, tăng trưởng chủ yếu do đầu tư dẫn dắt, công nghiệp vẫn là động lực chính, trong khi tiêu dùng tăng chậm hơn. Giới chuyên gia trong nước cho rằng khoa học công nghệ, đổi mới sáng tạo và kinh tế số mới chỉ đóng vai trò hỗ trợ chứ chưa là động lực chính; 12/34 địa phương đạt tăng trưởng GRDP từ 10% trở lên, dẫn đầu là Quảng Ninh. Tổng cục trưởng Nguyễn Thị Hương nhấn mạnh cần nâng cao chất lượng, năng suất, ổn định vĩ mô, thể chế vững mạnh và đổi mới sáng tạo để đạt tăng trưởng bền vững. Về thách thức, nửa cuối năm 2026 đối mặt áp lực từ giá nguyên liệu đầu vào tăng, nhập siêu do nhập khẩu nguyên vật liệu và linh kiện tăng mạnh, tiêu dùng Nhà nước giảm, trong khi tích lũy tài sản là động lực tăng trưởng nổi bật; ADB cảnh báo rủi ro cấu trúc do phụ thuộc tín dụng ngân hàng thương mại tài trợ hạ tầng và đầu tư tư nhân, có thể gây rủi ro thanh khoản và chất lượng tài sản ngân hàng.",
+   "en": "According to Vietnam's General Statistics Office, GDP grew 8.18% in H1 2026 and 8.39% in Q2, driven positively by industry-construction, services and agriculture; nine-month GDP growth is estimated at 9.01%, approaching the double-digit target set by Resolution 01/NQ-CP (issued January 8, 2026), which aims for growth of 10% or more for full-year 2026, alongside macroeconomic stability, inflation control, and 12 groups of tasks and solutions. International organizations (ADB, World Bank, IMF) offer inconsistent forecasts that vary across different reports: ADB initially forecast 6.4% then revised to 7.2%, later raising it to 7.8% for 2026; World Bank estimates ranged from 6.1% to 6.8%; IMF forecasts varied between 5.6% and 8.4% depending on the report; UOB also gave two different forecasts (7% and 7.5%). These organizations note Vietnam's high economic openness makes it sensitive to external shocks, with growth mainly investment-driven, industry remaining the key engine, while consumption grows more slowly than investment. Domestic experts note that science, technology, innovation and the digital economy currently only play a supporting role rather than being the main growth driver; 12 of 34 localities achieved GRDP growth of 10% or more in the first nine months, led by Quang Ninh. GSO Director General Nguyen Thi Huong stressed the need to improve quality, productivity, macro stability, strong institutions, and innovation for sustainable growth. Regarding challenges, the second half of 2026 faces pressure from rising input material costs, a trade deficit driven by surging imports of raw materials and components, declining state consumption, while asset accumulation stands out as a key growth driver; ADB warns of structural risks from heavy reliance on commercial bank credit to finance large-scale infrastructure and private investment projects, which could increase liquidity risks and affect banking asset quality.",
+   "ma": "D029"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Thông tư 19/2026/TT-BGDĐT, ban hành ngày 31/3/2026 và có hiệu lực từ 15/5/2026, sửa đổi Thông tư 29/2024 về dạy thêm, học thêm theo hướng làm rõ khái niệm dạy thêm, học thêm, phân định với các hoạt động giáo dục tăng cường như văn hóa, nghệ thuật, thể thao, ngoại ngữ, STEM/STEAM, năng lực số, AI, hướng nghiệp, kỹ năng sống không thuộc phạm vi điều chỉnh. Thông tư mới vẫn giữ mức tối đa 2 tiết/tuần/môn dạy thêm trong trường nhưng cho phép Giám đốc Sở GDĐT xem xét tăng thời lượng theo đề xuất của Hiệu trưởng; đồng thời bổ sung quy định giáo viên dạy thêm ngoài trường phải báo cáo Hiệu trưởng, cơ sở dạy thêm phải đăng ký kinh doanh và công khai thông tin, cùng cơ chế thanh tra, kiểm tra và đường dây nóng từ cấp trường, UBND xã đến Sở GDĐT để tiếp nhận phản ánh. Việc sửa đổi diễn ra sau một năm Thông tư 29 gây tranh cãi: một số ý kiến ghi nhận kết quả tích cực như giảm dạy thêm tràn lan, tách bạch lợi ích kinh tế của giáo viên, trong khi nhiều phụ huynh phản ánh chi phí học thêm ngoài trường tăng 2-4 lần so với trong trường, phát sinh thêm chi phí đưa đón. Bộ GDĐT cho biết đã lấy ý kiến rộng rãi trước khi ban hành và khẳng định đây là điều chỉnh cho phù hợp thực tế chứ không phải nới lỏng quy định. Các chuyên gia giáo dục nhìn chung cho rằng nguồn gốc vấn đề nằm ở áp lực thi cử, cách đánh giá và thu nhập giáo viên; có ý kiến nhấn mạnh cần giữ nguyên tắc cấm giáo viên dạy thêm chính học sinh mình để tránh xung đột lợi ích, trong khi có ý kiến cho rằng nhu cầu học thêm, nhất là với học sinh cuối cấp, là có thật và cần được tổ chức công khai, minh bạch thay vì siết quá chặt khiến hoạt động chuyển ra ngoài trường. Nhìn chung, các nguồn chưa thống nhất về việc liệu các điều chỉnh mới có giải quyết được gốc rễ vấn đề dạy thêm, học thêm hay không.",
+   "en": "Circular 19/2026/TT-BGDĐT, issued on March 31, 2026 and effective from May 15, 2026, amends Circular 29/2024 on extra tutoring by clarifying the definition of tutoring and distinguishing it from supplementary educational activities such as culture, arts, sports, foreign language enhancement, STEM/STEAM, digital literacy, AI, career orientation, and life skills, which now fall outside its scope. The new circular keeps the cap of 2 periods/week/subject for in-school tutoring but allows provincial Department of Education directors to approve increases upon principals' proposals; it also requires teachers tutoring outside school to report to their principals, mandates business registration and information disclosure for outside tutoring centers, and establishes inspection mechanisms and hotlines at school, commune, and provincial department levels to receive complaints. The amendment follows a year of controversy over Circular 29: some experts note positive results such as reduced rampant tutoring and separation of teachers' financial interests from teaching, while many parents report that outside tutoring costs rose 2-4 times compared to in-school tutoring, adding transportation expenses. The Ministry of Education and Training says it consulted widely before issuing the revision and insists it is a practical adjustment rather than a loosening of rules. Education experts generally agree the root causes lie in exam pressure, assessment methods, and teacher income; some stress the importance of maintaining the ban on teachers tutoring their own students to avoid conflicts of interest, while others argue that tutoring demand, especially among students in final grades, is real and should be managed transparently rather than restricted too tightly, which risks pushing tutoring outside school oversight. Overall, sources remain divided on whether the new adjustments effectively address the underlying causes of the tutoring issue.",
+   "ma": "D030"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Tự chủ đại học được xem là một yếu tố quan trọng giúp nâng cao chất lượng đào tạo, nghiên cứu khoa học và cải tiến công tác quản lý.",
+   "en": "University autonomy is regarded as an important factor helping to improve training quality, scientific research and management practices.",
+   "ma": "D031"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo kịch bản lạc quan nhất của HSBC, việc FTSE nâng hạng có thể thu hút tối đa 10,4 tỷ USD vốn ngoại vào thị trường chứng khoán Việt Nam, tuy nhiên dòng vốn thực tế sẽ chỉ ở mức vừa phải và phân bổ dần.",
+   "en": "According to HSBC's most optimistic scenario, the FTSE upgrade could attract up to a maximum of USD 10.4 billion in foreign capital into Vietnam's stock market, though actual inflows would only be moderate and gradually allocated.",
+   "ma": "D032"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Thầy giáo Trần Mạnh Tùng ở Hà Nội nhấn mạnh cần giữ nguyên nguyên tắc cấm giáo viên dạy thêm chính học sinh của mình, vì khi giáo viên vừa giảng dạy, đánh giá trên lớp, vừa tổ chức dạy thêm thu phí, rất dễ dẫn đến xung đột lợi ích.",
+   "en": "Teacher Tran Manh Tung in Hanoi emphasized the need to retain the principle banning teachers from giving extra paid tutoring to their own students, because when a teacher both teaches and assesses in class while also organizing fee-based extra tutoring, this easily leads to conflicts of interest.",
+   "ma": "D033"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Luật Thương mại điện tử 2025, số 122/2025/QH15, được Quốc hội thông qua ngày 10/12/2025, áp dụng đối với tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động thương mại điện tử tại Việt Nam, có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+   "en": "E-Commerce Law 2025, No. 122/2025/QH15, passed by the National Assembly on December 10, 2025, applies to domestic and foreign organizations and individuals participating in e-commerce activities in Vietnam, and takes effect from July 1, 2026.",
+   "ma": "D034"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kho lưu trữ VMLU trên Github trình bày chi tiết kết quả benchmark cho các mô hình công khai, giải thích các kỹ thuật prompting và chỉ số đánh giá được sử dụng, đồng thời cung cấp mã nguồn benchmarking để hỗ trợ việc tái lập kết quả.",
+   "en": "The VMLU Github repository presents a detailed exposition of benchmarking results for publicly available models, elucidating the techniques employed in prompting and the metrics used for evaluation, and makes its benchmarking code accessible to facilitate result replication.",
+   "ma": "D035"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "FTSE Russell thông báo nâng hạng thị trường chứng khoán Việt Nam từ Cận biên lên Mới nổi thứ cấp, có hiệu lực từ 21/9/2026 (thời điểm thông báo chính thức được nêu khác nhau giữa các nguồn: tháng 3/2026 công bố ngày 7/4/2026, hoặc ngày 7/10/2025), mở đầu lộ trình bốn giai đoạn đưa Việt Nam vào bộ chỉ số FTSE GEIS kéo dài đến tháng 9/2027, với 27 cổ phiếu được bổ sung theo công bố ngày 21/8. Các ước tính về dòng vốn ngoại chảy vào rất khác nhau tùy nguồn và kịch bản, dao động từ khoảng 1,5-6 tỷ USD (theo FTSE Russell, HSBC, SSI Research) đến tối đa 10,4 tỷ USD (kịch bản lạc quan nhất của HSBC) hoặc 3-25 tỷ USD theo ước tính của Ngân hàng Thế giới cho các năm tới. Trên thực tế, một tháng sau khi nâng hạng, khối ngoại bán ròng 19/20 phiên với tổng giá trị khoảng 24.800 tỷ đồng, và dòng vốn thực tế trong tháng 9/2026 (khoảng 231 triệu USD) được đánh giá khá khiêm tốn so với dự báo và so với mức bán ròng hơn 90.000 tỷ đồng trong tám tháng đầu năm; việc đối chiếu dòng vốn thực tế so với dự báo cũng gặp khó khăn do thiếu dữ liệu xác nhận thực thi của các quỹ. Trước đó khối ngoại đã có dấu hiệu mua ròng trở lại trong một số phiên và tuần cuối tháng 8. Về phía chính sách, Việt Nam đã gỡ bỏ yêu cầu ký quỹ trước giao dịch (pre-funding) qua cơ chế NPF và hiện đại hóa hạ tầng giao dịch, được xem là kết quả nỗ lực phối hợp giữa Chính phủ, Bộ Tài chính và Ủy ban Chứng khoán Nhà nước, trong khi vấn đề ngoại hối vẫn là nút thắt chưa có lộ trình cụ thể và thuộc thẩm quyền Ngân hàng Nhà nước, cơ quan này được khuyến nghị điều hành linh hoạt để ổn định tỷ giá và kinh tế vĩ mô trước dòng vốn ngoại.",
+   "en": "FTSE Russell announced Vietnam's upgrade from Frontier to Secondary Emerging Market status, effective 21 September 2026 (sources differ on the official announcement date: March 2026 with confirmation on 7 April 2026, or 7 October 2025), launching a four-phase inclusion into the FTSE GEIS index running through September 2027, with 27 stocks added per the 21 August announcement. Estimates of foreign capital inflows vary widely by source and scenario, ranging from about $1.5-6 billion (per FTSE Russell, HSBC, SSI Research) up to a maximum $10.4 billion (HSBC's most optimistic scenario) or $3-25 billion per World Bank estimates over coming years. In practice, one month after the upgrade, foreign investors net sold in 19 of 20 trading sessions totaling about VND 24,800 billion, and actual September 2026 inflows (around $231 million) were assessed as modest relative to forecasts and to net selling exceeding VND 90,000 billion over the first eight months of the year; verifying actual versus forecast flows remains difficult due to lack of confirmed fund execution data. Earlier, foreign investors showed some net buying in certain sessions and in the last week of August. On the policy side, Vietnam removed the pre-funding requirement via the NPF mechanism and modernized trading infrastructure, seen as the result of coordinated efforts by the Government, Ministry of Finance, and State Securities Commission, while foreign exchange issues remain an unresolved bottleneck under the State Bank of Vietnam's authority without a concrete roadmap, with the central bank advised to maintain flexible monetary policy to stabilize the exchange rate and macroeconomy amid incoming foreign capital.",
+   "ma": "D036"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "lech_so_da_biet",
+   "vi": "Trước khi có Luật Thương mại điện tử 2025, hoạt động thương mại điện tử chủ yếu được điều chỉnh bởi Nghị định 52/2013/NĐ-CP, nhưng trên thực tế nhiều mô hình kinh doanh phức tạp đã phát sinh vượt ra ngoài khuôn khổ hiện hành này.",
+   "en": "Previously, e-commerce activities were mainly regulated by Decree 52/2013/ND-CP, while in practice, many complex business models arose, going beyond the current framework.",
+   "ma": "D037"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Trước ngày 1/7/2025, Bộ luật Hình sự 2015 quy định 18 tội danh có khung hình phạt tử hình; số điều luật quy định tử hình đã giảm dần qua các thời kỳ (từ 44 điều năm 1985 xuống 18 điều năm 2015). Ngày 25/6/2025, Quốc hội thông qua Luật số 86/2025/QH15 sửa đổi Bộ luật Hình sự, có hiệu lực từ 1/7/2025, bãi bỏ hình phạt tử hình với 8 tội danh (gồm lật đổ chính quyền, gián điệp, phá hoại cơ sở vật chất-kỹ thuật, sản xuất/buôn bán thuốc giả, vận chuyển trái phép ma túy, tham ô, nhận hối lộ, phá hoại hòa bình/gây chiến tranh xâm lược), thay bằng tù chung thân không xét giảm án; riêng tội tham ô và nhận hối lộ chỉ được xét giảm nếu nộp lại ít nhất 3/4 tài sản và hợp tác với cơ quan chức năng. Các nguồn chưa thống nhất về số tội danh còn giữ án tử hình sau sửa đổi: một nguồn nêu còn 10 tội danh (như phản bội Tổ quốc, bạo loạn, khủng bố, giết người, hiếp dâm trẻ em, ma túy, khủng bố, tội ác chiến tranh...), trong khi một đề xuất khác từng nêu chỉ giữ 4 tội danh; nguồn về luật chính thức chỉ xác nhận việc bãi bỏ ở 8 tội danh mà không nêu rõ số tội danh còn lại. Bộ Công an và Chính phủ giải trình việc sửa đổi nhằm thể chế hóa chủ trương thu hẹp án tử hình, đáp ứng hội nhập quốc tế, khắc phục bất cập khi khung hình phạt giữa chung thân và tử hình chưa phù hợp, đồng thời dẫn chứng thực tiễn xét xử (như tội thuốc giả chưa từng bị tuyên tử hình, tội vận chuyển ma túy chiếm tỷ lệ tử hình cao, nhiều người vận chuyển là dân tộc thiểu số hoàn cảnh khó khăn). Dự thảo từng đề xuất bổ sung khung chung thân không giảm án cho một số tội danh khác nhưng vẫn giữ tử hình là mức cao nhất. Cộng đồng quốc tế (Văn phòng Cao ủy Nhân quyền LHQ, Tổ chức Ân xá Quốc tế) hoan nghênh bước tiến này nhưng cho rằng còn chưa đủ, kêu gọi tiến tới xóa bỏ hoàn toàn án tử hình; trong nước có ý kiến đại biểu Quốc hội và chuyên gia tranh luận trái chiều, một số cho rằng không nên bỏ tử hình với tội vận chuyển ma túy do tính nguy hiểm cao, số khác ủng hộ thu hẹp phạm vi tử hình vì tính nhân đạo. Dữ liệu thống kê về án tử hình tại Việt Nam được coi là bí mật nhà nước, khó xác định số liệu chính xác, và Việt Nam vẫn được xếp vào nhóm quốc gia duy trì hình phạt tử hình.",
+   "en": "Before 1 July 2025, Vietnam's 2015 Penal Code specified 18 crimes punishable by death, with the number of death-penalty articles having gradually declined over past decades (from 44 in 1985 to 18 in 2015). On 25 June 2025, the National Assembly passed Law No. 86/2025/QH15 amending the Penal Code, effective from 1 July 2025, abolishing the death penalty for 8 crimes (including subversion, espionage, sabotage of material-technical foundations, production/trading of counterfeit medicine, illegal drug transportation, embezzlement, bribery, and sabotage of peace/waging war of aggression), replacing it with life imprisonment without parole; for embezzlement and bribery, sentence reduction is only possible if at least three-quarters of the embezzled/bribed assets are returned and the offender cooperates with authorities. Sources disagree on how many crimes still carry the death penalty after the amendment: one source states 10 remain (e.g., treason, rebellion, terrorism, murder, rape of minors, drug-related crimes, war crimes), while an earlier proposal suggested keeping only 4 crimes; the source on the official law only confirms abolition for 8 crimes without specifying the remaining number. The Ministry of Public Security and the Government explained the amendment aims to institutionalize the Party's policy of narrowing the death penalty's scope, meet international integration requirements, and address inconsistencies between life imprisonment and death penalty sentencing, citing practical evidence (e.g., no death sentence ever issued for counterfeit medicine crimes, high proportion of death sentences for drug trafficking, many drug couriers being disadvantaged ethnic minorities). An earlier draft had proposed adding life-without-parole sentencing options for several other crimes while keeping death as the maximum penalty. International bodies (UN Human Rights Office, Amnesty International) welcomed the reform as a positive step but said it falls short, urging Vietnam toward full abolition; domestically, National Assembly deputies and experts debated the issue, with some opposing abolition for drug trafficking due to its severity and others supporting the narrowing of death penalty scope as humane progress. Death penalty data in Vietnam remains classified as a state secret, making accurate statistics difficult to obtain, and Vietnam remains classified as a retentionist country regarding capital punishment.",
+   "ma": "D038"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kỳ thi tốt nghiệp THPT năm 2026 ghi nhận môn Toán có số lượng điểm 10 tăng mạnh so với các năm trước, trong khi một số môn như Vật lý, Địa lý hay Giáo dục Kinh tế và Pháp luật có sự sụt giảm đáng kể về mặt bằng điểm.",
+   "en": "The 2026 high school graduation exam recorded a sharp increase in the number of perfect 10-point scores in Mathematics compared to previous years, while some subjects such as Physics, Geography, and Economics and Law Education showed a significant drop in the overall score level.",
+   "ma": "D039"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Luật Thương mại điện tử số 122/2025/QH15 được Quốc hội thông qua ngày 10/12/2025, có hiệu lực từ 01/7/2026, gồm 7 chương 41 điều, quy định chính sách phát triển thương mại điện tử, nền tảng và trách nhiệm của các chủ thể, thương mại điện tử có yếu tố nước ngoài, trách nhiệm của tổ chức cung cấp dịch vụ hỗ trợ và ứng dụng công nghệ trong quản lý, xử lý vi phạm. Luật áp dụng cho tổ chức, cá nhân trong và ngoài nước tham gia thương mại điện tử tại Việt Nam, quy định 6 nguyên tắc hoạt động (Điều 5) và phân loại nền tảng thành bốn loại: kinh doanh trực tiếp, trung gian, mạng xã hội có chức năng thương mại điện tử và nền tảng tích hợp đa dịch vụ. Luật nghiêm cấm kinh doanh hàng giả, hàng xâm phạm sở hữu trí tuệ, hàng nhập lậu, hàng không rõ nguồn gốc (Điều 6); yêu cầu người bán định danh qua VNeID; lần đầu công nhận KOL/KOC là người bán với nghĩa vụ tương ứng và yêu cầu nền tảng giám sát livestream theo thời gian thực. Chủ quản nền tảng chịu trách nhiệm chính về xây dựng, vận hành, kiểm soát thuật toán, phải công khai tiêu chí gợi ý/sắp xếp/ưu tiên hiển thị sản phẩm minh bạch, không gây nhầm lẫn hay tạo lợi thế không công bằng, và phải cung cấp dữ liệu, tài liệu thuật toán cho cơ quan quản lý khi thanh tra, điều tra; tuy nhiên bằng chứng hiện có không nêu rõ điều khoản cụ thể quy định nghĩa vụ công khai này, và các chi tiết sẽ được cụ thể hóa qua nghị định, thông tư hướng dẫn. Về trách nhiệm liên đới, luật giới thiệu cơ chế nền tảng có thể phải bồi thường liên đới cùng người bán khi không tuân thủ đầy đủ quy định gây thiệt hại cho người mua; đại biểu Quốc hội (như bà Ma Thị Thúy) đề nghị quy định rõ hơn theo hướng chủ sở hữu nền tảng chịu trách nhiệm liên đới nếu biết hoặc có cơ sở xác định vi phạm của người bán mà không ngăn chặn, xử lý, trong bối cảnh Việt Nam có hơn 70.000 website/ứng dụng thương mại điện tử và nhiều nền tảng xuyên biên giới chưa tuân thủ đầy đủ. Đối với mạng xã hội có hoạt động thương mại điện tử, luật coi đây là loại hình nền tảng riêng với hệ thống nghĩa vụ phù hợp, không áp dụng máy móc quy định như nền tảng trung gian nhưng vẫn đảm bảo không có khoảng trống trách nhiệm. Trước đó, hoạt động thương mại điện tử được điều chỉnh bởi Nghị định 52/2013/NĐ-CP (sửa đổi bởi Nghị định 85/2021/NĐ-CP, hiệu lực từ 01/01/2022) với các quy định như gỡ bỏ thông tin vi phạm trong 24 giờ, phối hợp xử lý xâm phạm sở hữu trí tuệ; khung pháp lý này được coi là dấu mốc ban đầu nhưng bộc lộ hạn chế khi không theo kịp các mô hình mới như livestream, tiếp thị liên kết và chồng chéo với các luật khác, dẫn đến thiếu nhất quán trong thực thi, một phần lý do thúc đẩy ban hành Luật Thương mại điện tử 2025.",
+   "en": "Vietnam's E-commerce Law No. 122/2025/QH15 was passed by the National Assembly on 10/12/2025, effective from 1/7/2026, comprising 7 chapters and 41 articles covering e-commerce development policy, platforms and stakeholder responsibilities, cross-border e-commerce, obligations of support service providers, and technology application in management and violation handling. The law applies to domestic and foreign entities engaged in e-commerce in Vietnam, sets out 6 operating principles (Article 5), and classifies platforms into four types: direct sales, intermediary, social media with e-commerce functions, and integrated multi-service platforms. It bans trading in counterfeit goods, IP-infringing goods, smuggled goods, and goods of unclear origin (Article 6); requires seller identity verification via the national VNeID system; and for the first time recognizes KOLs/KOCs as sellers subject to similar obligations, requiring platforms to monitor livestreams in real time. Platform operators bear primary responsibility for building, operating, and controlling algorithmic systems, must disclose transparent criteria for recommendation, ranking, or prioritized display of products—ensuring no confusion or unfair advantage—and must provide transaction data and algorithm documentation to authorities during inspections or investigations; however, available evidence does not specify which exact article mandates this disclosure obligation, with details expected to be elaborated through implementing decrees and circulars. On joint liability, the law introduces a mechanism whereby platforms may share liability with sellers for damages caused to buyers due to non-compliance; National Assembly deputies (such as Ma Thị Thúy) proposed clearer rules holding platform owners jointly liable if they know or have grounds to determine a seller's violation but fail to act, citing over 70,000 e-commerce websites/apps in Vietnam and non-compliant cross-border platforms. Social media platforms with e-commerce functions are treated as a distinct platform category with tailored obligations rather than rules mirroring intermediary platforms, while still ensuring no accountability gaps. Previously, e-commerce was governed by Decree 52/2013/NĐ-CP (amended by Decree 85/2021/NĐ-CP, effective 1/1/2022), which required removal of violating content within 24 hours and cooperation on IP infringement, among other rules; while a milestone framework, it proved limited in covering new models like livestream selling and affiliate marketing and overlapped with other laws, causing inconsistent enforcement—factors contributing to the enactment of the 2025 E-commerce Law.",
+   "ma": "D040"
+  },
+  {
+   "cau_hoi": "PL-03",
+   "loai": "cau",
+   "nguon_mau": "lech_so_da_biet",
+   "vi": "Luật Công nghiệp công nghệ số số 71/2025/QH15 được Quốc hội khóa XV thông qua tại kỳ họp thứ 9 ngày 14/6/2025, với ngày có hiệu lực chính là 1 tháng 1 năm 2026.",
+   "en": "Law No. 71/2025/QH15 on the Digital Technology Industry was issued on June 14, 2025, by the National Assembly, with a main effective date of January 1, 2026.",
+   "ma": "D041"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Khoảng thời gian 1 tháng từ ngày FTSE Russell công bố danh mục (21/8/2026) đến ngày hiệu lực nâng hạng (21/9/2026) được xem là giai đoạn định vị quan trọng, khi dòng vốn chủ động thường đi trước đón đầu để giải ngân nhằm đón trước áp lực mua cơ học bắt buộc từ các quỹ thụ động.",
+   "en": "The one-month period from the date FTSE Russell officially announced the index list (21/8/2026) to the effective reclassification date (21/9/2026) is considered a critical positioning phase, during which active funds tend to move ahead to disburse capital in anticipation of the compulsory mechanical buying pressure from passive funds.",
+   "ma": "D042"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Bà Nguyễn Thị Hương, Tổng cục trưởng Tổng cục Thống kê thuộc Bộ Tài chính, nhận định rằng khi bất định toàn cầu còn tiếp diễn và tăng trưởng dựa trên mở rộng vốn, lao động và tài nguyên ngày càng ít dư địa, Việt Nam phải nâng cao chất lượng, năng suất và hiệu quả.",
+   "en": "Ms. Nguyen Thi Huong, Director General of the General Statistics Office under the Ministry of Finance, noted that as global uncertainty persists and growth driven by capital expansion, labor-intensive activity and natural resources faces increasingly limited space to expand, Vietnam must improve quality, productivity, and efficiency.",
+   "ma": "D043"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Việt Nam hiện có nhiều bộ tiêu chuẩn đánh giá mô hình ngôn ngữ lớn (LLM) tiếng Việt, trong đó nổi bật là VMLU (Vietnamese Multitask Language Understanding Benchmark Suite) do JAIST và Zalo AI xây dựng từ tháng 11/2023, gồm 10.880 câu hỏi trắc nghiệm thuộc 58 chủ đề, 4 lĩnh vực (STEM, khoa học xã hội, khoa học nhân văn, mở rộng) và 4 cấp độ khó, cùng các bộ khác như ViLLM-Eval và Vi-MQA. Theo báo cáo công bố tháng 1/2025, tính đến cuối 2024 VMLU đã đánh giá 45 LLM, nhận yêu cầu từ hơn 155 tổ chức/cá nhân, với 691 lượt tải bộ tiêu chuẩn và 3.729 lượt đánh giá, thu hút cả các nhà phát triển trong nước (VNPT, Zalo AI, VinBigData, các trường đại học như Bách khoa TP.HCM, FPT) lẫn quốc tế (Meta, OpenAI, Google, Microsoft, Samsung, Alibaba, Đại học Oregon). Trên bảng xếp hạng, các mô hình trong nước như KiLM-13b (Zalo AI), ViGPT (VinBigData) cạnh tranh sát sao với các mô hình lớn quốc tế như Llama-3-70B, GPT-4, trong khi ở nhóm fine-tuned, 9/10 vị trí top 10 thuộc về LLM trong nước, dẫn đầu là các mô hình của VNPT và VPBank. PhoGPT (VinAI Research) và VinaLLaMA, Vistral cũng là các LLM mở tiếng Việt được đánh giá cao, với PhoGPT-4B huấn luyện từ đầu trên kho ngữ liệu lớn. Các nguồn đồng thuận rằng cần có bộ benchmark chất lượng để làm căn cứ huấn luyện mô hình tốt hơn, đồng thời ghi nhận xu hướng phát triển AI tích cực tại Việt Nam, được hỗ trợ bởi chiến lược quốc gia về AI đến 2030 và mục tiêu của Bộ Thông tin và Truyền thông có nền tảng LLM tiếng Việt vào năm 2025. Tuy nhiên, có ý kiến nhấn mạnh hạn chế của việc đánh giá LLM tiếng Việt qua các bộ dữ liệu dịch từ tiếng Anh, cho rằng không phản ánh đầy đủ chất lượng thực sự liên quan đến kiến thức bản địa.",
+   "en": "Vietnam currently has several benchmarks for evaluating Vietnamese large language models (LLMs), most notably VMLU (Vietnamese Multitask Language Understanding Benchmark Suite), built by JAIST and Zalo AI since November 2023, comprising 10,880 multiple-choice questions across 58 subjects, four domains (STEM, social sciences, humanities, and extended knowledge), and four difficulty levels, alongside other benchmarks such as ViLLM-Eval and Vi-MQA. According to a report released in January 2025, by the end of 2024 VMLU had evaluated 45 LLMs, received requests from over 155 organizations and individuals, and recorded 691 benchmark downloads and 3,729 LLM evaluations, drawing participation from domestic developers (VNPT, Zalo AI, VinBigData, universities such as Bach Khoa HCMC and FPT University) as well as international ones (Meta, OpenAI, Google, Microsoft, Samsung, Alibaba, University of Oregon). On the leaderboard, domestic models like Zalo AI's KiLM-13b and VinBigData's ViGPT closely compete with major international models such as Llama-3-70B and GPT-4, while in the fine-tuned category, 9 of the top 10 positions belong to domestic LLMs, led by VNPT and VPBank models. PhoGPT (VinAI Research), along with VinaLLaMA and Vistral, are also highly regarded open Vietnamese LLMs, with PhoGPT-4B trained from scratch on a large corpus. Sources agree that high-quality benchmarks are essential for guiding the training of better models, and note a positive trend in Vietnam's AI development, supported by the national AI strategy toward 2030 and the Ministry of Information and Communications' goal of having a Vietnamese LLM platform by 2025. However, some sources highlight limitations in evaluating Vietnamese LLMs using datasets translated from English, arguing that these fail to fully capture model quality regarding local knowledge.",
+   "ma": "D044"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Đề xuất chỉ giữ hình phạt tử hình với 4 tội danh (bỏ nhiều hơn) và Luật chính thức chỉ bỏ hình phạt tử hình ở 8 tội danh là hai nguồn chưa thống nhất; theo nguồn về Luật chính thức, Chính phủ/các cơ quan chức năng của Việt Nam đã bãi bỏ hình phạt tử hình đối với tám tội danh, bao gồm vận chuyển ma tuý, hối lộ và tham ô.",
+   "en": "The proposal to retain the death penalty for only 4 criminal charges (abolishing more) and the officially enacted Law abolishing the death penalty for only 8 criminal charges are two sources that are not consistent; according to the source on the official Law, the Government/competent authorities of Vietnam abolished the death penalty for eight offences, including drug transportation, bribery and embezzlement.",
+   "ma": "D045"
+  },
+  {
+   "cau_hoi": "CS-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Bảng xếp hạng VMLU Leaderboard đánh giá năng lực mô hình ngôn ngữ lớn tiếng Việt dựa trên điểm số ở các lĩnh vực tổng quát, STEM, khoa học xã hội, khoa học nhân văn và mở rộng.",
+   "en": "The VMLU Leaderboard evaluates the competence of Vietnamese large language models based on scores across general, STEM, social sciences, humanistic sciences, and extended domains.",
+   "ma": "D046"
+  },
+  {
+   "cau_hoi": "XH-04",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Trong bối cảnh Ấn Độ, nơi hơn 50% dân số bán mù chữ hoặc mù chữ, nếu không giáo dục đúng cách về nền tảng số thì việc số hóa chi trả trợ cấp có thể bị các thương nhân hoặc trung gian vô đạo đức lợi dụng.",
+   "en": "In the Indian context, where more than 50% of the population is either semi literate or illiterate, unless proper education on digital platform use is provided to this population, the misuse of digital transfer benefits by unscrupulous traders, middlemen, or other intermediaries cannot be ruled out.",
+   "ma": "D047"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Chủ đề chỉ đạo điều hành năm 2026 là «Kỷ cương trách nhiệm; chủ động hiệu quả; đổi mới sáng tạo; tăng tốc đột phá; tăng trưởng bền vững» với 05 quan điểm, trọng tâm chỉ đạo điều hành.",
+   "en": "The 2026 direction and management theme is «Discipline and responsibility; proactiveness and effectiveness; innovation; acceleration and breakthrough; sustainable growth», with 05 viewpoints and focal points for direction and management.",
+   "ma": "D048"
+  },
+  {
+   "cau_hoi": "KT-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Các ngành chính gồm công nghiệp, dịch vụ và nông nghiệp đều có đóng góp tích cực vào mức tăng trưởng GDP 8,18% của 6 tháng đầu năm 2026.",
+   "en": "The main sectors including industry, services, and agriculture all contributed positively to the 8.18% GDP growth in the first 6 months of 2026.",
+   "ma": "D049"
+  },
+  {
+   "cau_hoi": "PL-07",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Tính nhạy cảm chính trị của vấn đề, thể hiện qua việc cấm tiết lộ dữ liệu về hình phạt tử hình, sẽ cản trở các thảo luận về vấn đề này; tại Việt Nam, thông tin và dữ liệu về hình phạt tử hình bị hạn chế nghiêm ngặt và không được công bố chính thức qua truyền thông do các vấn đề pháp lý và thái độ chính trị.",
+   "en": "The political sensitivity of the issue, as expressed through the prohibition on the disclosure of death penalty data, will inhibit discourse on the problem; in Vietnam, information and data about the death penalty have been strictly limited and not officially published through media communication due to legal matters and political attitudes.",
+   "ma": "D050"
+  },
+  {
+   "cau_hoi": "XH-04",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Chính phủ Việt Nam ban hành hai nghị định số hóa quan trọng: Nghị định 320/2026/NĐ-CP (ban hành 13/8/2026) cho phép chi trả lương hưu và các khoản an sinh xã hội qua Tài khoản hưởng an sinh xã hội trên VNeID, với mốc hiệu lực được đa số nguồn nêu là 28/9/2026 (một nguồn khác nêu 1/10/2026), và từ 29/10/2026 việc chi trả bằng chuyển khoản qua VNeID sẽ được áp dụng; tài khoản này không phải tài khoản ngân hàng riêng mà là nền tảng định danh để tích hợp tài khoản thanh toán, ví điện tử. Việc bổ sung tài khoản này không bắt buộc, nên người chưa có tài khoản hoặc văn bản ủy quyền vẫn được chi trả theo hình thức khác, giúp người già không dùng điện thoại thông minh vẫn nhận được lương hưu. Nghị định 301/2026/NĐ-CP (hiệu lực 1/9/2026) sửa đổi quy định liên thông điện tử, cho phép cấp thẻ căn cước cho trẻ dưới 6 tuổi đồng thời với đăng ký khai sinh, thường trú và bảo hiểm y tế, với xác nhận qua VNeID hoặc quy trình nghiệp vụ công an trong vòng tối đa 5 ngày làm việc. Song song đó, nhiều nguồn cảnh báo rủi ro về khoảng cách số: người cao tuổi, người thu nhập thấp, trình độ học vấn thấp hoặc ở vùng sâu vùng xa có khả năng tiếp cận Internet và dịch vụ công trực tuyến thấp hơn đáng kể, chịu rào cản tâm lý và kỹ năng số, có thể bị loại trừ hoặc chịu ảnh hưởng sức khỏe tiêu cực nếu công nghệ không được tích hợp tốt vào hệ thống an sinh xã hội. Hạ tầng Internet, chất lượng kết nối giữa thành thị-nông thôn và sự cố mạng cũng được xem là rủi ro với người nhận chi trả số. Các giải pháp được đề xuất gồm đồng thiết kế dịch vụ số cùng người cao tuổi, bắt buộc tiêu chuẩn tiếp cận cho mọi lứa tuổi, vai trò của NGO trong đào tạo và giám sát, đặc biệt ở các bối cảnh có tỷ lệ mù chữ cao. Tuy nhiên, các nguồn không cung cấp bằng chứng cụ thể liên kết trực tiếp giữa rủi ro khoảng cách số và việc triển khai hai nghị định nói trên.",
+   "en": "The Vietnamese Government issued two significant digitalization decrees: Decree 320/2026/ND-CP (issued 13/8/2026), which allows pension and social welfare payments via a Social Welfare Beneficiary Account on VNeID, with most sources stating the effective date as 28/9/2026 (one source cites 1/10/2026), and from 29/10/2026 payments will be made via bank transfer through VNeID; this account is not a standalone bank account but an identity platform for linking payment accounts or e-wallets. Registering this account is not mandatory, so beneficiaries without one or without an authorization document will still receive payments through other existing methods, meaning elderly people without smartphones can still receive pensions. Decree 301/2026/ND-CP (effective 1/9/2026) amends electronic inter-connected procedures, allowing citizen ID cards to be issued for children under 6 simultaneously with birth registration, residence registration, and health insurance card issuance, with confirmation via VNeID or police procedures within a maximum of 5 working days. At the same time, multiple sources warn of digital divide risks: elderly people, those with lower income or education, and residents in remote areas have significantly lower internet and online public service access, face psychological and skill-related barriers, and risk exclusion or negative health impacts if technology is not well integrated into social welfare systems. Internet infrastructure, urban-rural connectivity gaps, and network outages are also identified as risks for digital welfare recipients. Proposed solutions include co-designing digital services with older people, mandatory accessibility standards for all ages, and the role of NGOs in training and monitoring, especially in contexts with high illiteracy rates. However, sources provide no specific evidence directly linking digital divide risks to the implementation of these two particular decrees.",
+   "ma": "D051"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Chủ quản các nền tảng trung gian kỹ thuật số thương mại điện tử quy mô lớn phải cung cấp dữ liệu giao dịch và công khai tài liệu thuật toán, bao gồm lý do thiết kế, logic và luồng quyết định, đặc tả chức năng, mô phỏng hoặc vận hành mẫu khi có yêu cầu từ cơ quan có thẩm quyền tiến hành thanh tra hoặc điều tra vi phạm.",
+   "en": "Operators of large-scale digital intermediary e-commerce platforms must, upon request from competent authorities conducting inspections or investigations into suspected violations, provide transaction data and disclose algorithmic documentation, including design rationale, logic and decision flows, functional specifications, and operational simulations/demonstrations.",
+   "ma": "D052"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Sở Giáo dục và Đào tạo Tuyên Quang khẳng định đội ngũ coi thi tại điểm thi đều là giáo viên được điều động từ các trường khác, không có giáo viên của Trường THPT chuyên Tuyên Quang trực tiếp làm nhiệm vụ coi thi.",
+   "en": "The Tuyen Quang Department of Education and Training affirmed that the examination supervision staff at the testing site were all teachers reassigned from other schools, with no teacher from Tuyen Quang Specialized High School directly performing invigilation duties.",
+   "ma": "D053"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Hệ thống pháp luật Việt Nam đã quy định rõ trách nhiệm bảo mật thông tin trong cơ quan nhà nước qua Luật An ninh mạng 2018, Luật Bảo vệ bí mật nhà nước 2018, cùng nhiều văn bản hướng dẫn; theo đó, cán bộ, công chức chịu trách nhiệm trước pháp luật về dữ liệu mình xử lý và chia sẻ.",
+   "en": "Vietnam’s legal system has clearly regulated information security responsibility within state agencies through the 2018 Cybersecurity Law, the 2018 Law on Protection of State Secrets, and various guiding documents; accordingly, cadres and civil servants are legally responsible for the data they process and share.",
+   "ma": "D054"
+  },
+  {
+   "cau_hoi": "PL-02",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Nghị định số 85/2021/NĐ-CP bổ sung một số trách nhiệm của thương nhân, tổ chức cung cấp dịch vụ thương mại điện tử, bao gồm gỡ bỏ thông tin hàng hóa, dịch vụ vi phạm pháp luật trong vòng 24 giờ khi có yêu cầu của cơ quan quản lý nhà nước có thẩm quyền, phối hợp với các chủ thể quyền sở hữu trí tuệ để gỡ bỏ các sản phẩm xâm phạm quyền sở hữu trí tuệ khi có căn cứ xác thực, và tham gia giải quyết khiếu nại, phản ánh và tranh chấp tại Cổng thông tin Quản lý hoạt động thương mại điện tử của Bộ Công Thương.",
+   "en": "Decree No. 85/2021/NĐ-CP added several responsibilities for traders and organizations providing e-commerce services, including removing information on goods and services that violate the law within 24 hours upon request of a competent state management agency, coordinating with intellectual property rights holders to remove infringing products when there is verified evidence, and participating in resolving complaints, feedback and disputes at the Ministry of Industry and Trade’s E-commerce Activity Management Portal.",
+   "ma": "D055"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Việc ứng dụng AI trong công tác văn thư, soạn thảo văn bản tại các cơ quan hành chính được xem là xu thế tất yếu trong quá trình chuyển đổi số.",
+   "en": "The application of AI in clerical work and document drafting at administrative agencies is regarded as an inevitable trend in the digital transformation process.",
+   "ma": "D056"
+  },
+  {
+   "cau_hoi": "XH-04",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo đa số nguồn, từ ngày 28/9/2026, người hưởng có thể nhận lương hưu thông qua Tài khoản hưởng an sinh xã hội trên ứng dụng VNeID theo Nghị định 320/2026/NĐ-CP; tuy nhiên một nguồn khác nêu mốc thời gian này là từ ngày 01/10/2026.",
+   "en": "According to most sources, from September 28, 2026, pension recipients can receive their pensions through the Social Security Beneficiary Account on the VNeID application under Decree 320/2026/ND-CP; however, another source states this date as October 1, 2026.",
+   "ma": "D057"
+  },
+  {
+   "cau_hoi": "CS-06",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Ngày 14/10/2026, Cục Công nghiệp công nghệ thông tin, Bộ Khoa học và Công nghệ ban hành Công văn số 2350/CNCNTT-CL về việc đôn đốc sử dụng Nền tảng AI công vụ, gửi các đơn vị đầu mối triển khai Nền tảng của các bộ, cơ quan ngang bộ, cơ quan Trung ương và UBND các tỉnh, thành phố trực thuộc Trung ương.",
+   "en": "On October 14, 2026, the Information Technology Industry Agency under the Ministry of Science and Technology issued Official Letter No. 2350/CNCNTT-CL on urging the use of the AI platform for public service, sent to the units serving as focal points for platform deployment at ministries, ministerial-level agencies, central agencies, and provincial/municipal People's Committees.",
+   "ma": "D058"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Kỳ thi tốt nghiệp THPT năm nay ghi nhận điểm 10 có sự biến động mạnh so với năm 2025, đặc biệt với môn Toán, với hơn 7.880 điểm 10 toàn quốc.",
+   "en": "This year’s high school graduation exam recorded a strong fluctuation in perfect 10-point scores compared to 2025, especially in Mathematics, with more than 7,880 perfect 10-point scores nationwide.",
+   "ma": "D059"
+  },
+  {
+   "cau_hoi": "XH-05",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Sở Giáo dục và Đào tạo được giao chỉ đạo Hội đồng thi tốt nghiệp trung học phổ thông năm 2026 tỉnh Tuyên Quang rà soát toàn bộ quy trình tổ chức kỳ thi tại các điểm thi, phòng thi và khu vực có nhiều thí sinh đạt điểm cao, đặc biệt là việc thực hiện quy định về coi thi, bảo quản đề thi, bài thi, làm phách, chấm thi, nhập điểm và quản lý dữ liệu thi.",
+   "en": "The Department of Education and Training was assigned to direct the 2026 Upper Secondary Education Graduation Exam Council of Tuyên Quang province to review the entire process of organizing the exam at exam sites, exam rooms, and areas with many high-scoring candidates, particularly compliance with regulations on invigilation, preservation of exam questions and papers, answer-coding, exam marking, score entry, and management of exam data.",
+   "ma": "D060"
+  },
+  {
+   "cau_hoi": "XH-04",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Khoảng cách số là sự bất bình đẳng kỹ thuật số giữa những người có quyền truy cập và sử dụng phương tiện kỹ thuật số với những người không có, bao gồm chênh lệch về tiếp cận, sử dụng và kết quả đạt được từ công nghệ, và ngày càng là vấn đề quan trọng của xã hội.",
+   "en": "The digital divide is the digital inequality between people who have access to and use digital media and those who do not, encompassing disparities in digital technology access, usage, and outcomes, and is increasingly an important problem of society.",
+   "ma": "D061"
+  },
+  {
+   "cau_hoi": "GD-09",
+   "loai": "tom_tat",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Theo Luật Giáo dục đại học và Luật Giáo dục nghề nghiệp được Quốc hội thông qua ngày 10-12-2025, kể từ ngày 1-1-2026 hội đồng đại học công lập và hội đồng trường của các cơ sở giáo dục đại học, giáo dục nghề nghiệp công lập kết thúc hoạt động, không còn tổ chức và các chức danh gắn với hội đồng trường. Việc bãi bỏ này nhằm triển khai Nghị quyết 71-NQ/TW của Bộ Chính trị liên quan nội dung bí thư cấp ủy kiêm người đứng đầu cơ sở giáo dục công lập; trước đó, ngày 12-9-2025, Bộ Giáo dục và Đào tạo đã đề nghị tạm dừng quy hoạch, bổ nhiệm mới lãnh đạo hội đồng trường và lãnh đạo nhà trường. Theo quy định, hiệu trưởng, giám đốc và cấp phó tiếp tục thực hiện đầy đủ chức trách cho đến khi có hướng dẫn mới để bảo đảm hoạt động liên tục; các hội đồng phải bàn giao hồ sơ, tài liệu cho hiệu trưởng và báo cáo kết quả tiếp nhận trong thời hạn 3-6 tháng. Một số trường đã bầu bí thư kiêm chủ tịch hội đồng trường theo quy định cũ sẽ phải sắp xếp lại bộ máy lãnh đạo. Các nguồn chưa thống nhất về tác động của việc bãi bỏ hội đồng trường đối với tự chủ đại học: có ý kiến cho rằng đây là thiết chế cốt lõi bảo đảm tự chủ, quản trị độc lập và việc loại bỏ nếu không xử lý nhuần nhuyễn có thể làm suy giảm quyền tự chủ, trong khi tự chủ đại học được xem là yếu tố quan trọng giúp nâng cao chất lượng đào tạo, nghiên cứu khoa học và quản lý.",
+   "en": "Under the Law on Higher Education and the Law on Vocational Education passed by the National Assembly on December 10, 2025, from January 1, 2026, the university councils of public higher-education institutions and the governing councils of public higher-education and vocational-education institutions will cease operation, with no more such bodies or associated titles. This move implements Politburo Resolution 71-NQ/TW concerning the party secretary concurrently serving as head of public educational institutions; earlier, on September 12, 2025, the Ministry of Education and Training had requested institutions to suspend planning and new appointments of council and institutional leadership. Under the regulations, rectors/directors and their deputies must continue fully performing their duties until new guidance is issued, to ensure uninterrupted operations; councils must hand over all dossiers and documents to rectors, who must report the handover results within 3-6 months. Some universities that had already held congresses and elected a party secretary concurrently as council chair under the old rules will need to reorganize their leadership structures. Sources are not in agreement on the impact of abolishing these councils on university autonomy: some view the council as a core institution ensuring autonomy, independent governance, and sustainable development, and warn that its removal, if not handled smoothly, could weaken autonomy, while autonomy itself is considered important for improving training quality, scientific research, and management.",
+   "ma": "D062"
+  },
+  {
+   "cau_hoi": "KT-08",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Hơn 90% dòng vốn thụ động dự kiến đến từ đúng hai rổ chỉ số FTSE Global All Cap ex US và FTSE Emerging Markets All Cap China A, trong khi bốn chỉ số còn lại cộng lại chỉ khoảng 205 triệu USD, chưa tới 9%.",
+   "en": "More than 90% of expected passive capital inflows come from exactly two index baskets, FTSE Global All Cap ex US and FTSE Emerging Markets All Cap China A, while the remaining four indices combined amount to only about USD 205 million, less than 9%.",
+   "ma": "D063"
+  },
+  {
+   "cau_hoi": "KT-02",
+   "loai": "cau",
+   "nguon_mau": "lech_so_da_biet",
+   "vi": "Nghị quyết 10-NQ/TW được đánh giá là văn kiện mang tính chiến lược, lịch sử, thể hiện bước chuyển tư duy sâu sắc và toàn diện: chuyển từ mô hình thu hút đầu tư theo số lượng vốn sang mô hình phát triển kinh tế có vốn đầu tư nước ngoài như một động lực then chốt, chất lượng cao, gắn kết hữu cơ với nền kinh tế trong nước và chuỗi giá trị toàn cầu.",
+   "en": "Resolution No. 10-NQ/TW dated June 8, 2026 by the Politburo on developing the foreign-invested economic sector is considered a strategic, historic document that reflects a deep and comprehensive shift in thinking: moving from an “investment attraction” model based on capital volume to a “foreign-invested economic development” model as a key, high-quality driver organically linked to the domestic economy and global value chains.",
+   "ma": "D064"
+  },
+  {
+   "cau_hoi": "GD-03",
+   "loai": "cau",
+   "nguon_mau": "ngau_nhien",
+   "vi": "Thầy Vũ Khắc Ngọc nhận định cần tách rời việc ra đề thi kiểm tra đánh giá năng lực học sinh với lợi ích cá nhân của giáo viên.",
+   "en": "Teacher Vu Khac Ngoc stated that the setting of exams to assess student competence must be separated from the personal interests of teachers.",
+   "ma": "D065"
+  }
+ ]
+}

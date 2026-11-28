@@ -1,0 +1,30 @@
+{
+ "mau": "data/eval/tn3_mau_vifactcheck.json",
+ "gioi_han": 20,
+ "so_ket_qua": 8,
+ "mien_chan": [
+  "aclanthology.org",
+  "arxiv.org",
+  "baochinhphu.vn",
+  "baotintuc.vn",
+  "dantri.com.vn",
+  "github.com",
+  "huggingface.co",
+  "kaggle.com",
+  "nld.com.vn",
+  "paperswithcode.com",
+  "plo.vn",
+  "thanhnien.vn",
+  "tienphong.vn",
+  "tuoitre.vn",
+  "vnexpress.net"
+ ],
+ "mo_hinh": {
+  "provider": "qwen",
+  "model": "qwen3.8-max"
+ },
+ "embedding": "BAAI/bge-m3",
+ "bat_dau": "2026-11-14T00:30:31.278385+00:00",
+ "che_do_chan": "mien",
+ "phien_ban_prompt": "v1"
+}

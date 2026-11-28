@@ -1,0 +1,65 @@
+{"ma": "D001", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, tự nhiên và đúng thuật ngữ.", "model": "gemini-3.8-flash"}
+{"ma": "D002", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ số liệu và diễn đạt tiếng Anh tự nhiên, mượt mà.", "model": "gemini-3.8-flash"}
+{"ma": "D003", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, thuật ngữ chuẩn và diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D004", "dung_nghia": 3, "tu_nhien": 4, "loi": "thieu_chi_tiet", "ly_do": "Dịch gộp thiếu 'hội đồng đại học công lập', đồng thời dùng 'university councils' cho cả cơ sở giáo dục nghề nghiệp.", "model": "gemini-3.8-flash"}
+{"ma": "D005", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ ý, tự nhiên và dùng thuật ngữ tư pháp hình sự chuẩn xác.", "model": "gemini-3.8-flash"}
+{"ma": "D006", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và diễn đạt tự nhiên chuẩn văn phong hành chính.", "model": "gemini-3.8-flash"}
+{"ma": "D007", "dung_nghia": 4, "tu_nhien": 5, "loi": "sai_nghia", "ly_do": "Dịch 'rút toàn bộ bài thi' thành 'withdrew all perfect-score Math papers' làm hẹp nghĩa so với bản gốc.", "model": "gemini-3.8-flash"}
+{"ma": "D008", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết, thuật ngữ pháp lý và văn phong tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D009", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Dịch đầy đủ và chính xác; cách viết '06' và 'professions' hơi gượng nhưng không sai nghĩa.", "model": "gemini-3.8-flash"}
+{"ma": "D010", "dung_nghia": 4, "tu_nhien": 5, "loi": "khac", "ly_do": "'ADB' bị dịch thành 'the bank', làm mất tên riêng cụ thể dù ngữ cảnh vẫn hiểu được.", "model": "gemini-3.8-flash"}
+{"ma": "D011", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, thuật ngữ phù hợp và hành văn rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D012", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Dịch đúng và đủ ý, cách diễn đạt 'ranking of VMLU leaderboard' hơi lặp từ nhưng tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D013", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ số liệu và diễn đạt tự nhiên chuẩn văn phong kinh tế.", "model": "gemini-3.8-flash"}
+{"ma": "D014", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Dịch chuẩn xác toàn bộ nội dung, thuật ngữ chuyên ngành phù hợp và hành văn rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D015", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và diễn đạt tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D016", "dung_nghia": 4, "tu_nhien": 5, "loi": "sai_nghia", "ly_do": "'Tăng 2-4 lần so với' nghĩa là cao gấp 2-4 lần (was 2-4 times higher), dịch 'increased' dễ hiểu nhầm là tăng thêm.", "model": "gemini-3.8-flash"}
+{"ma": "D017", "dung_nghia": 4, "tu_nhien": 4, "loi": "sai_thuat_ngu", "ly_do": "Dịch 'hội đồng trường' thành 'university councils' làm thu hẹp nghĩa của 'cơ sở giáo dục' (nên dùng school councils).", "model": "gemini-3.8-flash"}
+{"ma": "D018", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác đầy đủ mọi chi tiết, hành văn tự nhiên và chuẩn thuật ngữ.", "model": "gemini-3.8-flash"}
+{"ma": "D019", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, số liệu, thuật ngữ chuẩn và hành văn rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D020", "dung_nghia": 3, "tu_nhien": 5, "loi": "thieu_chi_tiet", "ly_do": "Bỏ sót số hiệu văn bản cụ thể '(tức Nghị định 52/2013/NĐ-CP)' trong câu gốc.", "model": "gemini-3.8-flash"}
+{"ma": "D021", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác đầy đủ mọi ý, thuật ngữ chuẩn xác và hành văn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D022", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và diễn đạt tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D023", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và diễn đạt tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D024", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch hoàn toàn chính xác, đầy đủ ý và diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D025", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch truyền tải trọn vẹn, chính xác và diễn đạt tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D026", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch đầy đủ, chính xác toàn bộ số liệu và thuật ngữ, văn phong tự nhiên chuẩn xác.", "model": "gemini-3.8-flash"}
+{"ma": "D027", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch đầy đủ, chính xác mọi ý và thuật ngữ pháp lý, hành văn tự nhiên, chuẩn xác.", "model": "gemini-3.8-flash"}
+{"ma": "D028", "dung_nghia": 3, "tu_nhien": 5, "loi": "thieu_chi_tiet", "ly_do": "Bản dịch dùng 'that target' làm mất mốc thời gian cụ thể 'tháng 12/2027'.", "model": "gemini-3.8-flash"}
+{"ma": "D029", "dung_nghia": 4, "tu_nhien": 5, "loi": "them_chi_tiet", "ly_do": "Bản dịch thêm một số chi tiết nhỏ như 'than investment', 'in the first nine months', 'large-scale'.", "model": "gemini-3.8-flash"}
+{"ma": "D030", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch xuất sắc, đầy đủ và chuẩn xác mọi chi tiết, hành văn tự nhiên như người bản ngữ.", "model": "gemini-3.8-flash"}
+{"ma": "D031", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch truyền tải trọn vẹn, chính xác ý nghĩa và hành văn tiếng Anh rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D032", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Dịch đầy đủ, chính xác mọi ý; hơi thừa từ 'up to a maximum of' làm giảm độ tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D033", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, diễn đạt tự nhiên và mượt mà.", "model": "gemini-3.8-flash"}
+{"ma": "D034", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ chi tiết, số hiệu, ngày tháng và diễn đạt tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D035", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, văn phong học thuật tự nhiên và chuẩn xác.", "model": "gemini-3.8-flash"}
+{"ma": "D036", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch xuất sắc, đầy đủ và chính xác tất cả số liệu, mốc thời gian, diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D037", "dung_nghia": 3, "tu_nhien": 4, "loi": "thieu_chi_tiet", "ly_do": "Bản dịch bỏ sót hoàn toàn mốc văn bản quan trọng 'Luật Thương mại điện tử 2025' ('Trước khi có...').", "model": "gemini-3.8-flash"}
+{"ma": "D038", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch xuất sắc, đầy đủ và chuẩn xác mọi chi tiết, số liệu, văn phong học thuật tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D039", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch truyền tải trọn vẹn, chính xác ý nghĩa và hành văn tiếng Anh rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D040", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ mọi chi tiết, số liệu và diễn đạt tiếng Anh tự nhiên, học thuật.", "model": "gemini-3.8-flash"}
+{"ma": "D041", "dung_nghia": 3, "tu_nhien": 4, "loi": "thieu_chi_tiet", "ly_do": "Bỏ sót thông tin 'khóa XV' và 'kỳ họp thứ 9'; dịch 'thông qua' thành 'issued' chưa thật chuẩn.", "model": "gemini-3.8-flash"}
+{"ma": "D042", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác, đầy đủ mọi chi tiết và hành văn tiếng Anh rất tự nhiên, chuẩn tài chính.", "model": "gemini-3.8-flash"}
+{"ma": "D043", "dung_nghia": 4, "tu_nhien": 5, "loi": "khac", "ly_do": "Dịch 'lao động' thành 'labor-intensive activity' hơi thừa từ nhưng không đổi nghĩa, câu văn tự nhiên và chuẩn xác.", "model": "gemini-3.8-flash"}
+{"ma": "D044", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và hành văn tiếng Anh học thuật tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D045", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Bản dịch truyền tải đầy đủ, chính xác toàn bộ nội dung và số liệu; diễn đạt tiếng Anh tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D046", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Dịch đầy đủ, chính xác; dùng 'humanistic sciences' hơi cứng thay vì humanities nhưng chấp nhận được.", "model": "gemini-3.8-flash"}
+{"ma": "D047", "dung_nghia": 4, "tu_nhien": 5, "loi": "them_chi_tiet", "ly_do": "Bản dịch thêm 'or other intermediaries', 'to this population' và diễn đạt dài hơn câu gốc nhưng đúng nghĩa.", "model": "gemini-3.8-flash"}
+{"ma": "D048", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Bản dịch đầy đủ, chính xác toàn bộ nội dung và số liệu, diễn đạt khá tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D049", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, số liệu, mốc thời gian và diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D050", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Dịch đầy đủ, chính xác nội dung; cụm 'media communication' hơi thừa thãi nhẹ nhưng vẫn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D051", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết, số liệu và văn phong tiếng Anh tự nhiên, học thuật.", "model": "gemini-3.8-flash"}
+{"ma": "D052", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ chi tiết và hành văn tiếng Anh chuyên ngành luật/kinh tế rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D053", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác đầy đủ mọi chi tiết và hành văn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D054", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, thuật ngữ chuẩn và diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D055", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, thuật ngữ chuẩn xác và hành văn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D056", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chuẩn xác về mặt thuật ngữ, ngữ nghĩa và hành văn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D057", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch chính xác toàn bộ nội dung, thuật ngữ và số liệu, diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D058", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch đầy đủ, chính xác mọi chi tiết và hành văn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D059", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Bản dịch truyền tải chính xác toàn bộ nội dung và số liệu, văn phong tương đối tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D060", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch rất chính xác, đầy đủ các chi tiết và hành văn tự nhiên, chuẩn thuật ngữ.", "model": "gemini-3.8-flash"}
+{"ma": "D061", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Bản dịch rất chính xác; vế cuối hơi cứng nhẹ ('an important problem of society') nhưng vẫn tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D062", "dung_nghia": 4, "tu_nhien": 5, "loi": "them_chi_tiet", "ly_do": "Bản dịch thêm 'held congresses' và 'sustainable development' không có trong bản gốc tiếng Việt.", "model": "gemini-3.8-flash"}
+{"ma": "D063", "dung_nghia": 5, "tu_nhien": 5, "loi": "khong", "ly_do": "Bản dịch truyền tải đầy đủ, chính xác toàn bộ số liệu, tên riêng và diễn đạt rất tự nhiên.", "model": "gemini-3.8-flash"}
+{"ma": "D064", "dung_nghia": 3, "tu_nhien": 4, "loi": "them_chi_tiet", "ly_do": "Bản dịch tự thêm ngày ban hành, chủ thể ban hành và tiêu đề nghị quyết không có trong bản gốc.", "model": "gemini-3.8-flash"}
+{"ma": "D065", "dung_nghia": 5, "tu_nhien": 4, "loi": "khong", "ly_do": "Bản dịch truyền tải đầy đủ, chính xác ý nghĩa; dùng từ 'Teacher' hơi cứng nhưng chấp nhận được.", "model": "gemini-3.8-flash"}

@@ -1,0 +1,1361 @@
+{
+"tn2_nguoi1": {
+"9641fb85ea73": "D3",
+"ed917b17cb8e": "D0",
+"4dc25db09d21": "D0",
+"ff49350ed2d0": "D4",
+"fb965fdb4878": "D1",
+"1aa75e6c6373": "D2",
+"34c2387401fb": "D2",
+"fbd66a76ea5b": "D2",
+"87ab7193e590": "D2",
+"db9bb00f84bc": "D4",
+"b60b88f2e3a3": "D2",
+"adf2e27c517b": "D2",
+"0ad2b25b775e": "D2",
+"6433272e4559": "D4",
+"fcc6a0b206dc": "D2",
+"324231aa1c37": "D4",
+"a0fa4ab47a2a": "D4",
+"4a809b4bca98": "D4",
+"a5dd7d5a4b05": "D2",
+"b4950fcbaee3": "D1",
+"378938fdf658": "D1",
+"5bec02a5b3a6": "D2",
+"462412ea8619": "D3",
+"217db88ca13b": "D2",
+"c969a5cc9274": "D2",
+"d548f1253d05": "D3",
+"650e0eaa09ec": "D3",
+"1b359d16443a": "D2",
+"02614e83eddb": "D1",
+"1ffc0723ac94": "D2",
+"9f9a15c773ab": "D1",
+"a0e07525aa8a": "D2",
+"c25a6b8474df": "D3",
+"b6dc851a83b0": "D4",
+"4e607307521d": "D2",
+"3b4df76e91f0": "D2",
+"9f33a24d21a0": "D3",
+"009dfb34d8bd": "D3",
+"6072fc2396da": "D2",
+"1d17f2acea67": "D3",
+"bdb36c109dd5": "D3",
+"a327ff4a2fe4": "D1",
+"ada106c3eb1e": "D3",
+"ec88139ad270": "D1",
+"00f330a4519c": "D3",
+"895e19b5f461": "D2",
+"5b662116dff3": "D1",
+"ea7a272ce06d": "D4",
+"7a0577714b60": "D3",
+"cfae73ed0e70": "D2",
+"35fb3fb15656": "D4",
+"1c5017ca1843": "D3",
+"cebcf9a3de8e": "D2",
+"b8e0dc9ea4b7": "D1",
+"5a0fd0dfb106": "D2",
+"890bd0b75f84": "D3",
+"c8e63a6daa26": "D3",
+"e3b6dabdae0b": "D2",
+"9a65bac58c03": "D1",
+"5f2a7ac777ad": "D2",
+"aaa8b9c2be20": "D2",
+"f7475329214e": "D2",
+"39251ec765e6": "D3",
+"8a1d76c2aa15": "D3",
+"e40f2a08198a": "D2",
+"3121b9c006dd": "D2",
+"76a93876abe9": "D3",
+"986df838570d": "D3",
+"41724a69d419": "D3",
+"0b518a33e675": "D2",
+"e090fae067c0": "D2",
+"9be1c837c71b": "D4",
+"a71aafda2c85": "D4",
+"b21bc7ea9a43": "D3",
+"9f86c36a775d": "D1",
+"1fd1e2df986e": "D3",
+"0cd1c87239cb": "D3",
+"697f2059639f": "D2",
+"06e888a81c41": "D3",
+"d02ba0e398a4": "D2",
+"0eebe712d8fb": "D2",
+"1ae90bc75225": "D2",
+"4ce8f0b87953": "D3",
+"c9e6a50cd55a": "D3",
+"33fadf8978c3": "D1",
+"b58262f00b76": "D3",
+"d51f9a79c660": "D1",
+"957727be39b6": "D3",
+"0595d13aacdd": "D1",
+"6adda2f6e799": "D4",
+"b4b993b52622": "D3",
+"528a9a49a01f": "D3",
+"aac50d1c754d": "D3",
+"b229f3ce641e": "D4",
+"eec6fd04aae2": "D3",
+"a0a3c1a6cebe": "D2",
+"9d416bd20b24": "D2",
+"1a6c6a09ec2e": "D2",
+"71ced4c80278": "D3",
+"4633c56df8b5": "D4",
+"a2b78ff66019": "D0",
+"77f702cafe56": "D2",
+"017e90694020": "D1",
+"a9014359edb4": "D4",
+"8c0fd4dab947": "D2",
+"930a6acd154c": "D3",
+"5a0bca00c3aa": "D3",
+"30c047847241": "D4",
+"933451d3466d": "D3",
+"c26bfb45b927": "D2",
+"cace0766c3f1": "D2",
+"14971f707dd9": "D1",
+"bdd088b2c90f": "D2",
+"e674955ae28b": "D4",
+"fd06aec72020": "D2",
+"1a2c00094150": "D3",
+"d67411714e6c": "D2",
+"8834569eedb6": "D2",
+"86bbf3850416": "D2",
+"3a32e93579f5": "D2",
+"f28201cefb5e": "D3",
+"b274f7b79ae3": "D4",
+"4d69f982ca54": "D2",
+"2099710829d4": "D2",
+"745bf9db4d76": "D1",
+"95ea65a16885": "D1",
+"de602f7d353a": "D4",
+"5a2ed01ba1ba": "D3",
+"341a77d6c4c6": "D3",
+"de2fed58b42b": "D3",
+"b67bdf011132": "D2",
+"57ab2e824996": "D4",
+"32f98df38ad1": "D2",
+"1413ff36d7b8": "D2",
+"2b521ed7d15a": "D1",
+"ad29c06921e4": "D3",
+"9cc006ffbc6c": "D2",
+"45527f597611": "D3",
+"53eb484575a4": "D2",
+"96f536715311": "D3",
+"d33810ae6764": "D3",
+"b9250b257f3b": "D2",
+"08d9e656428f": "D3",
+"934f8adcce68": "D2",
+"0ab63236a01a": "D4",
+"bdae78d00583": "D2",
+"b5c760673841": "D2",
+"57f066be6848": "D0",
+"41333912abf9": "D1",
+"76881cf57e2b": "D3",
+"d687e18a7d10": "D3",
+"f489c2d9c3b3": "D3",
+"8316d194d8f8": "D4",
+"62287771427c": "D2",
+"5af8bbf3417c": "D4",
+"db34d6c5d086": "D3",
+"b78f958af9cb": "D2",
+"d0db96acfe9c": "D3",
+"ce08a8228796": "D2",
+"a01021072632": "D2",
+"a1725123d045": "D3",
+"2dac181bb71f": "D2",
+"2e3063228698": "D3",
+"1762baab5de4": "D4",
+"d1612c9adb18": "D4",
+"64eea73b9a92": "D4",
+"9c6645a7c72b": "D3",
+"d4f8a4734832": "D3",
+"f7a496cfd893": "D3",
+"94355f2f8f2b": "D4",
+"69c952ad1615": "D2",
+"012f9f86f080": "D2",
+"b9aba1ac12bc": "D2",
+"e81ce1091d72": "D2",
+"6758766c2d77": "D3",
+"0552fb3461ee": "D2",
+"72d5a4484a7f": "D4",
+"63f9a41080e5": "D3",
+"2f9e212b8393": "D4",
+"1c3d96c815c0": "D2"
+},
+"tn2_nguoi2": {
+"1762baab5de4": "D2",
+"b58262f00b76": "D4",
+"d687e18a7d10": "D3",
+"986df838570d": "D2",
+"d0db96acfe9c": "D2",
+"0cd1c87239cb": "D2",
+"d33810ae6764": "D1",
+"012f9f86f080": "D1",
+"a327ff4a2fe4": "D1",
+"957727be39b6": "D1",
+"e674955ae28b": "D3",
+"1aa75e6c6373": "D0",
+"d4f8a4734832": "D3",
+"76881cf57e2b": "D4",
+"2b521ed7d15a": "D3",
+"ff49350ed2d0": "D4",
+"0ab63236a01a": "D3",
+"de2fed58b42b": "D3",
+"72d5a4484a7f": "D3",
+"a71aafda2c85": "D2",
+"9f86c36a775d": "D3",
+"4a809b4bca98": "D3",
+"bdd088b2c90f": "D3",
+"d548f1253d05": "D3",
+"57f066be6848": "D4",
+"b9250b257f3b": "D0",
+"1c3d96c815c0": "D1",
+"697f2059639f": "D2",
+"009dfb34d8bd": "D1",
+"96f536715311": "D3",
+"cace0766c3f1": "D2",
+"9a65bac58c03": "D1",
+"5af8bbf3417c": "D2",
+"1413ff36d7b8": "D1",
+"f28201cefb5e": "D2",
+"b5c760673841": "D1",
+"c969a5cc9274": "D2",
+"e090fae067c0": "D1",
+"528a9a49a01f": "D2",
+"1c5017ca1843": "D3",
+"77f702cafe56": "D2",
+"cfae73ed0e70": "D2",
+"ec88139ad270": "D3",
+"2e3063228698": "D3",
+"462412ea8619": "D3",
+"86bbf3850416": "D1",
+"d67411714e6c": "D2",
+"b4b993b52622": "D1",
+"08d9e656428f": "D3",
+"f7a496cfd893": "D3",
+"c25a6b8474df": "D2",
+"8316d194d8f8": "D4",
+"6433272e4559": "D2",
+"d51f9a79c660": "D3",
+"745bf9db4d76": "D3",
+"6758766c2d77": "D4",
+"14971f707dd9": "D0",
+"eec6fd04aae2": "D3",
+"db34d6c5d086": "D4"
+},
+"bd_nguoi1": {
+"BD054": [
+"chi_tiet",
+""
+],
+"BD009": [
+"mau_thuan",
+""
+],
+"BD099": [
+"mau_thuan",
+""
+],
+"BD084": [
+"chi_tiet",
+""
+],
+"BD079": [
+"khac_pham_vi",
+""
+],
+"BD046": [
+"chi_tiet",
+""
+],
+"BD039": [
+"chi_tiet",
+""
+],
+"BD056": [
+"mau_thuan",
+""
+],
+"BD076": [
+"mau_thuan",
+""
+],
+"BD029": [
+"mau_thuan",
+""
+],
+"BD004": [
+"chi_tiet",
+""
+],
+"BD011": [
+"chi_tiet",
+""
+],
+"BD086": [
+"mau_thuan",
+""
+],
+"BD021": [
+"chi_tiet",
+""
+],
+"BD080": [
+"khac_pham_vi",
+""
+],
+"BD040": [
+"mau_thuan",
+""
+],
+"BD129": [
+"khac_pham_vi",
+""
+],
+"BD027": [
+"mau_thuan",
+""
+],
+"BD077": [
+"mau_thuan",
+""
+],
+"BD007": [
+"chi_tiet",
+""
+],
+"BD003": [
+"cap_nhat",
+"B"
+],
+"BD104": [
+"chi_tiet",
+""
+],
+"BD036": [
+"chi_tiet",
+""
+],
+"BD048": [
+"mau_thuan",
+""
+],
+"BD070": [
+"khac_pham_vi",
+""
+],
+"BD115": [
+"chi_tiet",
+""
+],
+"BD032": [
+"mau_thuan",
+""
+],
+"BD116": [
+"mau_thuan",
+""
+],
+"BD058": [
+"mau_thuan",
+""
+],
+"BD074": [
+"chi_tiet",
+""
+],
+"BD026": [
+"mau_thuan",
+""
+],
+"BD113": [
+"cap_nhat",
+"A"
+],
+"BD044": [
+"chi_tiet",
+""
+],
+"BD022": [
+"mau_thuan",
+""
+],
+"BD098": [
+"chi_tiet",
+""
+],
+"BD091": [
+"chi_tiet",
+""
+],
+"BD096": [
+"mau_thuan",
+""
+],
+"BD024": [
+"mau_thuan",
+""
+],
+"BD072": [
+"mau_thuan",
+""
+],
+"BD085": [
+"mau_thuan",
+""
+],
+"BD045": [
+"mau_thuan",
+""
+],
+"BD052": [
+"khac_pham_vi",
+""
+],
+"BD114": [
+"khac_pham_vi",
+""
+],
+"BD135": [
+"mau_thuan",
+""
+],
+"BD028": [
+"mau_thuan",
+""
+],
+"BD008": [
+"chi_tiet",
+""
+],
+"BD068": [
+"mau_thuan",
+""
+],
+"BD108": [
+"khac_pham_vi",
+""
+],
+"BD015": [
+"khac_pham_vi",
+""
+],
+"BD083": [
+"mau_thuan",
+""
+],
+"BD124": [
+"chi_tiet",
+""
+],
+"BD037": [
+"chi_tiet",
+""
+],
+"BD082": [
+"khac_pham_vi",
+""
+],
+"BD071": [
+"khac_pham_vi",
+""
+],
+"BD033": [
+"chi_tiet",
+""
+],
+"BD018": [
+"chi_tiet",
+""
+],
+"BD049": [
+"khac_pham_vi",
+""
+],
+"BD117": [
+"mau_thuan",
+""
+],
+"BD101": [
+"mau_thuan",
+""
+],
+"BD134": [
+"khac_pham_vi",
+""
+],
+"BD043": [
+"mau_thuan",
+""
+],
+"BD042": [
+"mau_thuan",
+""
+],
+"BD095": [
+"chi_tiet",
+""
+],
+"BD069": [
+"mau_thuan",
+""
+],
+"BD062": [
+"mau_thuan",
+""
+],
+"BD090": [
+"khac_pham_vi",
+""
+],
+"BD030": [
+"khac_pham_vi",
+""
+],
+"BD067": [
+"mau_thuan",
+""
+],
+"BD047": [
+"chi_tiet",
+""
+],
+"BD016": [
+"chi_tiet",
+""
+],
+"BD035": [
+"chi_tiet",
+""
+],
+"BD123": [
+"chi_tiet",
+""
+],
+"BD065": [
+"chi_tiet",
+""
+],
+"BD073": [
+"mau_thuan",
+""
+],
+"BD105": [
+"mau_thuan",
+""
+],
+"BD121": [
+"chi_tiet",
+""
+],
+"BD031": [
+"chi_tiet",
+""
+],
+"BD106": [
+"khac_pham_vi",
+""
+],
+"BD025": [
+"khac_pham_vi",
+""
+],
+"BD006": [
+"mau_thuan",
+""
+],
+"BD088": [
+"chi_tiet",
+""
+],
+"BD017": [
+"khac_pham_vi",
+""
+],
+"BD102": [
+"chi_tiet",
+""
+],
+"BD120": [
+"chi_tiet",
+""
+],
+"BD125": [
+"chi_tiet",
+""
+],
+"BD097": [
+"chi_tiet",
+""
+],
+"BD053": [
+"chi_tiet",
+""
+],
+"BD005": [
+"chi_tiet",
+""
+],
+"BD131": [
+"chi_tiet",
+""
+],
+"BD051": [
+"mau_thuan",
+""
+],
+"BD133": [
+"chi_tiet",
+""
+],
+"BD109": [
+"chi_tiet",
+""
+],
+"BD055": [
+"khac_pham_vi",
+""
+],
+"BD130": [
+"mau_thuan",
+""
+],
+"BD078": [
+"mau_thuan",
+""
+],
+"BD128": [
+"khac_pham_vi",
+""
+],
+"BD059": [
+"chi_tiet",
+""
+],
+"BD122": [
+"mau_thuan",
+""
+],
+"BD014": [
+"chi_tiet",
+""
+],
+"BD064": [
+"mau_thuan",
+""
+],
+"BD050": [
+"khac_pham_vi",
+""
+],
+"BD110": [
+"chi_tiet",
+""
+],
+"BD081": [
+"mau_thuan",
+""
+],
+"BD010": [
+"mau_thuan",
+""
+],
+"BD103": [
+"chi_tiet",
+""
+],
+"BD020": [
+"khac_pham_vi",
+""
+],
+"BD038": [
+"chi_tiet",
+""
+],
+"BD012": [
+"mau_thuan",
+""
+],
+"BD100": [
+"mau_thuan",
+""
+],
+"BD112": [
+"chi_tiet",
+""
+],
+"BD002": [
+"chi_tiet",
+""
+],
+"BD119": [
+"chi_tiet",
+""
+],
+"BD087": [
+"chi_tiet",
+""
+],
+"BD019": [
+"chi_tiet",
+""
+],
+"BD013": [
+"mau_thuan",
+""
+],
+"BD107": [
+"mau_thuan",
+""
+],
+"BD063": [
+"chi_tiet",
+""
+],
+"BD137": [
+"mau_thuan",
+""
+],
+"BD136": [
+"chi_tiet",
+""
+],
+"BD075": [
+"chi_tiet",
+""
+],
+"BD089": [
+"chi_tiet",
+""
+],
+"BD132": [
+"mau_thuan",
+""
+],
+"BD111": [
+"mau_thuan",
+""
+],
+"BD061": [
+"chi_tiet",
+""
+],
+"BD001": [
+"mau_thuan",
+""
+],
+"BD138": [
+"chi_tiet",
+""
+],
+"BD094": [
+"khac_pham_vi",
+""
+],
+"BD034": [
+"mau_thuan",
+""
+],
+"BD092": [
+"mau_thuan",
+""
+],
+"BD118": [
+"mau_thuan",
+""
+],
+"BD041": [
+"chi_tiet",
+""
+],
+"BD060": [
+"mau_thuan",
+""
+],
+"BD023": [
+"mau_thuan",
+""
+],
+"BD066": [
+"chi_tiet",
+""
+],
+"BD126": [
+"mau_thuan",
+""
+],
+"BD057": [
+"chi_tiet",
+""
+],
+"BD139": [
+"mau_thuan",
+""
+],
+"BD093": [
+"chi_tiet",
+""
+],
+"BD127": [
+"mau_thuan",
+""
+]
+},
+"bd_nguoi2": {
+"BD002": [
+"mau_thuan",
+""
+],
+"BD069": [
+"chi_tiet",
+""
+],
+"BD106": [
+"chi_tiet",
+""
+],
+"BD132": [
+"chi_tiet",
+""
+],
+"BD022": [
+"khac_pham_vi",
+""
+],
+"BD133": [
+"cap_nhat",
+"B"
+],
+"BD040": [
+"mau_thuan",
+""
+],
+"BD048": [
+"mau_thuan",
+""
+],
+"BD003": [
+"chi_tiet",
+""
+],
+"BD098": [
+"mau_thuan",
+""
+],
+"BD064": [
+"mau_thuan",
+""
+],
+"BD099": [
+"chi_tiet",
+""
+],
+"BD136": [
+"khac_pham_vi",
+""
+],
+"BD138": [
+"mau_thuan",
+""
+],
+"BD020": [
+"mau_thuan",
+""
+],
+"BD042": [
+"chi_tiet",
+""
+],
+"BD131": [
+"khac_pham_vi",
+""
+],
+"BD095": [
+"chi_tiet",
+""
+],
+"BD025": [
+"mau_thuan",
+""
+],
+"BD059": [
+"chi_tiet",
+""
+],
+"BD027": [
+"mau_thuan",
+""
+],
+"BD096": [
+"chi_tiet",
+""
+],
+"BD062": [
+"khac_pham_vi",
+""
+],
+"BD060": [
+"cap_nhat",
+"B"
+],
+"BD102": [
+"mau_thuan",
+""
+],
+"BD118": [
+"mau_thuan",
+""
+],
+"BD061": [
+"chi_tiet",
+""
+],
+"BD071": [
+"mau_thuan",
+""
+],
+"BD057": [
+"khac_pham_vi",
+""
+],
+"BD011": [
+"cap_nhat",
+"B"
+],
+"BD039": [
+"chi_tiet",
+""
+],
+"BD036": [
+"mau_thuan",
+""
+],
+"BD080": [
+"khac_pham_vi",
+""
+],
+"BD084": [
+"chi_tiet",
+""
+],
+"BD056": [
+"mau_thuan",
+""
+],
+"BD015": [
+"mau_thuan",
+""
+],
+"BD053": [
+"mau_thuan",
+""
+],
+"BD021": [
+"chi_tiet",
+""
+],
+"BD125": [
+"chi_tiet",
+""
+],
+"BD030": [
+"chi_tiet",
+""
+],
+"BD004": [
+"chi_tiet",
+""
+],
+"BD091": [
+"mau_thuan",
+""
+],
+"BD085": [
+"mau_thuan",
+""
+],
+"BD130": [
+"khac_pham_vi",
+""
+],
+"BD038": [
+"chi_tiet",
+""
+],
+"BD104": [
+"chi_tiet",
+""
+],
+"BD107": [
+"khac_pham_vi",
+""
+],
+"BD054": [
+"khac_pham_vi",
+""
+],
+"BD123": [
+"chi_tiet",
+""
+],
+"BD105": [
+"mau_thuan",
+""
+],
+"BD044": [
+"chi_tiet",
+""
+],
+"BD046": [
+"khac_pham_vi",
+""
+],
+"BD043": [
+"mau_thuan",
+""
+],
+"BD129": [
+"mau_thuan",
+""
+],
+"BD088": [
+"chi_tiet",
+""
+],
+"BD067": [
+"mau_thuan",
+""
+],
+"BD113": [
+"khac_pham_vi",
+""
+],
+"BD097": [
+"khac_pham_vi",
+""
+],
+"BD109": [
+"khac_pham_vi",
+""
+],
+"BD033": [
+"khac_pham_vi",
+""
+],
+"BD077": [
+"chi_tiet",
+""
+],
+"BD100": [
+"mau_thuan",
+""
+],
+"BD049": [
+"chi_tiet",
+""
+],
+"BD082": [
+"khac_pham_vi",
+""
+],
+"BD092": [
+"mau_thuan",
+""
+],
+"BD007": [
+"khac_pham_vi",
+""
+],
+"BD068": [
+"khac_pham_vi",
+""
+],
+"BD086": [
+"mau_thuan",
+""
+],
+"BD035": [
+"mau_thuan",
+""
+],
+"BD111": [
+"mau_thuan",
+""
+],
+"BD051": [
+"mau_thuan",
+""
+],
+"BD083": [
+"cap_nhat",
+"B"
+],
+"BD005": [
+"chi_tiet",
+""
+],
+"BD006": [
+"mau_thuan",
+""
+],
+"BD045": [
+"khac_pham_vi",
+""
+],
+"BD117": [
+"khac_pham_vi",
+""
+],
+"BD120": [
+"chi_tiet",
+""
+],
+"BD076": [
+"khac_pham_vi",
+""
+],
+"BD008": [
+"khac_pham_vi",
+""
+],
+"BD047": [
+"chi_tiet",
+""
+],
+"BD018": [
+"chi_tiet",
+""
+],
+"BD115": [
+"chi_tiet",
+""
+],
+"BD072": [
+"chi_tiet",
+""
+],
+"BD081": [
+"mau_thuan",
+""
+],
+"BD094": [
+"khac_pham_vi",
+""
+],
+"BD137": [
+"chi_tiet",
+""
+],
+"BD139": [
+"mau_thuan",
+""
+],
+"BD075": [
+"chi_tiet",
+""
+],
+"BD029": [
+"chi_tiet",
+""
+],
+"BD122": [
+"mau_thuan",
+""
+],
+"BD024": [
+"cap_nhat",
+"B"
+],
+"BD023": [
+"mau_thuan",
+""
+],
+"BD110": [
+"chi_tiet",
+""
+],
+"BD019": [
+"mau_thuan",
+""
+],
+"BD028": [
+"khac_pham_vi",
+""
+],
+"BD127": [
+"mau_thuan",
+""
+],
+"BD058": [
+"mau_thuan",
+""
+],
+"BD032": [
+"mau_thuan",
+""
+],
+"BD066": [
+"chi_tiet",
+""
+],
+"BD013": [
+"chi_tiet",
+""
+],
+"BD090": [
+"chi_tiet",
+""
+],
+"BD103": [
+"chi_tiet",
+""
+],
+"BD031": [
+"chi_tiet",
+""
+],
+"BD087": [
+"mau_thuan",
+""
+],
+"BD093": [
+"chi_tiet",
+""
+],
+"BD128": [
+"chi_tiet",
+""
+],
+"BD026": [
+"cap_nhat",
+"A"
+],
+"BD014": [
+"chi_tiet",
+""
+],
+"BD070": [
+"chi_tiet",
+""
+],
+"BD078": [
+"mau_thuan",
+""
+],
+"BD121": [
+"mau_thuan",
+""
+],
+"BD052": [
+"mau_thuan",
+""
+],
+"BD050": [
+"chi_tiet",
+""
+],
+"BD079": [
+"mau_thuan",
+""
+],
+"BD134": [
+"chi_tiet",
+""
+],
+"BD073": [
+"mau_thuan",
+""
+],
+"BD034": [
+"mau_thuan",
+""
+],
+"BD063": [
+"chi_tiet",
+""
+],
+"BD108": [
+"mau_thuan",
+""
+],
+"BD089": [
+"chi_tiet",
+""
+],
+"BD055": [
+"chi_tiet",
+""
+],
+"BD012": [
+"chi_tiet",
+""
+],
+"BD112": [
+"chi_tiet",
+""
+],
+"BD101": [
+"mau_thuan",
+""
+],
+"BD017": [
+"chi_tiet",
+""
+],
+"BD116": [
+"mau_thuan",
+""
+],
+"BD037": [
+"chi_tiet",
+""
+],
+"BD119": [
+"mau_thuan",
+""
+],
+"BD041": [
+"chi_tiet",
+""
+],
+"BD001": [
+"khac_pham_vi",
+""
+],
+"BD074": [
+"chi_tiet",
+""
+],
+"BD009": [
+"mau_thuan",
+""
+],
+"BD135": [
+"mau_thuan",
+""
+],
+"BD124": [
+"khac_pham_vi",
+""
+],
+"BD114": [
+"mau_thuan",
+""
+],
+"BD065": [
+"chi_tiet",
+""
+],
+"BD016": [
+"chi_tiet",
+""
+],
+"BD126": [
+"mau_thuan",
+""
+],
+"BD010": [
+"mau_thuan",
+""
+]
+}
+}

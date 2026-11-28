@@ -1,0 +1,59 @@
+{
+ "bat_dong": {
+  "khong_thong_nhat": {
+   "n": 51,
+   "co_ich": "25/51 = 49.0% [35.3–62.7]",
+   "mau_thuan": "22/51 = 43.1% [29.4–56.9]",
+   "cap_nhat": 3,
+   "phan_bo": {
+    "cap_nhat": 3,
+    "chi_tiet": 21,
+    "mau_thuan": 22,
+    "khac_pham_vi": 5
+   }
+  },
+  "da_thay_doi": {
+   "n": 44,
+   "co_ich": "19/44 = 43.2% [29.5–56.8]",
+   "mau_thuan": "18/44 = 40.9% [27.3–54.5]",
+   "cap_nhat": 1,
+   "phan_bo": {
+    "mau_thuan": 18,
+    "chi_tiet": 16,
+    "khac_pham_vi": 9,
+    "cap_nhat": 1
+   }
+  },
+  "bi_loai": {
+   "n": 44,
+   "co_ich": "20/44 = 45.5% [31.8–59.1]",
+   "mau_thuan": "18/44 = 40.9% [27.3–54.5]",
+   "cap_nhat": 2,
+   "phan_bo": {
+    "chi_tiet": 15,
+    "mau_thuan": 18,
+    "cap_nhat": 2,
+    "khac_pham_vi": 9
+   }
+  },
+  "in_ra": {
+   "n": 95,
+   "co_ich": "44/95 = 46.3% [36.8–55.8]"
+  },
+  "tat_kiem_pham_vi": {
+   "n": 139,
+   "co_ich": "64/139 = 46.0% [37.4–54.0]"
+  },
+  "kiem_pham_vi": {
+   "precision_loai": 0.545,
+   "recall_loai": 0.32,
+   "so_co_ich_bi_loai": 20
+  }
+ },
+ "kappa": {
+  "nam_nhan": 0.214,
+  "co_ich": 0.323,
+  "tn2_nhi_phan": 0.073,
+  "tn2_5muc": 0.12
+ }
+}

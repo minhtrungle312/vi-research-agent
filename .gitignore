@@ -1,0 +1,50 @@
+# ---- Bí mật: KHÔNG BAO GIỜ commit ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ---- Môi trường và tệp sinh ra ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+*.egg-info/
+
+# ---- Giữ nguyên từ .gitignore cũ ----
+data/eval/*.jsonl
+data/eval/*.csv
+!data/eval/.gitkeep
+
+# ---- Dữ liệu lớn hoặc không được phát hành lại ----
+# runs/: trạng thái đầy đủ của từng lần chạy (~2,7 GB), có toàn văn trang web
+runs/
+# snapshots: bản lưu kết quả tìm kiếm (~323 MB), có toàn văn trang web -> bản quyền toà soạn
+data/snapshots/
+# toan_van: toàn văn tải lại để đo tín hiệu nguồn gốc -> bản quyền toà soạn
+data/toan_van/
+# mẫu tải lại dạng nén, cũng chứa toàn văn
+data/eval/*.json.gz
+# nhật ký gọi mô hình: chứa nguyên văn prompt kèm văn bản nguồn
+*.llm.jsonl
+llm.jsonl
+
+# ---- Tệp tạm của Word và hệ điều hành ----
+~$*.docx
+~$*.doc
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Tệp tạm khi phân tích ----
+*.tmp
+_thu*.png

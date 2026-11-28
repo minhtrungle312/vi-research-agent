@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "muc_dich": "Bộ dữ liệu có nhãn để hiệu chỉnh same_language_similarity_threshold và cross_language_similarity_threshold",
+    "ngay_thu_thap": "2026-09-12",
+    "so_cum": 16,
+    "phuong_phap": "Tìm kiếm web thật. Mọi URL đều xuất hiện trong kết quả tìm kiếm, không URL nào được tự dựng.",
+    "canh_bao_quan_trong": [
+      "Nhãn relation_type chưa được xác minh bằng cách tải và so khớp toàn văn. Trường 'evidence' cho biết nhãn dựa trên bằng chứng gì (tiêu đề trùng, sapo trùng, tự khai báo nguồn...).",
+      "Trước khi dùng làm nhãn vàng, cần tải toàn văn và tính độ tương đồng thực (khuyến nghị: 3-gram Jaccard sau khi tách từ + cosine trên BGE-M3) rồi sửa nhãn thủ công ở các ca trung gian.",
+      "Ước lượng sơ bộ: khoảng 70-75% nhãn dưới đây đúng như gán; sai số tập trung ở ranh giới verbatim/paraphrase.",
+      "Bộ nhãn hiện CHỈ có tập dương. Không kết luận được về precision cho tới khi cap_doc_lap được điền."
+    ],
+    "chu_giai_relation_type": {
+      "verbatim": "Đăng lại gần như nguyên văn",
+      "paraphrase": "Diễn giải lại bằng câu chữ khác, cùng nội dung/số liệu",
+      "partial_quote": "Trích một đoạn/số liệu rồi viết thêm nội dung riêng",
+      "common_source": "KHÔNG sao chép nhau, nhưng cùng trích một văn bản/sự kiện gốc → vẫn KHÔNG độc lập về bằng chứng",
+      "translation": "Bản dịch sang ngôn ngữ khác của cùng nội dung"
+    },
+    "ghi_chu_thiet_ke": "Loại 'common_source' được tách riêng vì đây là ca mà mọi phương pháp dựa trên độ tương đồng văn bản đều BỎ SÓT: hai bài có thể rất khác nhau về câu chữ nhưng vẫn quy về một bằng chứng. Đồ thị phụ thuộc của đề án nên có cạnh riêng cho loại này, phát hiện qua trích dẫn văn bản gốc (số hiệu nghị định, thông báo, ngày họp báo) chứ không qua vector.",
+    "chu_giai_truong_moi": {
+      "doan_dau_hieu": "Đoạn văn bản Ở PHÍA BẢN SAO chứa dấu hiệu dẫn tới nhãn (câu ghi nguồn, số hiệu văn bản, câu trùng). Cho phép đo recall mà không cần tải toàn văn.",
+      "doan_dau_hieu_goc": "Đoạn tương ứng Ở PHÍA BÀI GỐC. BẮT BUỘC có nếu muốn đo tín hiệu cần ngữ cảnh hai phía (common_source): ghi chú 'evidence' và 'original_note' bất đối xứng nên không thay thế được trường này.",
+      "cap_doc_lap": "Tập ÂM: các cặp bài cùng chủ đề nhưng thu thập độc lập. Thiếu phần này thì precision của mọi tín hiệu đo ra đều bằng 1.0 và vô nghĩa. Sinh khung bằng scripts/tao_mau_tap_am.py."
+    }
+  },
+  "examples": [
+    {
+      "id": "C01",
+      "topic": "Toàn văn Nghị quyết 10-NQ/TW ngày 8/6/2026 về phát triển kinh tế có vốn đầu tư nước ngoài",
+      "linh_vuc": "kinh_te_chinh_sach",
+      "original_url": "https://www.vietnamplus.vn/bo-chinh-tri-ban-hanh-nghi-quyet-moi-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-phan-1-post1116295.vnp",
+      "original_note": "VietnamPlus (TTXVN) phát toàn văn. Gốc tuyệt đối là văn bản Bộ Chính trị; các báo đều đăng lại toàn văn.",
+      "duplicates": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-10-nq-tw-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-11926061312552157.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Toàn văn văn bản pháp quy, không thể khác nhau về câu chữ."
+        },
+        {
+          "url": "https://cafef.vn/toan-van-nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-188260720160627178.chn",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Tiêu đề trùng cả kiểu viết hoa bất thường 'có VỐN ĐẦU TƯ'; đăng 20/7, sau bản gốc ~6 tuần."
+        },
+        {
+          "url": "https://phunuvietnam.vn/nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-238260613231659119.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Cùng câu mở đầu 'Thay mặt Bộ Chính trị, đồng chí Tổng Bí thư, Chủ tịch nước Tô Lâm đã ký ban hành...'"
+        },
+        {
+          "url": "https://thoidai.com.vn/nghi-quyet-so-10-nqtw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-222188.html",
+          "relation_type": "verbatim",
+          "confidence": "cao"
+        },
+        {
+          "url": "https://mattran.org.vn/xay-dung-dang/nghi-quyet-so-10nqtw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-73098.html",
+          "relation_type": "verbatim",
+          "confidence": "cao"
+        },
+        {
+          "url": "https://stp.quangngai.gov.vn/danh-muc-cot-phai/tin-tuc/tin-khac/tuyen-truyen-nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai.html",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Cổng Sở Tư pháp Quảng Ngãi đăng lại nguyên văn. Kiểu nguồn mà search engine quốc tế thường bỏ sót."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cụm dễ nhất, dùng làm neo trên cho ngưỡng cùng ngôn ngữ. Độ tương đồng kỳ vọng ~0.95-1.0."
+    },
+    {
+      "id": "C02",
+      "topic": "Toàn văn Nghị quyết 68-NQ/TW ngày 4/5/2025 về phát triển kinh tế tư nhân",
+      "linh_vuc": "kinh_te_chinh_sach",
+      "original_url": "https://baochinhphu.vn/toan-van-nghi-quyet-so-68-nq-tw-ve-phat-trien-kinh-te-tu-nhan-102250505122337909.htm",
+      "duplicates": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-68-nq-tw-ve-phat-trien-kinh-te-tu-nhan-119250505101309949.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Cùng cơ quan chủ quản, cùng ngày 5/5/2025, cùng sapo. CA KHÓ: hai domain khác nhau nhưng một tòa soạn."
+        },
+        {
+          "url": "https://cscltw.dcs.vn/web/guest/tu-lieu-van-kien/nghi-quyet-so-68-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-tu-nhan.html",
+          "relation_type": "verbatim",
+          "confidence": "cao"
+        },
+        {
+          "url": "https://apag.edu.vn/nghi-quyet-so-68nqtw-ngay-0452025-cua-bo-chinh-tri-ve-phat-trien-kinh-te-tu-nhan-7635.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Trang trường học đăng lại toàn văn."
+        },
+        {
+          "url": "https://tcnnld.vn/news/detail/70287/Phat-trien-kinh-te-tu-nhan-dinh-huong-xa-hoi-chu-nghia-theo-tinh-than-Nghi-quyet-so-68-NQTW-cua-Bo-Chinh-tri-khoa-XIII--de-dua-dat-nuoc-tien-buoc-vung-chac-vao-ky-nguyen-moi.html",
+          "relation_type": "partial_quote",
+          "confidence": "cao",
+          "evidence": "Bài phân tích riêng, trích NQ68 trong ngoặc kép có đánh số chú thích (1)-(9)."
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "topic": "GDP 6 tháng đầu năm 2026 tăng 8,18% (họp báo Cục Thống kê 3/7/2026)",
+      "linh_vuc": "kinh_te_chinh_sach",
+      "original_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/07/dong-luc-tang-truong-kinh-te-viet-nam-trong-quy-ii-va-6-thang-dau-nam-2026/",
+      "original_note": "Cục Thống kê — báo cáo gốc. Đây là cụm lớn nhất trong bộ dữ liệu.",
+      "duplicates": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/gdp-quy-ii-uoc-dat-839-6-thang-dau-nam-2026-tang-truong-818-119260703184319255.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Trích nguyên các đoạn in nghiêng của báo cáo."
+        },
+        {
+          "url": "https://cafef.vn/tang-truong-gdp-viet-nam-dat-hon-8-trong-6-thang-dau-nam-2026-188260703092513223.chn",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Các đoạn 'Tổng sản phẩm trong nước (GDP) quý II/2026...' in nghiêng y hệt bản chinhphu."
+        },
+        {
+          "url": "https://vov2.vov.vn/doi-song-xa-hoi/tang-truong-gdp-6-thang-dau-nam-2026-dat-818-59438.vov2",
+          "relation_type": "paraphrase",
+          "confidence": "trung_binh",
+          "evidence": "Cùng tập đoàn VOV với vov.vn; cùng bộ số liệu, sắp xếp lại."
+        },
+        {
+          "url": "https://doanhnghiepcuocsong.vn/tang-truong-gdp-6-thang-dau-nam-2026-tang-818-a266509.html",
+          "relation_type": "paraphrase",
+          "confidence": "trung_binh",
+          "evidence": "Có trích lời bà Nguyễn Thị Hương, viết lại phần dẫn."
+        },
+        {
+          "url": "https://vietbao.vn/6-thang-dau-nam-2026-gdp-tang-818-597860.html",
+          "relation_type": "verbatim",
+          "confidence": "trung_binh",
+          "evidence": "Bài rất ngắn, sapo trùng cấu trúc bản gốc."
+        },
+        {
+          "url": "https://baomoi.com/tang-truong-gdp-6-thang-dau-nam-2026-cua-viet-nam-dat-muc-8-18-c55534022.epi",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Baomoi không tự sản xuất nội dung."
+        },
+        {
+          "url": "https://tuoitre.vn/gdp-6-thang-dau-nam-uoc-tang-818-cao-nhat-trong-15-nam-qua-100260714103054185.htm",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Đăng 14/7, dựa trên báo cáo Bộ Tài chính tại hội nghị giao ban báo chí — sự kiện KHÁC nhưng cùng số liệu gốc. Ca ranh giới quan trọng."
+        },
+        {
+          "url": "https://vov.vn/kinh-te/gdp-6-thang-dau-nam-2026-tang-818-cao-nhat-trong-15-nam-post1315063.vov",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Cũng từ hội nghị giao ban 14/7, dẫn Thứ trưởng Trần Quốc Phương."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cụm tốt nhất để kiểm thử ranh giới verbatim / paraphrase / common_source trong cùng một chủ đề."
+    },
+    {
+      "id": "C04",
+      "topic": "GDP 8,18% H1 2026 — cụm XUYÊN NGÔN NGỮ Việt-Anh",
+      "linh_vuc": "kinh_te_chinh_sach",
+      "original_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/07/dong-luc-tang-truong-kinh-te-viet-nam-trong-quy-ii-va-6-thang-dau-nam-2026/",
+      "original_note": "TRỌNG TÂM của đề án: cùng một bằng chứng gốc, xuất hiện bằng hai ngôn ngữ trên nhiều domain.",
+      "duplicates": [
+        {
+          "url": "https://en.vneconomy.vn/vietnams-gdp-grows-818-in-first-half-of-2026.htm",
+          "relation_type": "translation",
+          "confidence": "rat_cao",
+          "evidence": "TỰ KHAI BÁO: trang ghi rõ bài gốc viết và đăng trên VnEconomy bằng tiếng Việt, rồi được dịch sang tiếng Anh bởi nền tảng AI 'Askonomy'. Nhãn có xác nhận từ chính nguồn."
+        },
+        {
+          "url": "https://www.vietnam.vn/en/gdp-nua-dau-nam-2026-tang-8-18-chua-dat-muc-tieu-hai-con-so",
+          "relation_type": "translation",
+          "confidence": "rat_cao",
+          "evidence": "URL tiếng Anh GIỮ NGUYÊN SLUG TIẾNG VIỆT ('gdp-nua-dau-nam-2026-tang-8-18-chua-dat-muc-tieu-hai-con-so'). Phát hiện được bằng heuristic URL, không cần vector."
+        },
+        {
+          "url": "https://en.vietnamplus.vn/vietnam-posts-818-gdp-growth-in-h1-2026-post347705.vnp",
+          "relation_type": "translation",
+          "confidence": "cao",
+          "evidence": "Bản tiếng Anh của TTXVN, cùng ngày, cùng bộ số liệu Cục Thống kê."
+        },
+        {
+          "url": "https://en.vietnamplus.vn/vietnams-economy-grows-818-in-first-half-of-2026-post348409.vnp",
+          "relation_type": "paraphrase",
+          "confidence": "cao",
+          "evidence": "CÙNG TRANG, bài thứ hai về cùng số liệu. Trùng lặp nội bộ một ấn phẩm tiếng Anh."
+        },
+        {
+          "url": "https://vietnamnet.vn/en/vietnam-s-gdp-grows-8-18-in-first-half-of-2026-2532110.html",
+          "relation_type": "translation",
+          "confidence": "cao",
+          "evidence": "Phiên bản tiếng Anh của VietNamNet."
+        },
+        {
+          "url": "https://english.vov.vn/en/economy/what-could-drive-10-economic-growth-for-vietnam-in-2026-post1324933.vov",
+          "relation_type": "partial_quote",
+          "confidence": "trung_binh",
+          "evidence": "Dùng số liệu 8,18% nhưng nội dung chính là phân tích riêng về mục tiêu 10%."
+        },
+        {
+          "url": "https://english.news.cn/20260703/321a3df29a36443385ebf335474ee856/c.html",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Xinhua đưa tin độc lập từ công bố của Cục Thống kê; có dẫn thêm Tiền Phong. Không dịch lại bài Việt nào cụ thể."
+        },
+        {
+          "url": "https://www.vietnam-briefing.com/news/vietnam-economic-performance-h1-2026.html/",
+          "relation_type": "partial_quote",
+          "confidence": "cao",
+          "evidence": "Phân tích riêng có bảng tổng hợp, dùng số liệu gốc."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Dùng cụm này để đặt cross_language_similarity_threshold. Hai ca 'rat_cao' (en.vneconomy, vietnam.vn/en) là neo trên vì có bằng chứng ngoài vector."
+    },
+    {
+      "id": "C05",
+      "topic": "Chính sách mới có hiệu lực từ tháng 9/2026 — cụm gốc Cổng TTĐT Chính phủ",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://www.vietnamplus.vn/nhung-chinh-sach-moi-noi-bat-co-hieu-luc-tu-thang-9-nam-2026-post1133376.vnp",
+      "original_note": "Nguồn gốc thực là bài tổng hợp của Cổng TTĐT Chính phủ (chưa lấy được URL trực tiếp qua tìm kiếm); các bản dưới đây trùng sapo từng chữ với nhau.",
+      "duplicates": [
+        {
+          "url": "https://cafef.vn/chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-18826082923262406.chn",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Sapo: 'Tháng 9/2026, nhiều chính sách mới có hiệu lực, nổi bật là chi trả lương hưu qua VNeID; trẻ dưới 6 tuổi được cấp thẻ Căn cước; bãi bỏ 25 văn bản quy phạm pháp luật trong lĩnh vực thuế...' — trùng tuyệt đối với 2 bản dưới."
+        },
+        {
+          "url": "https://kinhtemoitruong.vn/chinh-sach-moi-co-hieu-luc-tu-thang-92026-118165.html",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Sapo trùng từng chữ với CafeF, kể cả dấu ba chấm cuối câu."
+        },
+        {
+          "url": "https://vietnamhoinhap.vn/vi/chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-57009.htm",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Sapo trùng, chỉ thêm tiền tố 'VNHN' của tòa soạn."
+        },
+        {
+          "url": "https://baomoi.com/nhung-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-c55939182.epi",
+          "relation_type": "verbatim",
+          "confidence": "cao"
+        },
+        {
+          "url": "https://anninhthudo.vn/nhieu-chinh-sach-moi-co-hieu-luc-tu-thang-92026-post665107.antd",
+          "relation_type": "partial_quote",
+          "confidence": "trung_binh",
+          "evidence": "Chọn tập chính sách khác một phần (thêm định danh thửa đất, hỗ trợ người cứu nạn TNGT). Cùng gốc, biên tập lại."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Ca sapo trùng từng chữ nhưng tiêu đề khác nhau ('Chính sách mới...' vs 'Những chính sách mới...' vs 'Nhiều chính sách mới...'). Kiểm thử được việc chỉ dựa vào tiêu đề là không đủ."
+    },
+    {
+      "id": "C06",
+      "topic": "Loạt chính sách mới tháng 9/2026 — cụm NỘI BỘ TẬP ĐOÀN VCCorp",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://cafef.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-188260901063025481.chn",
+      "original_note": "Đăng sớm nhất trong nhóm (01/9/2026 06:30). Bút danh chung 'Nam An'.",
+      "duplicates": [
+        {
+          "url": "https://soha.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-198260901074820688.htm",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "Tiêu đề trùng 100%, slug trùng 100%, đăng 01/9 lúc 07:48."
+        },
+        {
+          "url": "https://kenh14.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-215260901072917484.chn",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "Tiêu đề và slug trùng 100%, đăng 01/9 lúc 07:29."
+        },
+        {
+          "url": "https://cafebiz.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-176260901092410331.chn",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "Tiêu đề và slug trùng 100%, ghi rõ 'Theo Nam An', đăng 01/9 lúc 09:24."
+        }
+      ],
+      "gia_tri_hieu_chinh": "CỤM QUAN TRỌNG NHẤT cho đồ thị phụ thuộc: 4 domain khác nhau (cafef, cafebiz, soha, kenh14) nhưng cùng tập đoàn VCCorp, cùng ID bài trong URL. Nếu chỉ đếm domain thì EEC = 4; thực tế = 1. Gợi ý: bổ sung tín hiệu 'cùng chủ quản' vào đồ thị, có thể tra từ danh sách tập đoàn báo chí."
+    },
+    {
+      "id": "C07",
+      "topic": "Chính sách mới tháng 9/2026 — cụm Vietstock syndication",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://fili.vn/2026/08/chinh-sach-moi-co-hieu-luc-tu-thang-92026-761-1486969.htm",
+      "original_note": "Bản Vietstock/Fili, sapo KHÁC cụm C05 → nhánh biên tập độc lập.",
+      "duplicates": [
+        {
+          "url": "https://vn.investing.com/news/economy-news/chinh-sach-moi-co-hieu-luc-tu-thang-92026-2702687",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "TỰ KHAI BÁO: nội dung ghi 'Vietstock - Chính sách mới có hiệu lực từ tháng 9/2026' và tiêu đề trang có 'Theo Vietstock'."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cặp có nhãn tự khai báo — dùng làm ground truth không cần kiểm tra thủ công."
+    },
+    {
+      "id": "C08",
+      "topic": "Sơ kết 1 năm sắp xếp đơn vị hành chính, vận hành chính quyền địa phương 2 cấp",
+      "linh_vuc": "thoi_su_xa_hoi",
+      "original_url": "https://baochinhphu.vn/so-ket-1-nam-sap-xep-don-vi-hanh-chinh-van-hanh-chinh-quyen-dia-phuong-2-cap-102260422153251495.htm",
+      "duplicates": [
+        {
+          "url": "https://www.vietnamplus.vn/so-ket-1-nam-sap-xep-don-vi-hanh-chinh-van-hanh-chinh-quyen-dia-phuong-2-cap-post1106441.vnp",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "TIÊU ĐỀ TRÙNG 100%. Đoạn mở đầu 'Theo Kế hoạch, các bộ ngành, địa phương sẽ tổ chức sơ kết và báo cáo đánh giá toàn diện về:...' trùng từng chữ."
+        },
+        {
+          "url": "https://congan.com.vn/tin-chinh/danh-gia-thuc-chat-hieu-qua-van-hanh-bo-may-chinh-quyen-dia-phuong-hai-cap-sau-1-nam_192801.html",
+          "relation_type": "paraphrase",
+          "confidence": "cao",
+          "evidence": "Tiêu đề khác hẳn, có đoạn dẫn riêng, nhưng đoạn liệt kê nội dung sơ kết trùng gần nguyên văn. Ca hỗn hợp paraphrase + verbatim từng phần."
+        },
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/so-ket-1-nam-chinh-quyen-dia-phuong-2-cap-bao-cao-truoc-05-5-2026-186-108488-article.html",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Dựa trên cùng Công văn của Thủ tướng, nhưng góc nhìn văn bản pháp luật (mốc 05/5, Công văn 412/TTg-TCCV)."
+        },
+        {
+          "url": "https://www.vietnam.vn/huong-toi-so-ket-1-nam-chinh-quyen-dia-phuong-2-cap-on-dinh-chuyen-nghiep-hieu-qua",
+          "relation_type": "partial_quote",
+          "confidence": "trung_binh",
+          "evidence": "Có nội dung riêng đáng kể (phiên họp Ban Chỉ đạo 14/5, trường hợp Cà Mau, KPI tài sản công)."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cặp baochinhphu ↔ vietnamplus là ca verbatim sạch nhất trong lĩnh vực thời sự — dùng làm neo."
+    },
+    {
+      "id": "C09",
+      "topic": "Phổ điểm kỳ thi tốt nghiệp THPT 2026",
+      "linh_vuc": "thoi_su_xa_hoi",
+      "original_url": "https://xaydungchinhsach.chinhphu.vn/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-119260701083655097.htm",
+      "duplicates": [
+        {
+          "url": "https://baomoi.com/chi-tiet-pho-diem-ky-thi-tot-nghiep-thpt-2026-c55519129.epi",
+          "relation_type": "verbatim",
+          "confidence": "rat_cao",
+          "evidence": "Tiêu đề trùng 100% kể cả viết hoa: 'Chi tiết PHỔ ĐIỂM KỲ THI TỐT NGHIỆP THPT 2026'."
+        },
+        {
+          "url": "https://lythuongkiet.ninhbinh.gov.vn/en/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Slug trùng gần hết với bản chinhphu; nội dung tiếng Việt trùng các số liệu và trích dẫn GS. Nguyễn Đình Đức."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Ca gây nhiễu quý: URL của bản đăng lại có tiền tố '/en/' nhưng nội dung TIẾNG VIỆT. Nếu tác tử suy ngôn ngữ từ URL sẽ phân loại nhầm sang nhánh xuyên ngôn ngữ và áp sai ngưỡng."
+    },
+    {
+      "id": "C10",
+      "topic": "Thiệt hại thiên tai 2025: 409 người chết và mất tích, ~85.100 tỷ đồng (diễn đàn Bộ NN&MT 25/11/2025)",
+      "linh_vuc": "thoi_su_xa_hoi",
+      "original_url": "https://vnexpress.net/bao-lu-gay-thiet-hai-hon-85-000-ty-dong-4985965.html",
+      "original_note": "Không có 'bản gốc' theo nghĩa đăng lại — hai báo cùng dự một sự kiện.",
+      "duplicates": [
+        {
+          "url": "https://vietnamnet.vn/bao-lu-bat-thuong-khien-409-nguoi-chet-va-mat-tich-thiet-hai-hon-85-000-ty-dong-2466372.html",
+          "relation_type": "common_source",
+          "confidence": "rat_cao",
+          "evidence": "Cùng ngày 25/11/2025, cùng toàn bộ con số (409 người, 85.000 tỷ), câu chữ và tiêu đề khác nhau rõ. Phóng viên riêng (Vũ Điệp)."
+        }
+      ],
+      "gia_tri_hieu_chinh": "CA ÂM TÍNH GIẢ điển hình cho phương pháp dựa trên độ tương đồng: hai bài viết khác nhau đủ để vượt ngưỡng 'khác nguồn', nhưng về bằng chứng chỉ đáng tính là 1. Nếu chỉ dùng vector, EEC sẽ bị thổi lên 2. Đây là lý do đồ thị phụ thuộc cần cạnh 'đồng sự kiện' dựa trên trùng khớp số liệu + ngày + cơ quan phát ngôn."
+    },
+    {
+      "id": "C11",
+      "topic": "Đường sắt tốc độ cao Bắc-Nam — Thông báo 157/TB-VPCP ngày 5/4/2025",
+      "linh_vuc": "kinh_te_chinh_sach",
+      "original_url": "https://nhandan.vn/du-an-xay-dung-duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-nam-2026-post870460.html",
+      "original_note": "Bài này ghi rõ số hiệu văn bản gốc (Thông báo 157/TB-VPCP), tiện làm mốc truy nguồn.",
+      "duplicates": [
+        {
+          "url": "https://vnexpress.net/duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-cuoi-nam-2026-4870528.html",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Cùng ngày 5/4, cùng nội dung thông báo VPCP, câu chữ riêng."
+        },
+        {
+          "url": "https://baodauthau.vn/duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-vao-cuoi-nam-2026-post176899.html",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Đăng 06/4/2025, cùng nội dung chỉ đạo, cùng chi tiết công thư Phó Thủ tướng gửi Trung Quốc."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Ba báo lớn, ba bài viết riêng, một bằng chứng. Số hiệu văn bản ('157/TB-VPCP') là tín hiệu phát hiện rẻ và chính xác — khuyến nghị đưa vào bước bóc tách như một trường riêng."
+    },
+    {
+      "id": "C12",
+      "topic": "29 luật có hiệu lực từ 1/7/2026",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/114175/29-luat-co-hieu-luc-tu-ngay-01-7-2026",
+      "duplicates": [
+        {
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-29-luat-co-hieu-luc-ngay-01-7-2026-186-109423-article.html",
+          "relation_type": "common_source",
+          "confidence": "cao",
+          "evidence": "Hai CSDL pháp luật đối thủ, cùng dựng từ danh sách luật Quốc hội thông qua. Nội dung gần trùng nhưng không sao chép nhau."
+        },
+        {
+          "url": "https://www.qdnd.vn/phap-luat/cac-van-de/29-luat-quan-trong-co-hieu-luc-tu-ngay-1-7-2026-1046444",
+          "relation_type": "paraphrase",
+          "confidence": "trung_binh",
+          "evidence": "Liệt kê cùng danh sách luật, dẫn nhập riêng."
+        },
+        {
+          "url": "https://dantri.com.vn/thoi-su/29-luat-va-hang-loat-quy-dinh-moi-co-hieu-luc-tu-thang-7-20260630154306298.htm",
+          "relation_type": "partial_quote",
+          "confidence": "cao",
+          "evidence": "Dùng con số '29 luật' nhưng phần lớn bài viết về các nghị định cụ thể (162/2026, 174/2026, 137/2026) — nội dung riêng đáng kể."
+        },
+        {
+          "url": "https://stp.angiang.gov.vn/tong-hop-cac-luat-nghi-dinh-co-hieu-luc-tu-ngay-0172026",
+          "relation_type": "paraphrase",
+          "confidence": "trung_binh",
+          "evidence": "Cổng Sở Tư pháp An Giang, danh sách cùng nội dung, trình bày lại."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cụm 'danh sách' — dạng nội dung mà mọi nguồn tất yếu giống nhau vì bản chất là liệt kê sự kiện pháp lý. Cần quy tắc riêng: trùng lặp danh sách không nhất thiết là phụ thuộc."
+    },
+    {
+      "id": "C13",
+      "topic": "Biểu thuế TNCN 5 bậc — TRÙNG LẶP NỘI BỘ MỘT TRANG",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/100691/bieu-thue-luy-tien-tung-phan-5-bac-ap-dung-tu-01-01-2026-hay-01-7-2026",
+      "original_note": "ThuVienPhapLuat có ít nhất 4 bài về cùng nội dung, cùng domain.",
+      "duplicates": [
+        {
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/100277/bieu-thue-tncn-luy-tien-2026-bieu-thue-5-bac",
+          "relation_type": "verbatim",
+          "confidence": "cao",
+          "evidence": "Đoạn 'biểu thuế lũy tiến từng phần với thu nhập cá nhân giảm từ 7 bậc xuống còn 5 bậc và nới rộng khoảng cách giữa các bậc' trùng từng chữ."
+        },
+        {
+          "url": "https://thuvienphapluat.vn/phap-luat/bieu-thue-tncn-2026-ap-dung-tu-11-hay-17-bieu-thue-luy-tien-tung-phan-giam-tu-7-bac-xuong-con-5-bac-245954.html",
+          "relation_type": "verbatim",
+          "confidence": "cao"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/phap-luat/chinh-thuc-ap-dung-bieu-thue-luy-tien-tung-phan-2026-gom-5-bac-moi-tu-ngay-0101-nhu-the-nao-229763.html",
+          "relation_type": "paraphrase",
+          "confidence": "trung_binh"
+        }
+      ],
+      "gia_tri_hieu_chinh": "Kiểu phụ thuộc mà bộ lọc theo domain BỎ SÓT HOÀN TOÀN: một trang tự nhân bản nội dung để tối ưu SEO. Tác tử thu 4 URL, tưởng 4 bằng chứng, thực tế 1. Khuyến nghị: gộp theo domain TRƯỚC khi gộp theo nội dung, hoặc coi domain là một siêu nút."
+    },
+    {
+      "id": "C14",
+      "topic": "Điểm mới Luật Thuế TNCN — cụm nội dung nhà cung cấp phần mềm",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://www.meinvoice.vn/tin-tuc/37299/bieu-thue-thue-tncn-tu-7-bac-xuong-5-bac/",
+      "duplicates": [
+        {
+          "url": "https://www.meinvoice.vn/tin-tuc/13150/luat-thue-tncn/",
+          "relation_type": "partial_quote",
+          "confidence": "cao",
+          "evidence": "TỰ KHAI BÁO liên kết nội bộ: 'Xem thêm tại bài viết: [Chính thức] Chốt biểu thuế thu nhập cá nhân còn 5 bậc từ 2026'."
+        },
+        {
+          "url": "https://ihoadon.vn/hddt/diem-moi-luat-thue-tncn-sua-doi.html?lang=vn",
+          "relation_type": "paraphrase",
+          "confidence": "thap",
+          "evidence": "Cấu trúc mục gần giống (rút gọn biểu thuế / giảm trừ gia cảnh / thu nhập chịu thuế). Hai nhà cung cấp phần mềm khác nhau — có thể độc lập, có thể cùng tham khảo một nguồn."
+        },
+        {
+          "url": "https://www.seabank.com.vn/tin-tuc/tu-van-dich-vu/tu-van--meo/cap-nhat-quy-dinh-moi-nhat-ve-thue-thu-nhap-ca-nhan-nam-2026-va-cach-tinh-chinh-xac",
+          "relation_type": "partial_quote",
+          "confidence": "cao",
+          "evidence": "articleBody có nhúng link luatvietnam.vn — dẫn nguồn có thể trích xuất tự động."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Cụm 'nội dung tiếp thị' — nhãn độ tin cậy thấp cố ý, dùng để đo mức độ ổn định của bộ phân loại ở vùng mơ hồ."
+    },
+    {
+      "id": "C15",
+      "topic": "Mưa lớn miền Trung 8/2026 — sao chép báo cáo nhanh cơ quan chức năng",
+      "linh_vuc": "thoi_su_xa_hoi",
+      "original_url": "https://suckhoedoisong.vn/mua-lon-gay-thiet-hai-nang-cho-mien-trung-xuat-hien-hang-tram-diem-nguy-co-lu-quet-169260820172833506.htm",
+      "original_note": "Bài báo chép gần nguyên văn báo cáo nhanh của Cục Quản lý đê điều & PCTT và VP thường trực PCTT Hà Tĩnh (số liệu mưa từng trạm, mực nước từng hồ).",
+      "duplicates": [
+        {
+          "url": "https://vietnamplus.vn/du-bao-vung-ap-thap-manh-len-thanh-ap-thap-nhiet-doi-voi-xac-suat-khoang-80-post1135417.vnp",
+          "relation_type": "common_source",
+          "confidence": "trung_binh",
+          "evidence": "Cùng dựa trên bản tin Trung tâm Dự báo KTTV Quốc gia, chủ đề liền kề nhưng thời điểm khác (9/2026)."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Ca 'báo chép văn bản hành chính': độ tương đồng với văn bản gốc rất cao nhưng văn bản gốc KHÔNG ở dạng web crawl được. Tác tử chỉ thấy các bản báo chí và dễ tưởng chúng độc lập. Gợi ý tín hiệu: mật độ số liệu chi tiết bất thường (mm mưa từng trạm, cao trình từng hồ) là dấu hiệu sao chép báo cáo."
+    },
+    {
+      "id": "C16",
+      "topic": "Nội dung tổng hợp nghi do LLM sinh về luật 1/7/2026",
+      "linh_vuc": "phap_luat",
+      "original_url": "https://matbao.in/luat-co-hieu-luc-tu-1-7-2026-5-thay-doi-lon-can-biet/",
+      "original_note": "Không có bản gốc xác định — đây là nghi vấn nội dung tổng hợp máy từ nhiều bài báo.",
+      "duplicates": [
+        {
+          "url": "https://dantri.com.vn/thoi-su/29-luat-va-hang-loat-quy-dinh-moi-co-hieu-luc-tu-thang-7-20260630154306298.htm",
+          "relation_type": "paraphrase",
+          "confidence": "thap",
+          "evidence": "Trùng các mốc chính (BHXH 15 năm, 12 điểm GPLX, nồng độ cồn 0) nhưng cấu trúc FAQ và giọng văn của matbao.in mang dấu hiệu sinh tự động."
+        }
+      ],
+      "gia_tri_hieu_chinh": "Ca khó nhất: nội dung do mô hình tổng hợp từ nhiều nguồn thì phụ thuộc vào TẤT CẢ, nhưng không giống hẳn nguồn nào. Vector similarity sẽ cho điểm trung bình ở mọi cặp. Đề nghị đưa vào phần 'hạn chế của phương pháp' ở Chương 5 nếu không xử lý được."
+    }
+  ],
+  "thong_ke": {
+    "tong_so_cum": 16,
+    "tong_so_url_dich": 52,
+    "phan_bo_relation_type": {
+      "verbatim": 22,
+      "paraphrase": 9,
+      "partial_quote": 8,
+      "common_source": 9,
+      "translation": 4
+    },
+    "phan_bo_linh_vuc": {
+      "kinh_te_chinh_sach": 5,
+      "thoi_su_xa_hoi": 4,
+      "phap_luat": 7
+    },
+    "so_cap_co_nhan_tu_khai_bao": 4,
+    "ghi_chu": "Số cặp 'tự khai báo' (nguồn tự ghi rõ đã dịch/đăng lại từ đâu) là tập con đáng tin nhất: C04 (en.vneconomy, vietnam.vn/en), C07 (investing.com), C14 (meinvoice)."
+  }
+}

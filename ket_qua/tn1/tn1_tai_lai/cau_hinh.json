@@ -1,0 +1,10 @@
+{
+ "mau": "data/eval/tn1_mau_tai_lai.json.gz",
+ "mo_hinh": {
+  "provider": "qwen",
+  "model": "qwen3.8-max",
+  "prompt": "chat2",
+  "so_khop": "noi_long"
+ },
+ "bat_dau": "2026-11-14T21:35:11.095996+00:00"
+}

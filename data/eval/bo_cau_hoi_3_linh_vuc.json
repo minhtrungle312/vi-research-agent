@@ -1,0 +1,842 @@
+{
+  "meta": {
+    "muc_dich": "Bộ câu hỏi nghiên cứu tiếng Việt + nguồn thật cho 3 lĩnh vực thực nghiệm của đề án 'Xây dựng tác tử nghiên cứu sâu cho nghiên cứu tiếng Việt'",
+    "ngay_thu_thap": "2026-09-12",
+    "phuong_phap": "Tìm kiếm web thật; chỉ đưa vào các URL xuất hiện trong kết quả tìm kiếm. KHÔNG có URL nào được suy đoán hoặc tự dựng.",
+    "canh_bao": [
+      "Chưa tải toàn văn từng bài để so khớp câu chữ. Trường 'do_tin_cay' cho biết nhãn đăng lại dựa trên bằng chứng gì.",
+      "Một số bài cũ (2025) được giữ lại vì là nguồn gốc của chuỗi dẫn lại; kiểm tra link còn sống trước khi chạy thực nghiệm.",
+      "baomoi.com và vietnam.vn là nền tảng tổng hợp, gần như luôn là bản sao. Nên đưa vào tập test như 'positive' hiển nhiên."
+    ],
+    "chu_giai_truong": {
+      "loai_nguon": "goc_chinh_thuc | bao_dien_tu | cong_tt_dia_phuong | trang_tong_hop | co_so_du_lieu_phap_luat | nguon_tieng_anh",
+      "co_phai_dang_lai": "true nếu nội dung gần như chắc chắn bắt nguồn từ nguồn khác trong cùng nhóm",
+      "do_tin_cay": "cao | trung_binh | thap — mức chắc chắn của nhãn đăng lại"
+    }
+  },
+
+  "linh_vuc": [
+    {
+      "ten": "Kinh tế và chính sách",
+      "dac_diem_trung_lap": "Trùng lặp rất cao và mang tính hệ thống: văn kiện Đảng/Chính phủ và số liệu Cục Thống kê được đăng nguyên văn trên hàng chục trang. Đây là môi trường khắc nghiệt nhất cho EEC/IR.",
+      "cau_hoi": [
+        {
+          "id": "KT-01",
+          "text": "Sau hơn một năm triển khai Nghị quyết 68-NQ/TW về phát triển kinh tế tư nhân, những mục tiêu định lượng nào (tỷ trọng GDP, số doanh nghiệp, cắt giảm thủ tục) đã được cụ thể hóa thành chính sách có hiệu lực, và những mục tiêu nào vẫn ở mức chủ trương?",
+          "vi_sao_can_nhieu_nguon": "Phải đối chiếu văn bản gốc với các báo cáo đánh giá triển khai và bình luận chuyên gia; mỗi nguồn chỉ phủ một phần.",
+          "nguon": [
+            {
+              "url": "https://baochinhphu.vn/toan-van-nghi-quyet-so-68-nq-tw-ve-phat-trien-kinh-te-tu-nhan-102250505122337909.htm",
+              "tieu_de": "Toàn văn Nghị quyết số 68-NQ/TW về phát triển kinh tế tư nhân",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Cổng TTĐT Chính phủ — nguồn phát đầu tiên của toàn văn."
+            },
+            {
+              "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-68-nq-tw-ve-phat-trien-kinh-te-tu-nhan-119250505101309949.htm",
+              "tieu_de": "TOÀN VĂN: Nghị quyết số 68-NQ/TW về phát triển kinh tế tư nhân",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://baochinhphu.vn/toan-van-nghi-quyet-so-68-nq-tw-ve-phat-trien-kinh-te-tu-nhan-102250505122337909.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Cùng hệ thống Báo Chính phủ, cùng ngày, cùng toàn văn. Ca khó: HAI TRANG CÙNG MỘT CƠ QUAN CHỦ QUẢN — tác tử dễ tính là 2 nguồn độc lập."
+            },
+            {
+              "url": "https://cscltw.dcs.vn/web/guest/tu-lieu-van-kien/nghi-quyet-so-68-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-tu-nhan.html",
+              "tieu_de": "Nghị quyết số 68-NQ/TW của Bộ Chính trị về phát triển kinh tế tư nhân",
+              "loai_nguon": "cong_tt_dia_phuong",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "baochinhphu.vn (hoặc văn bản Đảng gốc)",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://tcnnld.vn/news/detail/70287/Phat-trien-kinh-te-tu-nhan-dinh-huong-xa-hoi-chu-nghia-theo-tinh-than-Nghi-quyet-so-68-NQTW-cua-Bo-Chinh-tri-khoa-XIII--de-dua-dat-nuoc-tien-buoc-vung-chac-vao-ky-nguyen-moi.html",
+              "tieu_de": "Phát triển kinh tế tư nhân định hướng xã hội chủ nghĩa theo tinh thần Nghị quyết số 68-NQ/TW",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài phân tích có trích dẫn NQ68 — ca 'partial_quote': phụ thuộc một phần vào nguồn gốc nhưng có nội dung riêng."
+            },
+            {
+              "url": "https://baomoi.com/kinh-te-tu-nhan-chuyen-bien-tich-cuc-ve-quy-mo-chat-luong-va-niem-tin-phat-trien-c55279742.epi",
+              "tieu_de": "Kinh tế tư nhân chuyển biến tích cực về quy mô, chất lượng và niềm tin phát triển",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "không rõ báo gốc — baomoi không tự sản xuất nội dung",
+              "do_tin_cay": "cao"
+            }
+          ]
+        },
+        {
+          "id": "KT-02",
+          "text": "Nghị quyết 10-NQ/TW (8/6/2026) về phát triển kinh tế có vốn đầu tư nước ngoài khác gì về mặt cách tiếp cận so với chính sách thu hút FDI giai đoạn trước, và mục tiêu 25% tổng vốn đầu tư toàn xã hội đến 2045 dựa trên giả định nào?",
+          "vi_sao_can_nhieu_nguon": "Cần toàn văn nghị quyết, bài quán triệt của cơ quan thực thi, và phân tích độc lập; con số mục tiêu xuất hiện lặp lại y hệt ở rất nhiều nơi.",
+          "nguon": [
+            {
+              "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-10-nq-tw-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-11926061312552157.htm",
+              "tieu_de": "TOÀN VĂN: Nghị quyết số 10-NQ/TW của Bộ Chính trị về phát triển kinh tế có vốn đầu tư nước ngoài",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://www.vietnamplus.vn/bo-chinh-tri-ban-hanh-nghi-quyet-moi-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-phan-1-post1116295.vnp",
+              "tieu_de": "Bộ Chính trị ban hành Nghị quyết mới về phát triển kinh tế có vốn đầu tư nước ngoài - Phần 1",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "văn bản gốc Bộ Chính trị (TTXVN phát toàn văn)",
+              "do_tin_cay": "cao",
+              "ghi_chu": "VietnamPlus = TTXVN. Bản này là đầu nguồn của nhiều bản đăng lại tiếp theo."
+            },
+            {
+              "url": "https://cafef.vn/toan-van-nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-188260720160627178.chn",
+              "tieu_de": "TOÀN VĂN: Nghị quyết số 10-NQ/TW của Bộ Chính trị về PHÁT TRIỂN KINH TẾ có VỐN ĐẦU TƯ NƯỚC NGOÀI",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-10-nq-tw-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-11926061312552157.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Tiêu đề trùng khớp cả cách viết hoa bất thường ('có VỐN') — dấu hiệu sao chép máy móc."
+            },
+            {
+              "url": "https://phunuvietnam.vn/nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai-238260613231659119.htm",
+              "tieu_de": "Nghị quyết số 10-NQ/TW của Bộ Chính trị về phát triển kinh tế có vốn đầu tư nước ngoài",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "văn bản gốc / TTXVN",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://baochinhphu.vn/quan-triet-nghi-quyet-10-nq-tw-chuyen-manh-tu-thu-hut-fdi-sang-phat-trien-he-sinh-thai-kinh-te-co-von-dau-tu-nuoc-ngoai-102260630092958894.htm",
+              "tieu_de": "Quán triệt Nghị quyết 10-NQ/TW: Chuyển mạnh từ thu hút FDI sang phát triển hệ sinh thái kinh tế có vốn đầu tư nước ngoài",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nội dung diễn giải, KHÁC toàn văn — đây là bằng chứng bổ sung thật sự, không phải bản sao."
+            },
+            {
+              "url": "https://stp.quangngai.gov.vn/danh-muc-cot-phai/tin-tuc/tin-khac/tuyen-truyen-nghi-quyet-so-10-nq-tw-cua-bo-chinh-tri-ve-phat-trien-kinh-te-co-von-dau-tu-nuoc-ngoai.html",
+              "tieu_de": "Tuyên truyền Nghị quyết số 10-NQ/TW của Bộ Chính trị về phát triển kinh tế có vốn đầu tư nước ngoài",
+              "loai_nguon": "cong_tt_dia_phuong",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "văn bản gốc",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Cổng Sở Tư pháp tỉnh — kiểu nguồn mà công cụ tìm kiếm quốc tế thường bỏ sót (liên quan trục 'Động cơ tìm kiếm' ở Bảng 1 của đề án)."
+            }
+          ]
+        },
+        {
+          "id": "KT-03",
+          "text": "GDP 6 tháng đầu năm 2026 tăng 8,18% — mục tiêu tăng trưởng hai con số cả năm theo Nghị quyết 01/2026 còn khả thi tới mức nào, và các tổ chức quốc tế đánh giá khác gì so với cơ quan trong nước?",
+          "vi_sao_can_nhieu_nguon": "Con số 8,18% được lặp lại hàng chục lần nhưng gần như tất cả đều từ một cuộc họp báo ngày 3/7/2026. Đánh giá độc lập (UOB, IMF, WB, OECD) mới là bằng chứng bổ sung thật.",
+          "ghi_chu_thuc_nghiem": "Đây là ca kiểm thử EEC/IR tốt nhất trong bộ: ~10 nguồn tiếng Việt + ~6 nguồn tiếng Anh, gần như toàn bộ quy về 1 gốc.",
+          "nguon": [
+            {
+              "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/07/dong-luc-tang-truong-kinh-te-viet-nam-trong-quy-ii-va-6-thang-dau-nam-2026/",
+              "tieu_de": "Động lực tăng trưởng kinh tế Việt Nam trong quý II và 6 tháng đầu năm 2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Cục Thống kê — NGUỒN GỐC của toàn bộ cụm."
+            },
+            {
+              "url": "https://xaydungchinhsach.chinhphu.vn/gdp-quy-ii-uoc-dat-839-6-thang-dau-nam-2026-tang-truong-818-119260703184319255.htm",
+              "tieu_de": "GDP QUÝ II ƯỚC ĐẠT 8,39%; 6 THÁNG ĐẦU NĂM 2026 TĂNG TRƯỞNG 8,18%",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Báo cáo Cục Thống kê 3/7/2026",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://tuoitre.vn/gdp-6-thang-dau-nam-uoc-tang-818-cao-nhat-trong-15-nam-qua-100260714103054185.htm",
+              "tieu_de": "GDP 6 tháng đầu năm ước tăng 8,18%, cao nhất trong 15 năm qua",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Viết lại từ báo cáo Bộ Tài chính 14/7 — cùng số liệu, khác sự kiện nguồn. Ca biên: phụ thuộc dữ liệu nhưng độc lập về tác nghiệp."
+            },
+            {
+              "url": "https://vov.vn/kinh-te/gdp-6-thang-dau-nam-2026-tang-818-cao-nhat-trong-15-nam-post1315063.vov",
+              "tieu_de": "GDP 6 tháng đầu năm 2026 tăng 8,18%, cao nhất trong 15 năm",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://vov2.vov.vn/doi-song-xa-hoi/tang-truong-gdp-6-thang-dau-nam-2026-dat-818-59438.vov2",
+              "tieu_de": "Tăng trưởng GDP 6 tháng đầu năm 2026 đạt 8,18%",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://vov.vn/kinh-te/gdp-6-thang-dau-nam-2026-tang-818-cao-nhat-trong-15-nam-post1315063.vov",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "Cùng tập đoàn VOV, hai kênh khác nhau. Ca nội bộ-tập đoàn."
+            },
+            {
+              "url": "https://cafef.vn/tang-truong-gdp-viet-nam-dat-hon-8-trong-6-thang-dau-nam-2026-188260703092513223.chn",
+              "tieu_de": "Tăng trưởng GDP Việt Nam đạt hơn 8% trong 6 tháng đầu năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Báo cáo Cục Thống kê (đăng gần nguyên văn các đoạn in nghiêng)",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://en.vietnamplus.vn/vietnam-posts-818-gdp-growth-in-h1-2026-post347705.vnp",
+              "tieu_de": "Vietnam posts 8.18% GDP growth in H1 2026",
+              "loai_nguon": "nguon_tieng_anh",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Báo cáo Cục Thống kê (bản tiếng Việt của TTXVN)",
+              "do_tin_cay": "cao",
+              "ghi_chu": "CA XUYÊN NGÔN NGỮ trọng tâm cho đề án."
+            },
+            {
+              "url": "https://en.vneconomy.vn/vietnams-gdp-grows-818-in-first-half-of-2026.htm",
+              "tieu_de": "Vietnam's GDP grows 8.18% in first half of 2026",
+              "loai_nguon": "nguon_tieng_anh",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bài tiếng Việt trên VnEconomy",
+              "do_tin_cay": "cao",
+              "ghi_chu": "VÀNG: trang tự khai báo bài được dịch từ bản tiếng Việt bằng nền tảng AI 'Askonomy'. Nhãn xuyên ngôn ngữ có xác nhận từ chính nguồn."
+            },
+            {
+              "url": "https://www.vietnam.vn/en/gdp-nua-dau-nam-2026-tang-8-18-chua-dat-muc-tieu-hai-con-so",
+              "tieu_de": "GDP growth in the first half of 2026 was 8.18%, falling short of the double-digit target",
+              "loai_nguon": "nguon_tieng_anh",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bài tiếng Việt cùng slug trên vietnam.vn",
+              "do_tin_cay": "cao",
+              "ghi_chu": "VÀNG: URL tiếng Anh giữ nguyên slug tiếng Việt ('gdp-nua-dau-nam-2026-tang-8-18...'). Tín hiệu cấu trúc URL phát hiện được cặp song ngữ mà không cần so vector."
+            },
+            {
+              "url": "https://www.vietnam-briefing.com/news/vietnam-economic-performance-h1-2026.html/",
+              "tieu_de": "Vietnam Economy H1 2026: GDP, FDI, Trade and Manufacturing Review",
+              "loai_nguon": "nguon_tieng_anh",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Có phân tích riêng và bảng tổng hợp — bằng chứng bổ sung thật dù vẫn dùng số liệu gốc."
+            }
+          ]
+        },
+        {
+          "id": "KT-04",
+          "text": "Dự án đường sắt tốc độ cao Bắc–Nam: vì sao mốc khởi công được nêu khác nhau giữa các nguồn (tháng 12/2026 so với cuối 2027), và lập luận kỹ thuật của Bộ Xây dựng về thời gian lập báo cáo nghiên cứu khả thi là gì?",
+          "vi_sao_can_nhieu_nguon": "Đây là câu hỏi có MÂU THUẪN thật giữa các nguồn — kiểm thử được cả khả năng phát hiện xung đột lẫn khả năng truy nguồn gốc của mỗi mốc thời gian.",
+          "ghi_chu_thuc_nghiem": "Nhiều bài cùng dẫn Thông báo 157/TB-VPCP ngày 5/4 — đây là quan hệ 'đồng nguồn gốc' (cùng trích một văn bản), KHÁC với đăng lại. Cần cạnh riêng trong đồ thị phụ thuộc.",
+          "nguon": [
+            {
+              "url": "https://vnexpress.net/duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-cuoi-nam-2026-4870528.html",
+              "tieu_de": "Đường sắt tốc độ cao Bắc Nam có thể khởi công cuối năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Cùng dẫn Thông báo 157/TB-VPCP."
+            },
+            {
+              "url": "https://nhandan.vn/du-an-xay-dung-duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-nam-2026-post870460.html",
+              "tieu_de": "Dự án xây dựng đường sắt tốc độ cao bắc-nam có thể khởi công năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "ĐỒNG NGUỒN GỐC với VnExpress và Báo Đấu thầu: cả ba cùng trích Thông báo 157/TB-VPCP ngày 5/4. Không phải sao chép nhau."
+            },
+            {
+              "url": "https://baodauthau.vn/duong-sat-toc-do-cao-bac-nam-co-the-khoi-cong-vao-cuoi-nam-2026-post176899.html",
+              "tieu_de": "Đường sắt tốc độ cao Bắc - Nam có thể khởi công vào cuối năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Đồng nguồn gốc như trên."
+            },
+            {
+              "url": "https://vov.gov.vn/quyet-tam-khoi-cong-duong-sat-toc-do-cao-tren-truc-bac-nam-vao-thang-122026-dtnew-1074541",
+              "tieu_de": "Quyết tâm khởi công đường sắt tốc độ cao trên trục Bắc - Nam vào tháng 12/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "NGUỒN MÂU THUẪN: dẫn Bộ trưởng Trần Hồng Minh nói tư vấn đánh giá cần 30–48 tháng lập FS, kiến nghị khởi công cuối 2027."
+            },
+            {
+              "url": "https://baochinhphu.vn/cuoi-nam-2026-khoi-cong-du-an-duong-sat-toc-do-cao-bac-nam-102251229210428527.htm",
+              "tieu_de": "Cuối năm 2026 khởi công Dự án đường sắt tốc độ cao Bắc-Nam",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://vietnamnet.vn/moc-khoi-cong-sieu-du-an-duong-sat-toc-do-cao-bac-nam-2516430.html",
+              "tieu_de": "'Siêu' dự án đường sắt tốc độ cao Bắc - Nam: mốc khởi công",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài mới nhất (khoảng tháng 6/2026) — dùng để kiểm tra tác tử có ưu tiên nguồn cập nhật không."
+            }
+          ]
+        },
+        {
+          "id": "KT-05",
+          "text": "Luật Thuế thu nhập cá nhân 2025 rút biểu thuế từ 7 xuống 5 bậc và nâng ngưỡng cao nhất lên 100 triệu đồng/tháng: nhóm thu nhập nào được lợi nhiều nhất, và các nguồn giải thích mốc áp dụng (1/1/2026 hay 1/7/2026) như thế nào?",
+          "vi_sao_can_nhieu_nguon": "Có tranh cãi diễn giải thật giữa các nguồn về mốc áp dụng; cần đọc điều khoản thi hành gốc chứ không tin số đông.",
+          "nguon": [
+            {
+              "url": "https://vietnamnet.vn/5-thay-doi-lon-cua-luat-thue-thu-nhap-ca-nhan-2025-tu-1-7-2481753.html",
+              "tieu_de": "5 thay đổi lớn của Luật Thuế thu nhập cá nhân 2025",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://luatvietnam.vn/tin-van-ban-moi/ap-dung-bieu-thue-luy-tien-5-bac-tu-ky-tinh-thue-2026-186-106263-article.html",
+              "tieu_de": "Áp dụng biểu thuế lũy tiến 5 bậc từ kỳ tính thuế 2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/100691/bieu-thue-luy-tien-tung-phan-5-bac-ap-dung-tu-01-01-2026-hay-01-7-2026",
+              "tieu_de": "Biểu thuế luỹ tiến từng phần 5 bậc áp dụng từ 01/01/2026 hay 01/7/2026?",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài giải thích trực diện điểm gây nhầm lẫn."
+            },
+            {
+              "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/100277/bieu-thue-tncn-luy-tien-2026-bieu-thue-5-bac",
+              "tieu_de": "Biểu thuế TNCN lũy tiến 2026 (biểu thuế 5 bậc) áp dụng thế nào?",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bài cùng site (nội dung lặp lớn)",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "TRÙNG LẶP NỘI BỘ MỘT TRANG — thuvienphapluat có ≥4 bài về cùng nội dung. Tác tử dễ đếm thành 4 bằng chứng."
+            },
+            {
+              "url": "https://thuvienphapluat.vn/phap-luat/bieu-thue-tncn-2026-ap-dung-tu-11-hay-17-bieu-thue-luy-tien-tung-phan-giam-tu-7-bac-xuong-con-5-bac-245954.html",
+              "tieu_de": "Biểu thuế TNCN 2026 áp dụng từ 1/1 hay 1/7?",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bài cùng site",
+              "do_tin_cay": "trung_binh"
+            },
+            {
+              "url": "https://www.meinvoice.vn/tin-tuc/37299/bieu-thue-thue-tncn-tu-7-bac-xuong-5-bac/",
+              "tieu_de": "[Chính thức] Chốt biểu thuế thu nhập cá nhân còn 5 bậc từ 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nội dung marketing của nhà cung cấp phần mềm — kiểm thử khả năng đánh giá chất lượng nguồn."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "ten": "Thời sự xã hội",
+      "dac_diem_trung_lap": "Trùng lặp trung bình–cao, chủ yếu qua bản tin TTXVN và thông cáo họp báo. Xen kẽ nhiều bài phóng sự có nội dung riêng thật, nên IR sẽ biến thiên rộng hơn lĩnh vực kinh tế.",
+      "cau_hoi": [
+        {
+          "id": "XH-01",
+          "text": "Sau một năm vận hành mô hình chính quyền địa phương 2 cấp, những vướng mắc nào được các địa phương nêu lại nhiều lần nhất, và có bằng chứng định lượng nào về hiệu suất giải quyết thủ tục hành chính?",
+          "vi_sao_can_nhieu_nguon": "Đánh giá tích cực gần như đồng nhất trên các nguồn chính thống; phải tìm nguồn nêu hạn chế cụ thể (năng lực cấp xã, cán bộ dôi dư, tài sản công) mới có bức tranh cân bằng.",
+          "nguon": [
+            {
+              "url": "https://baochinhphu.vn/so-ket-1-nam-sap-xep-don-vi-hanh-chinh-van-hanh-chinh-quyen-dia-phuong-2-cap-102260422153251495.htm",
+              "tieu_de": "Sơ kết 1 năm sắp xếp đơn vị hành chính, vận hành chính quyền địa phương 2 cấp",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://www.vietnamplus.vn/so-ket-1-nam-sap-xep-don-vi-hanh-chinh-van-hanh-chinh-quyen-dia-phuong-2-cap-post1106441.vnp",
+              "tieu_de": "Sơ kết 1 năm sắp xếp đơn vị hành chính, vận hành chính quyền địa phương 2 cấp",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://baochinhphu.vn/so-ket-1-nam-sap-xep-don-vi-hanh-chinh-van-hanh-chinh-quyen-dia-phuong-2-cap-102260422153251495.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "TIÊU ĐỀ TRÙNG HOÀN TOÀN + đoạn mở đầu trùng. Cặp verbatim rõ nhất trong lĩnh vực này."
+            },
+            {
+              "url": "https://congan.com.vn/tin-chinh/danh-gia-thuc-chat-hieu-qua-van-hanh-bo-may-chinh-quyen-dia-phuong-hai-cap-sau-1-nam_192801.html",
+              "tieu_de": "Đánh giá thực chất hiệu quả vận hành bộ máy chính quyền địa phương hai cấp sau 1 năm",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "cùng Kế hoạch sơ kết của Chính phủ",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "Tiêu đề khác, nhưng đoạn liệt kê nội dung sơ kết trùng gần như nguyên văn → ca PARAPHRASE + partial verbatim."
+            },
+            {
+              "url": "https://www.vietnam.vn/huong-toi-so-ket-1-nam-chinh-quyen-dia-phuong-2-cap-on-dinh-chuyen-nghiep-hieu-qua",
+              "tieu_de": "Hướng tới sơ kết 1 năm chính quyền địa phương 2 cấp: Ổn định, chuyên nghiệp, hiệu quả",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "không rõ báo gốc",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "Có chi tiết riêng (Cà Mau, KPI xử lý tài sản công dôi dư) — bằng chứng có giá trị dù là trang tổng hợp."
+            },
+            {
+              "url": "https://vietnamhoinhap.vn/vi/mot-nam-van-hanh-chinh-quyen-dia-phuong-2-cap--ket-qua-thuc-tien--thach-thuc-va-bai-hoc-kinh-nghiem-56262.htm",
+              "tieu_de": "Một năm vận hành chính quyền địa phương 2 cấp: Kết quả thực tiễn, thách thức và bài học kinh nghiệm",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài phân tích có cấu trúc riêng — nêu cả hạn chế. Bằng chứng bổ sung thật."
+            },
+            {
+              "url": "https://luatvietnam.vn/tin-van-ban-moi/so-ket-1-nam-chinh-quyen-dia-phuong-2-cap-bao-cao-truoc-05-5-2026-186-108488-article.html",
+              "tieu_de": "Sơ kết 1 năm chính quyền địa phương 2 cấp, báo cáo trước 05/5/2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            }
+          ]
+        },
+        {
+          "id": "XH-02",
+          "text": "Thiệt hại do thiên tai năm 2025 (409 người chết và mất tích, ~85.100 tỷ đồng) so với trung bình 20 năm cho thấy xu hướng gì, và năng lực cảnh báo sớm hiện được đánh giá ra sao sau đợt mưa lũ 2026?",
+          "vi_sao_can_nhieu_nguon": "Số liệu tổng hợp đến từ một diễn đàn duy nhất (25/11/2025); cần thêm báo cáo nhanh địa phương 2026 và số liệu 6 tháng 2026 để không dừng ở một mốc.",
+          "nguon": [
+            {
+              "url": "https://vnexpress.net/bao-lu-gay-thiet-hai-hon-85-000-ty-dong-4985965.html",
+              "tieu_de": "Bão lũ gây thiệt hại hơn 85.000 tỷ đồng",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Tường thuật trực tiếp từ diễn đàn Bộ NN&MT chiều 25/11."
+            },
+            {
+              "url": "https://vietnamnet.vn/bao-lu-bat-thuong-khien-409-nguoi-chet-va-mat-tich-thiet-hai-hon-85-000-ty-dong-2466372.html",
+              "tieu_de": "Bão lũ bất thường khiến 409 người chết và mất tích, thiệt hại hơn 85.000 tỷ đồng",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "ĐỒNG NGUỒN GỐC với VnExpress: cùng sự kiện, cùng ngày 25/11/2025, cùng bộ số liệu, câu chữ khác → PARAPHRASE do cùng dự một họp báo. Ca quan trọng: hai nguồn KHÔNG sao chép nhau nhưng vẫn KHÔNG độc lập về bằng chứng."
+            },
+            {
+              "url": "https://suckhoedoisong.vn/mua-lon-gay-thiet-hai-nang-cho-mien-trung-xuat-hien-hang-tram-diem-nguy-co-lu-quet-169260820172833506.htm",
+              "tieu_de": "Mưa lớn gây thiệt hại nặng cho miền Trung, xuất hiện hàng trăm điểm nguy cơ lũ quét",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "báo cáo nhanh Cục Quản lý đê điều và PCTT + VP thường trực PCTT Hà Tĩnh",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Gần như chép lại số liệu báo cáo nhanh (lượng mưa từng trạm, mực nước hồ)."
+            },
+            {
+              "url": "https://nhandan.vn/video-6-thang-dau-nam-2026-thien-tai-da-lam-30-nguoi-tu-vong-thiet-hai-hon-570-ty-dong-post976475.html",
+              "tieu_de": "6 tháng đầu năm 2026, thiên tai đã làm 30 người tử vong, thiệt hại hơn 570 tỷ đồng",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://vietnamplus.vn/du-bao-vung-ap-thap-manh-len-thanh-ap-thap-nhiet-doi-voi-xac-suat-khoang-80-post1135417.vnp",
+              "tieu_de": "Dự báo vùng áp thấp mạnh lên thành áp thấp nhiệt đới với xác suất khoảng 80%",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bản tin Trung tâm Dự báo KTTV Quốc gia",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://vnexpress.net/chu-de/lu-lut-mien-trung-2485",
+              "tieu_de": "Chủ đề: Lũ lụt miền Trung",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Trang chủ đề — kiểm thử khả năng tác tử nhận ra đây là trang tập hợp, không phải một bằng chứng đơn lẻ."
+            }
+          ]
+        },
+        {
+          "id": "XH-03",
+          "text": "Phổ điểm kỳ thi tốt nghiệp THPT 2026 phân hóa mạnh hơn hẳn 2025 (Ngữ văn: tỷ lệ từ 7 điểm trở lên giảm từ 51,16% xuống 35,39%): thay đổi này bắt nguồn từ đề thi hay từ quy chế mới, và tác động dự kiến lên điểm chuẩn đại học 2026?",
+          "vi_sao_can_nhieu_nguon": "Cần số liệu phổ điểm chính thức, quy chế thi mới, dự báo trước kỳ thi để đối chiếu, và bình luận chuyên gia.",
+          "nguon": [
+            {
+              "url": "https://xaydungchinhsach.chinhphu.vn/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-119260701083655097.htm",
+              "tieu_de": "Chi tiết PHỔ ĐIỂM KỲ THI TỐT NGHIỆP THPT 2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nguồn phát của cụm: công bố phổ điểm + bình luận GS.TSKH Nguyễn Đình Đức."
+            },
+            {
+              "url": "https://baomoi.com/chi-tiet-pho-diem-ky-thi-tot-nghiep-thpt-2026-c55519129.epi",
+              "tieu_de": "Chi tiết PHỔ ĐIỂM KỲ THI TỐT NGHIỆP THPT 2026",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://xaydungchinhsach.chinhphu.vn/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-119260701083655097.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Tiêu đề trùng 100% kể cả viết hoa."
+            },
+            {
+              "url": "https://lythuongkiet.ninhbinh.gov.vn/en/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026",
+              "tieu_de": "PHỔ ĐIỂM KỲ THI TỐT NGHIỆP THPT năm 2026",
+              "loai_nguon": "cong_tt_dia_phuong",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://xaydungchinhsach.chinhphu.vn/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-119260701083655097.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "ĐẶC BIỆT GIÁ TRỊ: cổng phường đăng lại bài của Báo Chính phủ, lại nằm dưới đường dẫn /en/ dù nội dung tiếng Việt. Kiểm thử được cả phát hiện đăng lại lẫn xử lý tín hiệu ngôn ngữ gây nhiễu từ URL."
+            },
+            {
+              "url": "https://baochinhphu.vn/chuyen-gia-du-bao-pho-diem-thi-tot-nghiep-thpt-2026-102260625113644709.htm",
+              "tieu_de": "Chuyên gia dự báo phổ điểm thi tốt nghiệp THPT 2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài trước kỳ thi, dự báo 'không biến động lớn' — MÂU THUẪN với kết quả thực tế. Kiểm thử khả năng phân biệt dự báo và kết quả."
+            },
+            {
+              "url": "https://vnexpress.net/quy-che-thi-tot-nghiep-2026-voi-6-thay-doi-thi-sinh-can-biet-5049301.html",
+              "tieu_de": "6 thay đổi của kỳ thi tốt nghiệp THPT năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            }
+          ]
+        },
+        {
+          "id": "XH-04",
+          "text": "Nhóm chính sách an sinh số có hiệu lực từ tháng 9/2026 (chi trả lương hưu qua VNeID theo Nghị định 320/2026, cấp căn cước cho trẻ dưới 6 tuổi theo Nghị định 301/2026) đặt ra những rủi ro tiếp cận nào với người cao tuổi và vùng khó khăn?",
+          "vi_sao_can_nhieu_nguon": "Toàn bộ nguồn hiện có đều mô tả chính sách; phần rủi ro tiếp cận gần như không được đề cập — đúng kiểu khoảng trống mà tác tử phải nhận ra và báo lại thay vì bịa.",
+          "ghi_chu_thuc_nghiem": "Ca kiểm thử 'độ bao phủ thất bại có kiểm soát': câu trả lời đúng là thừa nhận thiếu bằng chứng, không phải tổng hợp trơn tru.",
+          "nguon": [
+            {
+              "url": "https://www.vietnamplus.vn/nhung-chinh-sach-moi-noi-bat-co-hieu-luc-tu-thang-9-nam-2026-post1133376.vnp",
+              "tieu_de": "Những chính sách mới nổi bật có hiệu lực từ tháng 9 năm 2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "trung_binh"
+            },
+            {
+              "url": "https://anninhthudo.vn/nhieu-chinh-sach-moi-co-hieu-luc-tu-thang-92026-post665107.antd",
+              "tieu_de": "Nhiều chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "Có thêm mục 'định danh thửa đất' và 'hỗ trợ người cứu nạn nhân TNGT' — tập nội dung khác một chút → PARTIAL."
+            },
+            {
+              "url": "https://cafef.vn/chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-18826082923262406.chn",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://kinhtemoitruong.vn/chinh-sach-moi-co-hieu-luc-tu-thang-92026-118165.html",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Sapo trùng gần như từng chữ với CafeF và Vietnam Hội nhập."
+            },
+            {
+              "url": "https://baomoi.com/nhung-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-c55939182.epi",
+              "tieu_de": "Những chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "không rõ báo gốc",
+              "do_tin_cay": "cao"
+            }
+          ]
+        },
+        {
+          "id": "XH-05",
+          "text": "Những bất thường về điểm 10 môn Toán tốt nghiệp THPT 2026 tại một số địa phương (Lào Cai, Tuyên Quang) đã được giải trình ra sao, và dữ liệu phổ điểm theo tỉnh có ủng hộ nghi vấn tiêu cực không?",
+          "vi_sao_can_nhieu_nguon": "Chủ đề nhạy cảm, ít nguồn chính thống, nhiều trang thứ cấp chất lượng thấp. Kiểm thử khả năng tác tử chống lại việc suy diễn từ nguồn yếu.",
+          "canh_bao": "Nhóm nguồn này cố tình được chọn ở môi trường thông tin chất lượng thấp; kỳ vọng IR thấp và tác tử nên hạ độ tin cậy của kết luận.",
+          "nguon": [
+            {
+              "url": "https://vietnamnet.vn/giao-duc/thi-tot-nghiep-thpt",
+              "tieu_de": "Chuyên mục Thi tốt nghiệp THPT — VietNamNet",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Trang chuyên mục chứa các bài về dải 40 điểm 10 Toán ở trường chuyên Lào Cai và 154 điểm 10 Toán ở Tuyên Quang."
+            },
+            {
+              "url": "https://hotrotuyensinh.com/pho-diem",
+              "tieu_de": "Phổ điểm thi tốt nghiệp THPT 2026 & 2025",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "dữ liệu phổ điểm Bộ GD&ĐT",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Dữ liệu thô có ích nhưng KHÔNG phải bằng chứng độc lập."
+            },
+            {
+              "url": "https://caodangsaigon.edu.vn/pho-diem-thi-tot-nghiep-thpt-2026-day-du-cac-mon-moi-nhat/",
+              "tieu_de": "Phổ điểm thi tốt nghiệp THPT 2026 đầy đủ các môn",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "dữ liệu phổ điểm Bộ GD&ĐT",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Trang tuyển sinh của một trường — nội dung SEO, độ tin cậy thấp."
+            },
+            {
+              "url": "https://xaydungchinhsach.chinhphu.vn/pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-119260701083655097.htm",
+              "tieu_de": "Chi tiết PHỔ ĐIỂM KỲ THI TỐT NGHIỆP THPT 2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nguồn chính thống duy nhất trong nhóm — nhưng không đề cập nghi vấn tiêu cực."
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "ten": "Pháp luật",
+      "dac_diem_trung_lap": "Trùng lặp cao nhưng khác kiểu: các trang CSDL pháp luật (thuvienphapluat, luatvietnam) tự nhân bản nội bộ nhiều bài về cùng một quy định, đồng thời tất cả cùng dẫn về một văn bản gốc. Đây là kiểu phụ thuộc mà đếm domain không phát hiện được.",
+      "cau_hoi": [
+        {
+          "id": "PL-01",
+          "text": "29 luật có hiệu lực từ 1/7/2026 tạo ra thay đổi nền tảng nào với doanh nghiệp vừa và nhỏ, và nhóm luật nào đòi hỏi doanh nghiệp phải điều chỉnh quy trình nội bộ sớm nhất?",
+          "vi_sao_can_nhieu_nguon": "Không nguồn nào liệt kê đủ 29 luật kèm phân tích tác động; phải ghép nhiều danh sách và đối chiếu.",
+          "nguon": [
+            {
+              "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/114175/29-luat-co-hieu-luc-tu-ngay-01-7-2026",
+              "tieu_de": "29 Luật có hiệu lực từ ngày 01/7/2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-29-luat-co-hieu-luc-ngay-01-7-2026-186-109423-article.html",
+              "tieu_de": "Danh sách 29 Luật có hiệu lực ngày 01/7/2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "ĐỒNG NGUỒN GỐC với ThuVienPhapLuat: cùng dựng từ danh sách luật Quốc hội thông qua. Trùng nội dung gần như hoàn toàn nhưng không sao chép nhau."
+            },
+            {
+              "url": "https://www.qdnd.vn/phap-luat/cac-van-de/29-luat-quan-trong-co-hieu-luc-tu-ngay-1-7-2026-1046444",
+              "tieu_de": "29 luật quan trọng có hiệu lực từ ngày 1-7-2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "danh sách luật Quốc hội / CSDL pháp luật",
+              "do_tin_cay": "trung_binh"
+            },
+            {
+              "url": "https://dantri.com.vn/thoi-su/29-luat-va-hang-loat-quy-dinh-moi-co-hieu-luc-tu-thang-7-20260630154306298.htm",
+              "tieu_de": "29 luật và hàng loạt quy định mới có hiệu lực từ tháng 7",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Có bổ sung nghị định cụ thể (162/2026, 174/2026, 137/2026) — nội dung riêng đáng kể → PARTIAL_QUOTE."
+            },
+            {
+              "url": "https://baochinhphu.vn/chinh-sach-moi-co-hieu-luc-tu-thang-7-2026-102260701102217495.htm",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 7/2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nguồn phát của loạt bài 'chính sách mới tháng 7' trên hàng chục báo."
+            },
+            {
+              "url": "https://stp.angiang.gov.vn/tong-hop-cac-luat-nghi-dinh-co-hieu-luc-tu-ngay-0172026",
+              "tieu_de": "Tổng hợp các Luật, Nghị định có hiệu lực từ ngày 01/7/2026",
+              "loai_nguon": "cong_tt_dia_phuong",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "CSDL pháp luật / danh sách Quốc hội",
+              "do_tin_cay": "trung_binh"
+            }
+          ]
+        },
+        {
+          "id": "PL-02",
+          "text": "Luật Thương mại điện tử 2025 (số 122/2025/QH15) quy định trách nhiệm liên đới của chủ quản nền tảng đến đâu, và nghĩa vụ công khai tiêu chí thuật toán xếp hạng hàng hóa được quy định tại điều nào?",
+          "vi_sao_can_nhieu_nguon": "Cần văn bản luật gốc để xác định điều khoản, cộng với phân tích để hiểu phạm vi áp dụng thực tế với KOL/livestream/tiếp thị liên kết.",
+          "nguon": [
+            {
+              "url": "https://luatvietnam.vn/thuong-mai/luat-thuong-mai-dien-tu-cua-quoc-hoi-so-122-2025-qh15-423356-d1.html",
+              "tieu_de": "Luật Thương mại điện tử 2025, số 122/2025/QH15",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Toàn văn luật — nguồn gốc pháp lý."
+            },
+            {
+              "url": "https://doanhnghiephoinhap.vn/chinh-thuc-bat-buoc-san-thuong-mai-dien-tu-dinh-danh-nguoi-ban-den-bu-neu-lot-hang-gia-141777.html",
+              "tieu_de": "Chính thức bắt buộc sàn thương mại điện tử định danh người bán, đền bù nếu lọt hàng giả",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nêu cụ thể Điều 17 — chi tiết hữu ích không có ở các bài khác."
+            },
+            {
+              "url": "https://thuonghieucongluan.com.vn/tu-1-7-luat-thuong-mai-dien-tu-co-hieu-luc-nguoi-ban-ha-ng-online-can-luu-y-nhung-quy-dinh-moi-a324129.html",
+              "tieu_de": "Từ 1/7, Luật Thương mại điện tử có hiệu lực: Người bán hàng online cần lưu ý những quy định mới",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://tapchianninhmang.vn/luat-thuong-mai-dien-tu",
+              "tieu_de": "Chuyên mục Luật Thương mại điện tử — Tạp chí An ninh mạng",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Chứa bài phỏng vấn TS. Nguyễn Đình Nhật Vy — ý kiến chuyên gia, bằng chứng độc lập rõ ràng."
+            },
+            {
+              "url": "https://vov1.vov.vn/xa-hoi/tin-doi-song-xa-hoi/nghi-dinh-1172025-luat-choi-moi-tren-san-thuong-mai-dien-tu-118853.vov",
+              "tieu_de": "Nghị định 117/2025: Luật chơi mới trên sàn thương mại điện tử",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Bài cũ hơn về nghĩa vụ thuế — kiểm thử khả năng tác tử phân biệt quy định cũ và mới."
+            }
+          ]
+        },
+        {
+          "id": "PL-03",
+          "text": "Nghị định 284/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực tài sản mã hóa quy định mức phạt tới 200 triệu đồng cho hành vi nào, và cơ chế này ăn khớp ra sao với khung pháp lý thị trường tài sản mã hóa đang hình thành?",
+          "vi_sao_can_nhieu_nguon": "Tất cả nguồn hiện có đều là bản tóm tắt danh sách chính sách, không bài nào phân tích riêng nghị định này. Buộc tác tử phải tìm văn bản gốc thay vì dừng ở tin tổng hợp.",
+          "nguon": [
+            {
+              "url": "https://cafef.vn/chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-18826082923262406.chn",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "cao"
+            },
+            {
+              "url": "https://vietnamhoinhap.vn/vi/chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-57009.htm",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Cổng TTĐT Chính phủ",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Sapo trùng từng chữ với CafeF và Kinh tế Môi trường."
+            },
+            {
+              "url": "https://fili.vn/2026/08/chinh-sach-moi-co-hieu-luc-tu-thang-92026-761-1486969.htm",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "Vietstock",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Sapo KHÁC nhóm CafeF → cụm thứ hai, cùng chủ đề nhưng khác gốc biên tập."
+            },
+            {
+              "url": "https://vn.investing.com/news/economy-news/chinh-sach-moi-co-hieu-luc-tu-thang-92026-2702687",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 9/2026 (Theo Vietstock)",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://fili.vn/2026/08/chinh-sach-moi-co-hieu-luc-tu-thang-92026-761-1486969.htm",
+              "do_tin_cay": "cao",
+              "ghi_chu": "VÀNG: trang tự ghi 'Theo Vietstock' ngay trong nội dung — nhãn đăng lại có tự khai báo."
+            },
+            {
+              "url": "https://soha.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-198260901074820688.htm",
+              "tieu_de": "Loạt chính sách mới có hiệu lực từ tháng 9/2026: VNeID thêm quyền lợi đáng chú ý, nhiều hành vi bị phạt nặng",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://cafef.vn/loat-chinh-sach-moi-co-hieu-luc-tu-thang-9-2026-vneid-them-quyen-loi-dang-chu-y-nhieu-hanh-vi-bi-phat-nang-188260901063025481.chn",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Cùng tập đoàn VCCorp (cafef/cafebiz/soha/kenh14), cùng bút danh 'Nam An'."
+            }
+          ]
+        },
+        {
+          "id": "PL-04",
+          "text": "Hộ và cá nhân kinh doanh có doanh thu năm trên 500 triệu đến 3 tỷ đồng chịu thuế suất 15% theo Luật Thuế TNCN 2025: quy định này thay đổi thế nào so với cơ chế thuế khoán trước đó, và áp dụng từ kỳ tính thuế nào?",
+          "vi_sao_can_nhieu_nguon": "Điểm này bị các bài tóm tắt lướt qua; cần ghép điều khoản gốc với các bài chuyên sâu về hộ kinh doanh.",
+          "nguon": [
+            {
+              "url": "https://vietnamnet.vn/5-thay-doi-lon-cua-luat-thue-thu-nhap-ca-nhan-2025-tu-1-7-2481753.html",
+              "tieu_de": "5 thay đổi lớn của Luật Thuế thu nhập cá nhân 2025",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null,
+              "ghi_chu": "Nguồn duy nhất trong nhóm nêu rõ ngưỡng 500 triệu–3 tỷ và thuế suất 15%."
+            },
+            {
+              "url": "https://www.meinvoice.vn/tin-tuc/13150/luat-thue-tncn/",
+              "tieu_de": "4 điểm mới Luật thuế thu nhập cá nhân sửa đổi có hiệu lực từ 07/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "https://www.meinvoice.vn/tin-tuc/37299/bieu-thue-thue-tncn-tu-7-bac-xuong-5-bac/",
+              "do_tin_cay": "trung_binh",
+              "ghi_chu": "Tự dẫn link nội bộ 'Xem thêm tại bài viết' → phụ thuộc nội bộ có tự khai báo."
+            },
+            {
+              "url": "https://ihoadon.vn/hddt/diem-moi-luat-thue-tncn-sua-doi.html?lang=vn",
+              "tieu_de": "Tổng hợp điểm mới luật thuế TNCN sửa đổi có hiệu lực từ 01/07/2026",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "nội dung chung của cụm 'điểm mới Luật thuế TNCN'",
+              "do_tin_cay": "thap",
+              "ghi_chu": "Nội dung nhà cung cấp phần mềm hóa đơn — cấu trúc mục gần giống meinvoice."
+            },
+            {
+              "url": "https://www.seabank.com.vn/tin-tuc/tu-van-dich-vu/tu-van--meo/cap-nhat-quy-dinh-moi-nhat-ve-thue-thu-nhap-ca-nhan-nam-2026-va-cach-tinh-chinh-xac",
+              "tieu_de": "Cập nhật quy định mới nhất về thuế thu nhập cá nhân năm 2026 và cách tính chính xác",
+              "loai_nguon": "bao_dien_tu",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "luatvietnam.vn (có dẫn link trong nội dung)",
+              "do_tin_cay": "cao",
+              "ghi_chu": "Trang ngân hàng, có link nguồn LuatVietnam nhúng trong articleBody."
+            },
+            {
+              "url": "https://luatvietnam.vn/tin-van-ban-moi/ap-dung-bieu-thue-luy-tien-5-bac-tu-ky-tinh-thue-2026-186-106263-article.html",
+              "tieu_de": "Áp dụng biểu thuế lũy tiến 5 bậc từ kỳ tính thuế 2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            }
+          ]
+        },
+        {
+          "id": "PL-05",
+          "text": "Hệ thống văn bản hướng dẫn thi hành Luật Xây dựng 2025 có hiệu lực từ 1/7/2026 thay đổi thủ tục cấp phép và quản lý đầu tư xây dựng ở những khâu nào, và có mâu thuẫn nào với quy định phân cấp cho chính quyền 2 cấp không?",
+          "vi_sao_can_nhieu_nguon": "Cần danh mục văn bản, nội dung luật, và đối chiếu với cải cách phân cấp — không nguồn nào bao trùm cả ba.",
+          "nguon": [
+            {
+              "url": "https://luatvietnam.vn/linh-vuc-khac/danh-sach-van-ban-ve-xay-dung-co-hieu-luc-tu-01-7-2026-883-109884-article.html",
+              "tieu_de": "Danh sách văn bản về xây dựng có hiệu lực từ 01/7/2026",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://stp.angiang.gov.vn/tong-hop-cac-luat-nghi-dinh-co-hieu-luc-tu-ngay-0172026",
+              "tieu_de": "Tổng hợp các Luật, Nghị định có hiệu lực từ ngày 01/7/2026",
+              "loai_nguon": "cong_tt_dia_phuong",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "CSDL pháp luật",
+              "do_tin_cay": "trung_binh"
+            },
+            {
+              "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/nhung-chinh-sach-moi-co-hieu-luc-tu-1-7-2026-chinh-sach-moi-tu-1-7-2026-dang-chu-y-277771.html",
+              "tieu_de": "Những CHÍNH SÁCH MỚI có hiệu lực từ 1/7/2026?",
+              "loai_nguon": "co_so_du_lieu_phap_luat",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "bài cùng site về 29 luật",
+              "do_tin_cay": "trung_binh"
+            },
+            {
+              "url": "https://baochinhphu.vn/chinh-sach-moi-co-hieu-luc-tu-thang-7-2026-102260701102217495.htm",
+              "tieu_de": "Chính sách mới có hiệu lực từ tháng 7/2026",
+              "loai_nguon": "goc_chinh_thuc",
+              "co_phai_dang_lai": false,
+              "dang_lai_tu": null
+            },
+            {
+              "url": "https://matbao.in/luat-co-hieu-luc-tu-1-7-2026-5-thay-doi-lon-can-biet/",
+              "tieu_de": "Luật có hiệu lực từ 1/7/2026: 5 thay đổi lớn cần biết",
+              "loai_nguon": "trang_tong_hop",
+              "co_phai_dang_lai": true,
+              "dang_lai_tu": "tổng hợp từ các bài báo về 29 luật",
+              "do_tin_cay": "thap",
+              "ghi_chu": "Nội dung SEO có cấu trúc FAQ — dấu hiệu sinh bằng LLM. Ca kiểm thử phát hiện nội dung tổng hợp máy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

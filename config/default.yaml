@@ -1,0 +1,327 @@
+# Cấu hình mặc định cho pipeline tác tử nghiên cứu sâu tiếng Việt.
+# Biến môi trường VIRA_* (xem .env.example) ghi đè giá trị ở đây.
+
+llm:
+  # Model dùng cho lập kế hoạch, suy luận, viết báo cáo.
+  report:
+    provider: anthropic        # anthropic | openai | gemini | qwen | local
+    model: claude-sonnet-5
+    temperature: 0.2           # không có tác dụng với anthropic (SDK 1.x bỏ tham số này)
+    # Trần token sinh ra mỗi lượt (suy nghĩ + chữ cộng chung). Chỉ tính tiền
+    # phần thực sinh ra, nên trần cao không làm tăng chi phí lượt bình thường.
+    # Client luôn gọi bằng streaming: SDK từ chối gọi thường khi trần > ~21k.
+    max_tokens: 32000
+    # Tắt suy nghĩ thích ứng: lần chạy 17/10/2026 mô hình suy nghĩ hết trần
+    # 8192 ở bước viết báo cáo và trả về 0 ký tự. Muốn bật lại: adaptive, kèm
+    # effort: low | medium | high.
+    thinking: disabled
+    # Chỉ dùng khi bước 3 cũng chạy bằng Claude (extraction_chon trống hoặc "claude").
+    prompt_boc_tach: chat2
+    so_khop_trich_dan: noi_long
+  # --- Chọn mô hình viết báo cáo (07/11/2026) -------------------------------
+  # claude     → dùng khối report ở trên (Anthropic), như trước giờ.
+  # qwen_plus  → Qwen3.7-Plus qua Alibaba Cloud Model Studio (~$0,12–0,15/lần chạy).
+  # qwen_max   → Qwen3.8-Max, mạnh nhất trong gói (~$0,5/lần chạy theo giá token).
+  # qwen_flash → Qwen3.8-Flash (~$0,05/lần chạy; 40% off ban đêm), chất lượng cần thử.
+  #   (08/11/2026: gói Model Studio của người dùng KHÔNG có qwen3.7-flash.)
+  # Đổi bằng dòng dưới, hoặc đặt VIRA_REPORT_LLM=qwen_plus trong .env.
+  # Mọi cấu hình trong CÙNG một thí nghiệm (TN2/TN4) phải dùng cùng một hồ sơ.
+  report_chon: claude
+  # Mô hình RIÊNG cho bước 3 (bóc tách), theo tên hồ sơ ở dưới hoặc "claude".
+  # Để trống = dùng chung mô hình viết. Prompt/so khớp của bước 3 lấy theo hồ
+  # sơ này. Đổi nhanh: $env:VIRA_EXTRACTION_LLM="qwen_max".
+  # CHỐT 08/11/2026 cho thực nghiệm: Claude viết (bước 1, 2, 6), Qwen Max bóc
+  # tách (bước 3) với prompt chat2/noi_long. Bỏ trống dòng dưới = toàn Claude.
+  extraction_chon: qwen_max
+  report_profiles:
+    qwen_plus:
+      provider: qwen
+      # Nên thay bằng ID có ngày (xem console Model Studio) để cố định phiên
+      # bản suốt thực nghiệm (§6.7.1). Tên chung có thể trỏ sang bản mới.
+      model: qwen3.7-plus
+      temperature: 0.2
+      max_tokens: 8192
+      thinking: disabled         # gửi enable_thinking=false
+      prompt_boc_tach: chat2       # biến thể cho Qwen (pipeline/prompt_boc_tach.py)
+      so_khop_trich_dan: noi_long
+    qwen_flash:
+      provider: qwen
+      model: qwen3.8-flash
+      temperature: 0.2
+      max_tokens: 8192
+      thinking: disabled
+      prompt_boc_tach: chat2       # biến thể cho Qwen (pipeline/prompt_boc_tach.py)
+      so_khop_trich_dan: noi_long
+    qwen_max:
+      provider: qwen
+      # Mạnh nhất trong gói Token Plan (08/11/2026); giá token ~$2/$6, giảm 40%
+      # ban đêm. Dùng để xem khoảng cách Qwen–Claude là do cỡ mô hình hay không.
+      model: qwen3.8-max
+      temperature: 0.2
+      max_tokens: 16384
+      thinking: disabled
+      prompt_boc_tach: chat2
+      so_khop_trich_dan: noi_long
+  # Model chấm điểm tách riêng khỏi model tạo báo cáo để hạn chế thiên vị (mục 5.5).
+  # Dùng hãng KHÁC (Gemini) để mô hình không tự chấm bài của chính nó. Khoá:
+  # GEMINI_API_KEY trong .env (tạo ở Google AI Studio, có gói miễn phí). Id mô
+  # hình lấy theo tài liệu OpenAI-compatibility của Gemini API (10/2026); phải
+  # giữ cố định suốt thử nghiệm (mục 5.5).
+  scoring:
+    provider: gemini
+    model: gemini-3.8-flash
+    temperature: 0.0
+  # Model nhỏ chạy cục bộ cho tác vụ đơn giản: đọc/tóm tắt tài liệu (mục 5.5).
+  local_reader:
+    provider: local
+    model: qwen2.5-7b-instruct
+    endpoint: http://localhost:8000/v1
+
+search:
+  provider: tavily
+  max_results_per_query: 8
+  # Đầu nối trình duyệt dự phòng cho nguồn báo/cổng thông tin trong nước
+  # chưa được công cụ tìm kiếm lập chỉ mục đầy đủ (Bảng 1: "Động cơ tìm kiếm").
+  browser_fallback_enabled: true
+  # Nguồn tiếng Việt mà API tìm kiếm trả về bị mất chữ â/Â ("Liên minh chu u")
+  # thì tải lại trực tiếp trước khi bóc tách (search/sua_mat_ky_tu.py).
+  tai_lai_khi_mat_ky_tu: true
+  max_tai_lai_moi_vong: 15
+  # Nguồn vẫn mất â sau khi tải lại: khôi phục trên văn bản (14/11/2026; false = cũ).
+  khoi_phuc_mat_ky_tu: true
+  # Domain ưu tiên tìm kiếm giới hạn (Tavily include_domains) khi tìm không
+  # giới hạn domain cho kết quả thưa. TODO: điền báo/cổng thông tin trong
+  # nước ưu tiên theo lĩnh vực thực nghiệm (mục 5.1 proposal: kinh tế-chính
+  # sách, thời sự-xã hội, pháp luật) — vd: "xaydungchinhsach.chinhphu.vn".
+  # Nguồn mạng xã hội (facebook, youtube, linkedin, tiktok, x...) — 10/11/2026:
+  # KHÔNG phải nguồn uy tín. loai_bo = không đọc/không trích dẫn;
+  # danh_dau = đọc nhưng gắn nhãn không uy tín và không tính vào EEC;
+  # giu_nguyen = như trước (để so sánh). Đổi nhanh: $env:VIRA_NGUON_MXH.
+  nguon_mxh: loai_bo
+  # mien_mang_xa_hoi: [facebook.com, youtube.com, ...]   # bỏ trống = danh sách mặc định
+  direct_access_domains: []
+  # URL cụ thể luôn fetch trực tiếp qua browser fallback mỗi lần chạy, bất kể
+  # search API có trả về hay không (vd: cổng tra cứu văn bản pháp luật).
+  known_direct_urls: []
+  # Đầu nối nguồn học thuật. Mục 1 proposal lấy chính việc "tài liệu khoa học
+  # Trang agent TỰ tải (browser fallback): tuân thủ robots.txt theo RFC 9309
+  # và giãn nhịp theo từng máy chủ (lấy Crawl-delay nếu lớn hơn). Đề cương §6.7.3.
+  ton_trong_robots: true
+  gian_cach_truy_cap_giay: 1.0
+  # mới phần lớn bằng tiếng Anh" (Amano và cộng sự, 2023) làm động lực, nhưng
+  # tìm kiếm web tổng quát gần như không trả về paper — nên đây là nguồn bổ
+  # sung, không thay thế (Bảng 1, trục "Động cơ tìm kiếm": đầu nối cho nguồn
+  # đặc thù).
+  scholarly:
+    enabled: true
+    provider: openalex
+    max_results_per_query: 5
+    # Điền email để dùng "polite pool" của OpenAlex khi KHÔNG có khoá API.
+    # Khoá API (nếu có) đọc từ biến môi trường OPENALEX_API_KEY — không đặt
+    # vào đây vì file này được commit.
+    mailto: ""
+    only_open_access: false
+    fetch_fulltext: true
+    max_fulltext_fetches: 3
+
+workflow_limits:
+  # Luồng công việc "động nhưng có kiểm soát" (Bảng 1). max_steps đếm MỌI lệnh
+  # gọi tốn chi phí (mỗi truy vấn tìm kiếm + mỗi tài liệu đưa qua LLM bóc
+  # tách) — vượt trần thì pipeline dừng thu thập thêm và đi tiếp với những gì
+  # đã có, thay vì crash hoặc chạy tốn phí không kiểm soát.
+  max_steps: 45          # trần LỆNH GỌI TÌM KIẾM (Tavily/OpenAlex/PDF). 25 cũ chỉ đủ ~2 vòng (vòng 1 tiêu 15–17); 45 đủ 3 vòng
+  min_queries: 4          # sàn dưới số truy vấn tìm kiếm bắt buộc thực hiện
+  # Vòng nghiên cứu: tìm kiếm → bóc tách → đo khoảng trống → tìm tiếp nếu còn
+  # nhánh thiếu nguồn. 1 = luồng tĩnh (chỉ một lượt tìm theo kế hoạch gốc),
+  # dùng cho chạy đối chứng. Truy vấn vòng sau do model viết lại từ khoảng
+  # trống; prompt và phản hồi nằm trong runs/<run_id>.llm.jsonl nên vẫn tra
+  # lại được lý do một truy vấn được phát ra.
+  max_search_rounds: 3
+  min_sources_per_sub_query: 2   # chỉ dùng khi tieu_chi_dung: so_nguon
+  # eec: nhánh thiếu khi có nhận định trọng yếu với EEC < eec_muc_tieu (đề cương §5.6).
+  # so_nguon: đếm nguồn phân biệt — đối chứng TN4; bị lừa bởi bài đăng lại.
+  # co_dinh: baseline TN4 — chạy đủ max_search_rounds vòng, viết lại cho mọi nhánh.
+  # lien_quan: baseline TN4 — dừng khi nguồn mới của vòng có độ liên quan < nguong_dung_lien_quan.
+  tieu_chi_dung: eec_bao_hoa     # eec_bao_hoa | eec | so_nguon | co_dinh | lien_quan
+  nguong_bao_hoa: 0.05           # eec_bao_hoa: dừng khi độ phủ EEC tăng < mức này (CHƯA hiệu chuẩn)
+  ghi_du_vong: true              # snapshot ghi: chạy đủ vòng, chỉ GHI vòng tiêu chí lẽ ra dừng
+  nguong_dung_lien_quan: 0.5     # CHƯA hiệu chuẩn; chọn trên tập dev
+  eec_muc_tieu: 3.0              # = report.eec_warning_threshold
+  so_nhan_dinh_trong_yeu_moi_nhanh: 3
+  # Hạn mức ĐỌC mỗi vòng, tách khỏi max_steps (max_steps nay chỉ chặn lệnh gọi
+  # tìm kiếm). Ứng viên nhiều hơn hạn mức thì chọn theo độ liên quan với câu hỏi;
+  # phần dư để dành cho vòng sau. Mỗi lượt đọc ≈ 6–7k token vào mô hình báo cáo.
+  max_nguon_doc_moi_vong: 15
+  nguong_lien_quan_toi_thieu: null   # chưa hiệu chuẩn — để tắt
+
+preprocessing:
+  word_segmenter: underthesea   # underthesea | vncorenlp
+  normalize_diacritics: true
+  loc_phan_thua: true   # bỏ dòng menu/liên kết trước khi cắt cửa sổ bước 3 (15/11/2026; false = cũ)
+
+embedding:
+  model: BAAI/bge-m3
+  device: cpu               # cuda | cpu — hệ thống thử nghiệm trên GPU 24-48GB (mục 5.5)
+
+evidence_merging:
+  # 15/11/2026 KHOÁ: hiệu chỉnh trên tn2_dev không cho bộ tham số nào hơn 'mọi cặp phụ thuộc' (MCC test B5 −0,03, nhãn mù) → giữ ngưỡng hiện tại, không đổi theo tín hiệu rỗng.
+  # Hai ngưỡng riêng biệt cho so sánh cùng ngôn ngữ và xuyên ngôn ngữ (Bảng 1: "Gộp bằng chứng").
+  same_language_similarity_threshold: 0.90   # TODO: chưa hiệu chỉnh bằng dữ liệu thật (cần cặp trùng lặp cùng ngôn ngữ có nhãn)
+  # Hiệu chỉnh bằng BGE-M3 thật trên 40 cặp PhoMT (script/verify_calibration.py,
+  # 2026-09-06): cặp dịch thật có similarity TB 0.8431 (0.7454-0.9222), cặp
+  # ghép ngẫu nhiên có similarity TB 0.4440 (0.2868-0.6354) — hai phân phối
+  # tách biệt hoàn toàn ở khoảng (0.6354, 0.7454). Giá trị mặc định cũ (0.85)
+  # nằm TRÊN cả khoảng dương thấp, làm bỏ sót 23/40 (57.5%) cặp dịch thật.
+  # 0.70 nằm giữa khoảng an toàn, có biên độ về cả hai phía. Đây là hiệu
+  # chỉnh sơ bộ trên mẫu nhỏ (n=40) — nên hiệu chỉnh lại trên tập PhoMT/MTet
+  # đầy đủ hơn trước khi dùng số liệu chính thức cho luận văn (mục 5.4).
+  cross_lingual_similarity_threshold: 0.70
+  enable_signals:
+    near_duplicate_same_language: true
+    republish_or_syndication: true
+    citation_or_quote: true
+    cross_lingual_equivalence: true
+    # Tín hiệu thứ sáu (bổ sung 2026-09-16, cùng đợt với đầu nối học thuật):
+    # một công bố trích dẫn công bố kia theo danh mục tài liệu tham khảo do
+    # nhà xuất bản khai báo (OpenAlex referenced_works). Đây là tín hiệu DUY
+    # NHẤT có ground truth — năm tín hiệu còn lại đều suy đoán từ câu chữ
+    # hoặc độ tương đồng nhúng. Giữ riêng khỏi citation_or_quote để thí
+    # nghiệm cắt bỏ (mục 5.4) đo được precision từng cái, đúng số liệu
+    # PLAN.md §8 mục 5 đang thiếu.
+    citation_metadata: true
+    # Tín hiệu thứ năm (bổ sung 2026-09-16): hai bài cùng dẫn lại một tài
+    # liệu gốc không nằm trong tập bằng chứng. Bốn tín hiệu trên đều đo mức
+    # giống nhau về văn bản nên không bắt được dạng này — xem
+    # evidence/origin_cues.py.
+    common_source: true
+  # Không đặt 1.0 có chủ đích — xem lý giải trong config.py.
+  common_source_weight: 0.90
+  common_source_context_window: 400
+
+evidence_metrics:
+  # Công thức EEC/IR — xem PLAN.md mục 4 và evidence/metrics.py.
+  #   cluster_design_effect  — design effect áp riêng từng cụm rồi cộng lại
+  #                            (MẶC ĐỊNH, dùng cho kết quả chính)
+  #   global_design_effect   — dạng cũ, w̄ lấy trên toàn bộ cặp; chỉ đúng khi
+  #                            các cụm cùng kích thước, giữ lại để so sánh
+  #                            trong thí nghiệm cắt bỏ (mục 5.4)
+  formula: cluster_design_effect
+  # Ngưỡng cạnh θ để tách cụm. Chưa hiệu chuẩn: chọn trên cặp có nhãn (TN2).
+  edge_threshold: 0.5
+
+conflict_detection:
+  # Hai nguồn nói ngược nhau là thứ EEC/IR không đo được: chỉ số độc lập chỉ
+  # phạt phần TRÙNG nhau, nên ba nguồn độc lập bất đồng vẫn cho EEC cao.
+  enabled: true
+  # Trần số cặp gửi đi phân xử mỗi lần chạy (chi phí token có trần cứng).
+  # 10/11/2026: chọn cặp theo độ giống nội dung (cosine BGE-M3) + tín hiệu mốc
+  # thời gian; 60 cặp chia 3 lượt × 20 → 3 lượt gọi Gemini mỗi lần chạy.
+  # Cách cũ: cach_chon: goc, max_pairs: 20 (1 lượt; bỏ sót KT-04/KT-05).
+  cach_chon: ngu_nghia
+  max_pairs: 60
+  so_cap_moi_luot: 20
+  cos_toi_thieu: 0.45          # chọn offline trên 6 câu có mâu thuẫn đã biết, CHƯA hiệu chuẩn trên nhãn
+  toi_da_moi_bang_chung: 6
+  # 10/11/2026 (đánh giá ghi50: ~1/3 cặp là thông tin đã cập nhật, có cặp chỉ
+  # lệch do làm tròn, KT-03 18 cặp/11 chủ đề). Cách cũ: prompt_phan_xu: goc,
+  # loc_lam_tron: false, gop_trung: false.
+  prompt_phan_xu: co_ngay
+  loc_lam_tron: true
+  gop_trung: true
+  # 11/11/2026 — lượt kiểm "cùng đối tượng/đại lượng/thời kỳ chưa?" trên các cặp
+  # bị gọi là mâu thuẫn (ghi50: ~1/2 là khác phạm vi). false = như cũ.
+  # 15/11/2026 TẮT: nhãn mù phat_lai50 — cặp bị loại 45,5% có ích, cặp giữ 46,3% → không phân biệt được (true = như 11/11).
+  kiem_pham_vi: false
+  kiem_pham_vi_llm: report        # report (Claude) | extraction (Qwen) | scoring (Gemini)
+  gop_chu_de: true                # in các cặp cùng chủ đề thành một mục (không gọi mô hình)
+  gop_chu_de_chung_trich_dan: true   # gộp thêm cặp cùng loại có chung một trích dẫn (13/11/2026)
+
+claim_deduplication:
+  # Ngưỡng gộp các Claim diễn đạt cùng một nhận định bằng câu chữ khác nhau
+  # (bước 3, dùng embedding — KHÔNG còn so khớp chuỗi y hệt như bản đầu).
+  similarity_threshold: 0.85
+
+report:
+  languages: [vi, en]
+  include_citations: true
+  include_source_links: true
+
+  # Cách soạn báo cáo:
+  #   single_pass  — một lượt gọi mô hình sinh cả báo cáo (đường cũ, rẻ nhất).
+  #   per_section  — mỗi nhánh kế hoạch một mục, mô hình chỉ nhìn thấy bằng
+  #                  chứng của nhánh đó, mọi câu phải mang id bằng chứng, sau
+  #                  đó một lượt kiểm cơ học (id có thật, câu có trích dẫn,
+  #                  số trong câu có trong trích dẫn). Tốn N+1 lượt gọi.
+  # Giữ cả hai để chạy được thí nghiệm cắt bỏ trên cùng một bundle bằng chứng.
+  # Đổi sang per_section ngày 17/10/2026: single_pass với 127 nhận định viết
+  # tới trần 32000 token và bị cắt (một đoạn 3–5 câu × 2 thứ tiếng mỗi nhận
+  # định). Mỗi mục hỏng riêng thì chỉ mục đó vào "chưa trả lời được".
+  synthesis_mode: per_section
+  # Tối đa số nhận định mỗi mục (per_section), ưu tiên nhận định nhiều nguồn
+  # độc lập nhất. Phần còn lại vẫn có trong runs/<id>.json. null = không giới hạn.
+  max_nhan_dinh_moi_muc: 6
+  # 10/11/2026 — đánh giá ghi50 (82 câu lệch số: 47 lấy từ tiêu đề nguồn, phần
+  # lớn còn lại từ phần chữ nhận định). false/false = hành vi cũ.
+  so_tieu_de_la_co_nhe: true      # số có trong tiêu đề nguồn được trích = cờ nhẹ
+  an_nhan_dinh_co_so_la: true     # giấu chữ nhận định có số không có trong trích dẫn
+  tieu_de_muc: dien_dat_lai       # truy_van = nguyên văn truy vấn (cũ) | dien_dat_lai = tiêu đề tiếng Việt
+  cau_do_tin_cay: ro_rang         # cu = dòng độ tin cậy cũ | ro_rang = ghi số nguồn câu trích + bỏ câu chữ tự mâu thuẫn (13/11/2026)
+  tach_muc_cap_nhat: false   # 15/11/2026: gộp 'thông tin đã cập nhật' vào mục không thống nhất (nhãn mù: 1/44 đúng là cập nhật); true = mục riêng
+  bat_dong_trich_hai_ben: day_du  # tat = cũ | hau_kiem = thêm id bên kia sau khi viết | day_du = hau_kiem + prompt in id cả hai bên (14/11/2026)
+
+  # Ngưỡng EEC để đánh dấu ⚠ "chưa đủ xác nhận".
+  # 2.0 là QUY ƯỚC ("cần ít nhất hai nguồn độc lập"), CHƯA có căn cứ thực
+  # nghiệm — quét ngưỡng trên tập đã gán nhãn rồi ghi lại con số đã chọn.
+  eec_warning_threshold: 3.0   # k của đề cương; = workflow_limits.eec_muc_tieu
+  glossary_path: ../data/glossary/vi_en_academic_terms.json
+  glossary_linh_vuc: thuat_ngu_linh_vuc_v2.json   # v1: thuat_ngu_linh_vuc.json (14/11/2026)
+  glossary_khop: v2                             # cu = khớp cũ | v2 = cụm dài nhất + Điều/Điểm/Khoản có số hiệu
+
+  # Phân nhóm nguồn để hiển thị dưới mỗi trích dẫn ("nguồn chính thức",
+  # "báo chí"...). CHỈ đổi chữ hiển thị.
+  #
+  # Cố ý tách khỏi search.direct_access_domains: danh sách kia quyết định đi
+  # lấy nguồn nào nên ảnh hưởng thẳng lên IR đo được; danh sách này thì không.
+  # Domain không nằm trong nhóm nào sẽ hiện "chưa phân loại" — không đoán.
+  # Khớp theo hậu tố ở ranh giới nhãn: chinhphu.vn khớp
+  # xaydungchinhsach.chinhphu.vn nhưng không khớp khongphaichinhphu.vn.
+  #
+  # TODO: người làm luận văn tự duyệt danh sách này — nó là phán xử về nguồn,
+  # không phải cấu hình kỹ thuật.
+  domain_categories:
+    chinh_thuc:
+      nhan: "nguồn chính thức"
+      domains: [gov.vn, chinhphu.vn, quochoi.vn, dcs.vn, dangcongsan.vn, gov, europa.eu, lamdong.edu.vn, en.baochinhphu.vn, baocaovien.vn, phongkhongkhongquan.vn, mn3binhthanh.hcm.edu.vn, aesia.digital.gob.es, hcmcpv.org.vn, olderpeople.wales]
+    to_chuc_quoc_te:
+      nhan: "tổ chức quốc tế"
+      domains: [fatf-gafi.org, worldbank.org, fidh.org, undp.org, unesco.org, oecd.org, cgap.org, faolex.fao.org]
+    bao_chi:
+      nhan: "báo chí"
+      domains: [vnexpress.net, tuoitre.vn, vneconomy.vn, qdnd.vn, baodautu.vn, vietnamnet.vn, vietnamplus.vn, vtv.vn, nhandan.vn, laodong.vn, vov2.vov.vn, chinhsachcuocsong.vnanet.vn, cafef.vn, baochinhphu.vn, 24h.com.vn, giaoduc.net.vn, thuonghieucongluan.com.vn, dantri.com.vn, sggp.org.vn, diendandoanhnghiep.vn, baomoi.com, thoibaonganhang.vn, nguoidothi.net.vn, tinnhanhchungkhoan.vn, vov.vn, theinvestor.vn, giaoducthudo.giaoducthoidai.vn, congthuong.vn, happyvietnam.vnanet.vn, vietnamfinance.vn, nguoihanoi.vn, baoxaydung.vn, daibieunhandan.vn, bloomberg.com, 1thegioi.vn, bbc.com, phapluatplus.baophapluat.vn, vietnamnews.vn, vietnam.vnanet.vn, reuters.com, newsweek.com, techpolicy.press, baophapluat.vn, nvsk.vnanet.vn, cryptoslate.com, asianews.network, ecn.net.vn, thuongtruong.com.vn, cand.com.vn, baobinhduong.vn, phapluatdoanhnghiep.vn, baovephapluat.vn, congdankhuyenhoc.vn, baodongthap.vn, thanhnien.vn, mekongasean.vn, npr.org, songtre.com.vn, znews.vn, baovanhoa.vn]
+    tap_chi_nganh:
+      nhan: "tạp chí chuyên ngành"
+      domains: [vietnamlawmagazine.vn, lsvn.vn, tapchitoaan.vn, thitruongtaichinhtiente.vn, tapchicongthuong.vn, tapchikinhtetaichinh.vn, tiasang.com.vn, thiennhienmoitruong.vn, tapchigiaoduc.edu.vn, tudonghoangaynay.vn]
+    csdl_phap_luat:
+      nhan: "CSDL văn bản pháp luật"
+      domains: [luatvietnam.vn, thuvienphapluat.vn, vi.wikisource.org, hethongphapluat.com, caselaw.vn]
+    hoc_thuat:
+      nhan: "học thuật"
+      domains: [arxiv.org, doi.org, vanbanmoi.neu.edu.vn, apag.edu.vn, dhcsnd.edu.vn, hvcsnd.edu.vn, haui.edu.vn, vjst.vn, hvnh.edu.vn, aei.org, tuyensinh.uel.edu.vn, aalhe.scholasticahq.com, ipss.vn, vioit.org.vn, link.springer.com, acbspjournal.org, uel.edu.vn, vmlu.ai, law.stanford.edu]
+    tu_van:
+      nhan: "công ty luật / tư vấn"
+      domains: [vietanlaw.com, vietnam-briefing.com, blogs.duanemorris.com, gvlawyers.com.vn, ey.com, bakermckenzie.com, tilleke.com, luatthanhdo.com.vn, unicustomsconsulting.com, allenandgledhill.com, praxikon.com, roedl.com, china-briefing.com, lntpartners.com, letranlaw.com, ascentium.com, trungtamwto.vn, mekongeconomics.com, legalink.net, luatvietan.vn, tradewithviet.com, nklawyers.vn, assets.kpmg.com, alitium.com, yplawfirm.vn, luatsucong.vn, gdprlocal.com, jonesday.com, acac.vn, wfw.com, legal.pwc.de, financialcrime.lu, vde.com, insideglobaltech.com, iptechblog.com, potomaclaw.com, legal500.com, luatnguyengiap.com.vn, unilaw.vn, kpmg.com, dentonsluatviet.com, pwc.com, find-law.asia, luattreviet.vn, luattinminh.vn, ivlf-lawyer.com, dblegal.vn, addcomply.com, knowledge.dlapiper.com, reedsmith.com, harveys.hu, paulweiss.com, blueshell.pl, mckennaconsultants.com, fisherphillips.com, dpo.vn, vilaf.com.vn, ps-engage.com, lexology.com]
+    doanh_nghiep:
+      nhan: "doanh nghiệp / blog"
+      domains: [artificialintelligenceact.eu, labs.cloudsecurityalliance.org, tailieu.vn, euaiact.com, topi.vn, hoatieu.vn, ketoananpha.vn, als-int.com, sota.media, institutepm.com, nghiep-vu-viet-nam.gitbook.io, easyinvoice.vn, fastca.vn, scribd.com, vnen.vn, ai-hay.vn, euai.app, note.edu.vn, orbiqhq.com, github.com, meinvoice.vn, machgiaphat.com, cake.vn, wikilegal.vn, seabank.com.vn, airliftusa.com, vpbank.com.vn, cookieyes.com, ptrackly.dev, xpert.edu.vn, vng.com.vn, blog.datacore.vn, static1.vietstock.vn, ebh.vn, uniconsent.com, trail-ml.com, vcreatives.agency, learn-prompting.fr, makeinfluence.com, nrl.ai, aiforvietnam.org, tungatc.vn, baohiemxahoidientu.edu.vn, vietnamstech.com, guland.vn, transcend.io, centralsquare.com, finhay.com.vn, adaptivesecurity.com, digitalapplied.com, vietnamteachingjobs.com, einvoice.vn, en.wikipedia.org, deathpenaltyinfo.org, genocidewatch.com, luatphaply.com, advocacyincubator.org, airia.com, docs.modulos.ai, snowflake.com, emergentmind.com, ctsemiconductor.com]
+
+model_pinning:
+  # Cố định phiên bản model trong suốt quá trình thử nghiệm để tái lập kết quả (mục 5.5).
+  pinned: true
+
+snapshot:
+  # Đóng băng tầng nguồn (đề cương §6.7.2). Thực nghiệm chính: chạy một lần
+  # mỗi truy vấn ở "ghi", rồi mọi cấu hình/lần lặp chạy ở "phat_lai" trên cùng
+  # thư mục — không gọi mạng, không cần khoá API tìm kiếm. Đổi nhanh bằng biến
+  # môi trường VIRA_SNAPSHOT_CHE_DO / VIRA_SNAPSHOT_THU_MUC.
+  che_do: tat          # tat | ghi | phat_lai
+  thu_muc: data/snapshots/mac_dinh

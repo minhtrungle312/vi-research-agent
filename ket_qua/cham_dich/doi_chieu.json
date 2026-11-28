@@ -1,0 +1,47 @@
+{
+ "so_muc": 65,
+ "theo_nguon_mau": {
+  "lech_so_da_biet": {
+   "n": 5,
+   "dung_nghia_nguoi": 2.8,
+   "dung_nghia_mo_hinh": 3.0
+  },
+  "ngau_nhien": {
+   "n": 60,
+   "dung_nghia_nguoi": 4.516666666666667,
+   "dung_nghia_mo_hinh": 4.833333333333333
+  }
+ },
+ "dung_nghia": {
+  "spearman": 0.6803648334582413,
+  "spearman_ktc": [
+   0.48262518963298134,
+   0.8200527111634842
+  ],
+  "kappa_bac_hai": 0.6472868217054264,
+  "trung_khop": 0.7076923076923077,
+  "lech_toi_da_1": 0.9538461538461539,
+  "tb_nguoi": 4.384615384615385,
+  "tb_mo_hinh": 4.6923076923076925,
+  "mo_hinh_tru_nguoi": 0.3076923076923077
+ },
+ "tu_nhien": {
+  "spearman": 0.33045423283716613,
+  "spearman_ktc": [
+   0.11001174704771124,
+   0.5299977944349249
+  ],
+  "kappa_bac_hai": 0.17485029940119778,
+  "trung_khop": 0.36923076923076925,
+  "lech_toi_da_1": 0.9384615384615385,
+  "tb_nguoi": 4.107692307692307,
+  "tb_mo_hinh": 4.769230769230769,
+  "mo_hinh_tru_nguoi": 0.6615384615384615
+ },
+ "phat_hien_loi_dang_ke": {
+  "nguoi_co_loi": 12,
+  "mo_hinh_co_loi": 6,
+  "ca_hai": 6
+ },
+ "loi_trung": 0.7538461538461538
+}

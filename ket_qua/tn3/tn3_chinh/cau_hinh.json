@@ -1,0 +1,21 @@
+{
+ "mau": "data/eval/tn3_mau_vifactcheck.json",
+ "gioi_han": 20,
+ "so_ket_qua": 10,
+ "mien_chan": [
+  "aclanthology.org",
+  "arxiv.org",
+  "github.com",
+  "huggingface.co",
+  "kaggle.com",
+  "paperswithcode.com"
+ ],
+ "che_do_chan": "bai_goc",
+ "phien_ban_prompt": "v2",
+ "mo_hinh": {
+  "provider": "qwen",
+  "model": "qwen3.8-max"
+ },
+ "embedding": "BAAI/bge-m3",
+ "bat_dau": "2026-11-14T00:58:37.499413+00:00"
+}

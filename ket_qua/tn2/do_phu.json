@@ -1,0 +1,73 @@
+{
+ "dot": "phat_lai50",
+ "so_cap": 180,
+ "so_phu_thuoc": 154,
+ "bat": 109,
+ "dung": 94,
+ "do_phu": 0.6103896103896104,
+ "do_phu_ktc": [
+  0.532,
+  0.684
+ ],
+ "chinh_xac": 0.8623853211009175,
+ "chinh_xac_ktc": [
+  0.785,
+  0.915
+ ],
+ "theo_muc": {
+  "D2": [
+   40,
+   67
+  ],
+  "D3": [
+   31,
+   57
+  ],
+  "D4": [
+   23,
+   30
+  ]
+ },
+ "theo_nhom": {
+  "cung_chu_de": [
+   0,
+   12
+  ],
+  "cung_nhan_dinh": [
+   94,
+   142
+  ]
+ },
+ "theo_ngon_ngu": {
+  "cùng ngôn ngữ": [
+   37,
+   65
+  ],
+  "xuyên ngữ": [
+   57,
+   89
+  ]
+ },
+ "theo_tin_hieu": {
+  "citation_or_quote": [
+   2,
+   2
+  ],
+  "common_source": [
+   31,
+   33
+  ],
+  "cross_lingual_equivalence": [
+   54,
+   65
+  ],
+  "near_duplicate_same_language": [
+   24,
+   27
+  ],
+  "republish_or_syndication": [
+   1,
+   1
+  ]
+ }
+}

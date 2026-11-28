@@ -1,0 +1,205 @@
+{
+ "mo_ta": "Tập GIỮ RIÊNG 25 câu (5 lĩnh vực × 5), soạn 11/11/2026, KHÔNG dùng để phát triển/chỉnh agent. Chỉ chạy MỘT lần sau khi đã chốt cấu hình (θ hiệu chỉnh xong). Không đọc báo cáo/không sửa code dựa trên kết quả. kiem_tien_de ghi nguồn đã đối chiếu tiền đề lúc soạn (qua tìm kiếm web, chưa đọc văn bản gốc); nhap_chua_kiem=true = tiền đề chưa kiểm, người dùng duyệt/sửa trước khi chạy. Chủ đề cố ý không trùng bộ 50 câu.",
+ "linh_vuc": [
+  {
+   "ten": "Kinh tế và chính sách",
+   "cau_hoi": [
+    {
+     "id": "KT-T01",
+     "text": "Luật Phát triển đô thị số 18/2026/QH16 (hiệu lực 1/10/2026) tháo gỡ những điểm nghẽn quy hoạch nào, và các cơ chế huy động nguồn lực phát triển đô thị mới khác gì so với quy định trước đó?",
+     "vi_sao_can_nhieu_nguon": "Cần văn bản luật, giải thích của cơ quan soạn thảo và bình luận của chuyên gia/doanh nghiệp bất động sản.",
+     "kiem_tien_de": "Số hiệu và ngày hiệu lực khớp baolaocai.vn, kinhdoanhnet.vn (riêng khoản 4 Điều 7 từ 1/9/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "KT-T02",
+     "text": "Nghị định 342/2026/NĐ-CP thay thế Nghị định 09/2018/NĐ-CP thay đổi những gì về hoạt động mua bán hàng hóa của doanh nghiệp có vốn đầu tư nước ngoài, đặc biệt với các nền tảng thương mại điện tử?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + so sánh với NĐ 09/2018 từ công ty luật + phản hồi của khối FDI.",
+     "kiem_tien_de": "Khớp vietnamplus.vn, tinnhanhchungkhoan.vn: hiệu lực 18/10/2026, 9 nhóm hoạt động thuộc diện cấp phép.",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "KT-T03",
+     "text": "Nghị định 365/2026/NĐ-CP về kinh doanh xuất, nhập khẩu gạo đặt ra điều kiện và cơ chế đánh giá tín nhiệm thương nhân như thế nào, và doanh nghiệp xuất khẩu gạo phản ứng ra sao?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc, giải thích của Bộ Công Thương, ý kiến hiệp hội lương thực và báo chí ngành.",
+     "kiem_tien_de": "Khớp tinnhanhchungkhoan.vn, baodautu.vn (ban hành 23/9/2026, điều kiện áp dụng từ 1/10/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "KT-T04",
+     "text": "Nghị định 357/2026/NĐ-CP tập trung nguồn thu từ cổ phần hóa, thoái vốn nhà nước vào Quỹ Hỗ trợ sắp xếp doanh nghiệp: nguồn thu này được ưu tiên dùng vào đâu và quy mô dự kiến là bao nhiêu?",
+     "vi_sao_can_nhieu_nguon": "Quy mô và cách dùng quỹ nằm rải rác giữa văn bản, báo cáo Bộ Tài chính và báo chí kinh tế.",
+     "kiem_tien_de": "Khớp vinanet.vn, luatvietnam.vn (hiệu lực 1/11/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "KT-T05",
+     "text": "Việc kéo dài thuế suất ưu đãi 0% đối với xăng dầu đến hết năm 2026 tác động thế nào tới giá bán lẻ và chỉ số giá tiêu dùng những tháng cuối năm 2026?",
+     "vi_sao_can_nhieu_nguon": "Cần văn bản kéo dài ưu đãi, số liệu CPI của cơ quan thống kê và phân tích của chuyên gia.",
+     "kiem_tien_de": "doisongphapluat.com.vn: Nghị quyết 43 kéo dài ưu đãi từ 1/10 đến hết 2026; vietnamplus: CPI tháng 9 +0,62%. SỐ HIỆU NGHỊ QUYẾT chưa đối chiếu văn bản gốc.",
+     "nhap_chua_kiem": false
+    }
+   ]
+  },
+  {
+   "ten": "Thời sự xã hội",
+   "cau_hoi": [
+    {
+     "id": "XH-T01",
+     "text": "Nghị định 392/2026/NĐ-CP thay đổi gì về điều kiện an ninh, trật tự với các ngành nghề kinh doanh có điều kiện và nghĩa vụ kiểm tra giấy tờ tùy thân của cơ sở lưu trú?",
+     "vi_sao_can_nhieu_nguon": "Các nguồn nêu số nhóm ngành nghề khác nhau (10 ngành phải có phương án ANTT vs 15 nhóm ngành nghề có điều kiện) — cần đối chiếu văn bản gốc.",
+     "kiem_tien_de": "Khớp bnews.vn, vietbao.vn (hiệu lực 15/11/2026). Lưu ý luatvietnam ghi ngày ban hành 20/11/2026 — lệch với nguồn khác (20/10/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "XH-T02",
+     "text": "Lượng khách quốc tế đến Việt Nam 9 tháng năm 2026 tăng bao nhiêu và các chính sách thị thực đóng góp thế nào so với các yếu tố khác?",
+     "vi_sao_can_nhieu_nguon": "Số liệu thống kê chính thức + phân tích ngành du lịch + chính sách thị thực ở văn bản riêng.",
+     "kiem_tien_de": "vietnamplus.vn: tăng 14,5% trong 9 tháng (đăng 04/10/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "XH-T03",
+     "text": "Nghị định 379/2026/NĐ-CP về tiêu chuẩn, định mức sử dụng xe ô tô công thay đổi gì so với Nghị định 72/2023 và 153/2025, và giá trần mua xe được quy định ra sao?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc, so sánh với hai nghị định cũ, bình luận về tiết kiệm chi tiêu công.",
+     "kiem_tien_de": "Khớp bnews.vn, vietbao.vn (ban hành 2/10/2026, hiệu lực 16/11/2026, thay NĐ 72/2023 và 153/2025).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "XH-T04",
+     "text": "Nghị định 371/2026/NĐ-CP quy định việc tuyển dụng, quản lý người lao động Việt Nam làm việc cho tổ chức, cá nhân nước ngoài tại Việt Nam như thế nào, khác gì quy định trước đây?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + hướng dẫn của cơ quan lao động + phân tích của công ty luật/nhân sự (có cả nguồn tiếng Anh).",
+     "kiem_tien_de": "Khớp vietnamplus.vn, afamily.vn (hiệu lực 15/11/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "XH-T05",
+     "text": "Việc nâng mức hỗ trợ phí bảo hiểm nông nghiệp cho hộ nghèo, cận nghèo lên tối đa 95% theo Nghị định 346/2026/NĐ-CP mở rộng đối tượng và loại rủi ro được hỗ trợ thế nào, và tỷ lệ tham gia bảo hiểm nông nghiệp trước đó ra sao?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + số liệu tham gia bảo hiểm nông nghiệp từ báo cáo ngành/nghiên cứu.",
+     "kiem_tien_de": "Khớp doisongphapluat.com.vn, baodautu.vn (90% → 95%, hiệu lực 20/10/2026).",
+     "nhap_chua_kiem": false
+    }
+   ]
+  },
+  {
+   "ten": "Pháp luật",
+   "cau_hoi": [
+    {
+     "id": "PL-T01",
+     "text": "Nghị định 363/2026/NĐ-CP xử phạt vi phạm hành chính trong lĩnh vực dữ liệu quy định những hành vi và mức phạt nào, và phân định thế nào với các quy định xử phạt về bảo vệ dữ liệu cá nhân?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + so sánh chéo với khung xử phạt dữ liệu cá nhân + bình luận của công ty luật.",
+     "kiem_tien_de": "Khớp vietnamplus.vn, vinanet.vn (ban hành 19/9/2026, hiệu lực 11/11/2026; vinanet nêu mức 20–60 triệu với thu thập trái phép/dữ liệu giả mạo).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "PL-T02",
+     "text": "Nghị định 389/2026/NĐ-CP về xử phạt vi phạm hành chính trong kinh doanh xổ số quy định những hành vi vi phạm, mức phạt và biện pháp khắc phục nào?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + giải thích của Bộ Tài chính + báo chí phản ánh thực trạng xổ số tự chọn/vé số dạo.",
+     "kiem_tien_de": "Khớp bnews.vn, baophapluat.vn (ban hành 14/10/2026, hiệu lực 30/11/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "PL-T03",
+     "text": "Nghị định 374/2026/NĐ-CP hướng dẫn đấu thầu mua sắm theo các hiệp định thương mại tự do thế hệ mới (CPTPP, EVFTA, UKVFTA) đặt ra nghĩa vụ gì với bên mời thầu Việt Nam?",
+     "vi_sao_can_nhieu_nguon": "Cần văn bản gốc, cam kết trong các FTA (tiếng Anh) và phân tích của công ty luật.",
+     "kiem_tien_de": "vinanet.vn: hiệu lực 14/11/2026. Danh sách FTA cụ thể CHƯA đối chiếu văn bản gốc.",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "PL-T04",
+     "text": "Các thông tư của Bộ Công Thương bắt buộc truy xuất nguồn gốc thực phẩm bằng phương thức điện tử (hiệu lực 15/11/2026) áp dụng cho những nhóm sản phẩm và doanh nghiệp nào, theo lộ trình ra sao?",
+     "vi_sao_can_nhieu_nguon": "Thông tin rải rác giữa văn bản, hướng dẫn kỹ thuật và phản hồi doanh nghiệp.",
+     "kiem_tien_de": "vinanet.vn nêu hiệu lực 15/11/2026; SỐ HIỆU THÔNG TƯ trong nguồn không rõ ràng nên câu hỏi cố ý không nêu số hiệu.",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "PL-T05",
+     "text": "Nghị định 336/2026/NĐ-CP hoàn thiện Cơ chế một cửa quốc gia và Cơ chế một cửa ASEAN thay đổi thủ tục thông quan thế nào, và kỳ vọng cắt giảm thời gian, chi phí cho doanh nghiệp là bao nhiêu?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + số liệu của Tổng cục Hải quan/Bộ Tài chính + đánh giá của doanh nghiệp logistics.",
+     "kiem_tien_de": "Khớp vietnamplus.vn (hiệu lực 15/10/2026).",
+     "nhap_chua_kiem": false
+    }
+   ]
+  },
+  {
+   "ten": "Giáo dục",
+   "cau_hoi": [
+    {
+     "id": "GD-T01",
+     "text": "Khung kế hoạch thời gian năm học áp dụng từ năm học 2026–2027 theo Quyết định 2308/QĐ-BGDĐT cố định những mốc nào (khai giảng, số tuần thực học, kết thúc học kỳ, năm học) và địa phương được linh hoạt đến mức nào?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + hướng dẫn của Bộ + cách các sở GD&ĐT áp dụng.",
+     "kiem_tien_de": "Khớp moet.gov.vn, nguoiquansat.vn (ban hành 6/8/2026, khai giảng 5/9, 35 tuần, HK I trước 18/1, năm học trước 31/5).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "GD-T02",
+     "text": "Điều lệ Ban đại diện cha mẹ học sinh mới (Thông tư 81/2026/TT-BGDĐT, hiệu lực 15/11/2026) quy định gì về việc thu quỹ, nhận tài trợ và tổ chức họp, so với điều lệ trước?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + so sánh với điều lệ cũ + phản ánh của phụ huynh và nhà trường.",
+     "kiem_tien_de": "Khớp baolaocai.vn, vietbao.vn (cấm hội phụ huynh thu quỹ, nhận tiền hỗ trợ).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "GD-T03",
+     "text": "Nghị định 353/2026/NĐ-CP về phổ cập giáo dục mầm non cho trẻ 5–6 tuổi, giáo dục bắt buộc và xóa mù chữ đặt ra tiêu chuẩn công nhận nào cho cấp xã và cấp tỉnh, và chính sách miễn, giảm học phí đi kèm ra sao?",
+     "vi_sao_can_nhieu_nguon": "Văn bản gốc + số liệu phổ cập hiện trạng + giải thích của Bộ GD&ĐT.",
+     "kiem_tien_de": "Khớp baophapluat.vn, afamily.vn (ban hành 11/9/2026, hiệu lực 1/11/2026; THCS bắt buộc cho người 11–18 tuổi đã xong tiểu học).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "GD-T04",
+     "text": "Hướng dẫn nhiệm vụ giáo dục phổ thông năm học 2026–2027 (Công văn 5208/BGDĐT-GDPT) yêu cầu gì về không dạy trước chương trình lớp 1, giáo dục STEM, trí tuệ nhân tạo và học bạ số?",
+     "vi_sao_can_nhieu_nguon": "Công văn gốc + chỉ thị của Thủ tướng + cách hiểu khác nhau trên báo chí.",
+     "kiem_tien_de": "Khớp ninhbinh.gov.vn, vietnamplus.vn, thuvienphapluat.vn (ban hành 07/8/2026).",
+     "nhap_chua_kiem": false
+    },
+    {
+     "id": "GD-T05",
+     "text": "Việc thí điểm sắp xếp các cơ sở giáo dục phổ thông để vận hành từ năm học 2026–2027 được thực hiện theo tiêu chí nào, và những phản ánh ban đầu về khoảng cách đến trường, sĩ số lớp ra sao?",
+     "vi_sao_can_nhieu_nguon": "Chủ trương của Bộ + báo cáo địa phương + phản ánh báo chí — khó tìm số liệu tổng hợp.",
+     "kiem_tien_de": "vietnamplus.vn nêu thí điểm sắp xếp, hoàn thành trước 30/8. Tiêu chí cụ thể CHƯA kiểm.",
+     "nhap_chua_kiem": true
+    }
+   ]
+  },
+  {
+   "ten": "Khoa học máy tính",
+   "cau_hoi": [
+    {
+     "id": "CS-T01",
+     "text": "Sau khi NIST công bố các tiêu chuẩn mật mã hậu lượng tử FIPS 203, 204 và 205 (tháng 8/2024), lộ trình chuyển đổi được các cơ quan chính phủ và ngành tài chính đặt ra đến đâu, và Việt Nam đã có hướng dẫn nào?",
+     "vi_sao_can_nhieu_nguon": "Văn bản NIST (tiếng Anh) + lộ trình của các cơ quan khác + nguồn tiếng Việt rất ít — kiểm khả năng tìm xuyên ngữ.",
+     "kiem_tien_de": "Mốc FIPS 8/2024 là kiến thức đã ổn định; phần Việt Nam CHƯA kiểm.",
+     "nhap_chua_kiem": true
+    },
+    {
+     "id": "CS-T02",
+     "text": "Đạo luật Khả năng chống chịu không gian mạng của EU (Cyber Resilience Act) đặt nghĩa vụ báo cáo lỗ hổng và sự cố từ năm 2026 như thế nào, và doanh nghiệp phần mềm Việt Nam có sản phẩm bán vào EU cần chuẩn bị gì?",
+     "vi_sao_can_nhieu_nguon": "Văn bản EU (tiếng Anh) + hướng dẫn của công ty luật + nguồn tiếng Việt diễn giải.",
+     "kiem_tien_de": "Mốc nghĩa vụ báo cáo (9/2026) CHƯA đối chiếu văn bản EU.",
+     "nhap_chua_kiem": true
+    },
+    {
+     "id": "CS-T03",
+     "text": "Các đánh giá công bố năm 2025–2026 cho thấy khoảng cách hiệu năng giữa mô hình ngôn ngữ lớn mã nguồn mở và mô hình đóng thay đổi thế nào, và kết luận có khác nhau tùy bộ đánh giá không?",
+     "vi_sao_can_nhieu_nguon": "Các bảng xếp hạng và báo cáo dùng bộ đánh giá khác nhau → dễ có số liệu lệch, cần đối chiếu nhiều nguồn.",
+     "kiem_tien_de": "Câu mở, không có tiền đề số; CHƯA kiểm nguồn.",
+     "nhap_chua_kiem": true
+    },
+    {
+     "id": "CS-T04",
+     "text": "Giao thức Model Context Protocol (MCP) kết nối tác tử AI với công cụ bên ngoài đặt ra những rủi ro bảo mật nào (như chèn lệnh qua mô tả công cụ), và các khuyến nghị giảm thiểu được đề xuất ra sao?",
+     "vi_sao_can_nhieu_nguon": "Nguồn chủ yếu tiếng Anh (blog bảo mật, đặc tả, nghiên cứu) — nhiều bài dẫn lại nhau, ca tốt cho phát hiện phụ thuộc.",
+     "kiem_tien_de": "Câu mở; CHƯA kiểm nguồn.",
+     "nhap_chua_kiem": true
+    },
+    {
+     "id": "CS-T05",
+     "text": "Mức phủ sóng và số trạm phát sóng 5G tại Việt Nam đến năm 2026 theo số liệu của cơ quan quản lý và các nhà mạng là bao nhiêu, và các nguồn có thống nhất không?",
+     "vi_sao_can_nhieu_nguon": "Số liệu của Bộ, của từng nhà mạng và của báo chí thường lệch nhau theo thời điểm — ca tốt cho phát hiện bất đồng.",
+     "kiem_tien_de": "Câu không nêu số liệu làm tiền đề; CHƯA kiểm nguồn.",
+     "nhap_chua_kiem": true
+    }
+   ]
+  }
+ ]
+}

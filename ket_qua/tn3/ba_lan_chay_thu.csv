@@ -1,0 +1,4 @@
+﻿dot,S_1,S_2,R_1,R_2,auc_n,auc_eec,d_auc,n,eec_lt_n
+"ViFactCheck, chặn cả 9 báo, prompt v1",4,1,1,0,0.655,0.655,0.0,20,1
+"ViFactCheck, chặn theo bài gốc, prompt v2",4,2,0,0,0.7,0.7,0.0,20,1
+"Tin giả có thật (ReINTEL), prompt v3",6,4,2,0,0.74,0.74,0.0,20,2

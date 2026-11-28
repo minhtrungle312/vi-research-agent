@@ -1,0 +1,36 @@
+# Lõi (không cần cho unit test thuần thuật toán)
+pydantic>=2.6
+PyYAML>=6.0
+python-dotenv>=1.0
+networkx>=3.2
+numpy>=1.26
+
+# LLM providers (cài provider bạn thực sự dùng)
+anthropic>=0.40.0
+openai>=1.50.0
+
+# Search provider
+tavily-python>=0.5.0
+requests>=2.31.0            # browser fallback (search/browser_provider.py)
+pypdfium2>=4.30.0           # boc tach van ban PDF (preprocessing/pdf_text.py)
+beautifulsoup4>=4.12.0      # browser fallback (search/browser_provider.py)
+
+# Tiền xử lý & embedding tiếng Việt (nặng, cần khi chạy pipeline thật)
+underthesea>=6.8.0
+sentence-transformers>=3.0.0   # dùng để load BGE-M3 (BAAI/bge-m3)
+
+# Tải bộ dữ liệu đầy đủ cho thực nghiệm chính thức (mẫu nhỏ trong data/eval/
+# đã đủ để phát triển/test mà không cần cài mục này).
+datasets>=2.19.0
+
+# API cho giao diện web (src/vi_research_agent/api/) — không cần nếu chỉ dùng CLI
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Lưu trữ lâu dài tuỳ chọn (src/vi_research_agent/db/) — không cần nếu chỉ đọc runs/
+sqlalchemy>=2.0
+pymysql>=1.1
+
+# Test
+pytest>=8.0.0
+httpx>=0.27.0               # fastapi.testclient (tests/test_api.py)
